@@ -1,0 +1,32 @@
+{
+ "top": {
+  "director": "T1",
+  "deputy": "T2"
+ },
+ "posts": {
+  "D6": {
+   "hod": null,
+   "deputy": null
+  },
+  "D4": {
+   "hod": "M028",
+   "deputy": null
+  },
+  "D1": {
+   "hod": "T5",
+   "deputy": null
+  },
+  "D5": {
+   "hod": "T3",
+   "deputy": "M030"
+  },
+  "D3": {
+   "hod": "T4",
+   "deputy": null
+  },
+  "D2": {
+   "hod": "M009",
+   "deputy": "M040"
+  }
+ }
+}

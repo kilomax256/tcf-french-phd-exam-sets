@@ -1,0 +1,1202 @@
+{
+ "D6-0-1": {
+  "M016": {
+   "percent": 86.0,
+   "notes": [
+    17,
+    17,
+    17,
+    17,
+    18
+   ],
+   "weakness": "Elle corrige silencieusement le pléonasme « comme par exemple » sans jamais le signaler, et surtout elle contourne la consigne en fusionnant six fautes dans « trois erreurs » (régime + accord, participe + anglicisme) : l'exercice de hiérarchisation, qui était le cœur de la question 1, est donc escamoté au profit d'un inventaire déguisé.",
+   "level": "C1"
+  },
+  "M005": {
+   "percent": 75.0,
+   "notes": [
+    14,
+    13,
+    16,
+    16,
+    16
+   ],
+   "weakness": "La version « corrigée » laisse subsister le pléonasme « comme, par exemple, réduire » et l'aggrave même en le ponctuant comme un choix de style ; le plan, lui, n'affecte que 8 des 18 heures disponibles sans dire ce que deviennent les 10 autres, et confond CLB et NCLC pour une épreuve de français.",
+   "level": "C1"
+  },
+  "M053": {
+   "percent": 67.0,
+   "notes": [
+    12,
+    12,
+    15,
+    13,
+    15
+   ],
+   "weakness": "L'explication de la principale erreur est fausse : affirmer que « si + imparfait / conditionnel » présenterait à tort comme hypothétique une menace réelle et que « le présent est ici le temps exact » érige une préférence stylistique en règle et disqualifie une construction parfaitement correcte ; s'y ajoutent une justification embrouillée de « beaucoup d'immigrants » (ce n'est pas une élision) et un plan qui escamote l'examen blanc 3 pourtant imposé par l'énoncé.",
+   "level": "C1"
+  },
+  "T2": {
+   "percent": 85.0,
+   "notes": [
+    18,
+    17,
+    17,
+    15,
+    18
+   ],
+   "weakness": "La consigne ART est la plus pauvre des quatre : aucune clause sur le conflit d'intérêts pourtant central au dossier, aucun format ni longueur imposés, et un « Act as » réduit à une étiquette ; le critère d'acceptation final est bon, mais il ne compense pas des Terms trop lâches pour être appliqués uniformément dans un département.",
+   "level": "C1"
+  }
+ },
+ "D1-0-1": {
+  "M042": {
+   "percent": 76.0,
+   "notes": [
+    14,
+    13,
+    16,
+    16,
+    17
+   ],
+   "weakness": "La deuxième explication détourne une simple concordance (« je devais ») vers « il fallait que j'aille » et affirme que le subjonctif après falloir « doit être maîtrisé dès ce niveau », ce qui est pédagogiquement faux au A2 ; s'y ajoute la lecture erronée du calendrier (trois séances par semaine alors que le groupe est celui « du mardi soir ») et un kappa de Cohen calculé sur trois copies, statistiquement vide.",
+   "level": "C1"
+  },
+  "M048": {
+   "percent": 67.0,
+   "notes": [
+    13,
+    12,
+    15,
+    14,
+    13
+   ],
+   "weakness": "Une faute d'élision dans sa propre prose (« je organise »), doublée d'un métalangage inexact : l'imparfait y est justifié par une situation « non achevée » (le séjour près de Cracovie est au contraire révolu) et « encore » serait à remplacer par « de nouveau », règle inventée ; le plan, calqué sur trois séances hebdomadaires inexistantes, reste le plus pauvre des quatre.",
+   "level": "B2"
+  },
+  "M059": {
+   "percent": 79.0,
+   "notes": [
+    16,
+    16,
+    17,
+    15,
+    15
+   ],
+   "weakness": "Seule copie à lire correctement le rythme réel (une séance le mardi + atelier du samedi) et à hiérarchiser les erreurs sans surenchère, mais elle range « retomber » parmi les erreurs d'orthographe alors qu'il s'agit d'un choix aspectuel ; la langue se relâche par endroits (« sans leurs copies comparées entre eux », « correction ciblée de quelques copies par semaine ») et la copie s'ouvre sur un nom propre dans un dispositif anonyme, pour un volume qui n'ajoute rien.",
+   "level": "C1"
+  },
+  "T5": {
+   "percent": 79.0,
+   "notes": [
+    14,
+    16,
+    16,
+    17,
+    16
+   ],
+   "weakness": "La terminologie dérape sur l'erreur qu'elle place elle-même au premier rang : « la double négation complète est attendue à l'écrit » confond la négation à deux éléments (ne… pas) avec la double négation ; par ailleurs la concordance « je devais », erreur de structure plus lourde que l'omission du ne, est reléguée en incise, le diagnostic d'entrée et de sortie « identiques » ignore l'effet de test, et « sept apprenants sur trois séances » est une formule inintelligible.",
+   "level": "C1"
+  }
+ },
+ "D6-0-2": {
+  "T2": {
+   "percent": 91.0,
+   "notes": [
+    19,
+    18,
+    19,
+    16,
+    19
+   ],
+   "weakness": "Correction linguistique sans faute relevée (y compris le pléonasme « comme par exemple » et la formule finale, justement distinguée de la faute grammaticale) et seule copie à redresser l'échelle CLB/NCLC ainsi que l'incohérence arithmétique des taux (38 %/62 % sur 14). Le traitement du conflit d'intérêts est le plus fin : il préserve les examens blancs sans blanchir l'évaluateur. Principale faiblesse : la consigne ART est la plus pâle des quatre — « conçois une séance de 60 minutes » reste générique, sans grille, sans format de sortie ni clause explicite de récusation, alors que le cas appelait précisément cette garantie ; de plus, la solution d'une rétroaction « sans note officielle » pour les quatre candidats crée une inéquité résiduelle qu'elle ne discute pas.",
+   "level": "C2"
+  },
+  "M053": {
+   "percent": 74.0,
+   "notes": [
+    13,
+    13,
+    16,
+    16,
+    16
+   ],
+   "weakness": "Deux défauts de métalangue coûtent cher : l'explication de « beaucoup des immigrants » est fausse (il ne s'agit nullement d'élision, mais de l'absence d'article après un adverbe de quantité), et l'affirmation « après si de condition, on ne met jamais le conditionnel » est posée en absolu. Le pléonasme « comme par exemple » n'est pas relevé, et aucune version corrigée continue n'est fournie. Principale faiblesse : le calcul horaire du plan est inconsistant — 18 h réparties à « 4 à 5 heures par semaine » épuisent la totalité du budget en quatre semaines alors qu'il en reste dix, ce qui ruine la planification. La référence à une « compétence 13 » non explicitée relève du jargon.",
+   "level": "C1"
+  },
+  "M016": {
+   "percent": 80.0,
+   "notes": [
+    16,
+    13,
+    17,
+    17,
+    17
+   ],
+   "weakness": "Corrections complètes et exactes, formule finale et pléonasme traités. Mais la demande d'expliquer « les trois plus importantes » est contournée : chaque point en agrège deux ou trois, ce qui dilue la hiérarchisation. Principale faiblesse : le plan consomme les 18 heures libres en quatre semaines (4+4+6+4) alors que dix semaines restent à couvrir, incohérence que la copie ne voit pas ; s'y ajoute un kappa de Cohen invoqué à tort pour des notes continues, là où un accord pondéré ou un coefficient intraclasse s'imposait. L'emploi de « critères CLB » pour une épreuve de français est également impropre.",
+   "level": "C1"
+  },
+  "M005": {
+   "percent": 81.0,
+   "notes": [
+    14,
+    16,
+    17,
+    18,
+    16
+   ],
+   "weakness": "Principale faiblesse : le pléonasme « comme par exemple » n'est pas seulement laissé, il est consolidé par un encadrement de virgules — une erreur de registre entérinée dans une copie censée servir de modèle. Par ailleurs, la décision de retirer l'évaluateur de toute correction orale escamote le dilemme posé : la copie postule un « second évaluateur, interne ou externe » dont l'énoncé dit justement qu'il n'existe pas. Enfin, une rupture de construction (« réévalués par deux autres évaluateurs, anonymisés et sans connaître la provenance ») et le calque « une personne ombudsman » entament la tenue de la langue. L'ART est en revanche la plus opérationnelle du lot.",
+   "level": "C1"
+  }
+ },
+ "D4-0-1": {
+  "M041": {
+   "percent": 73.0,
+   "notes": [
+    16,
+    12,
+    17,
+    16,
+    12
+   ],
+   "weakness": "Une faute d'élision dans sa propre prose — « Je organise une séance de calibrage » — dans une épreuve précisément consacrée à l'orthographe et à la grammaire, ce qui ruine la crédibilité du correcteur ; s'y ajoute un plan hors contraintes (quatre heures de tutorat alors que trois seulement sont disponibles, et neuf séances sur dix utilisées) et une formulation approximative sur les « pronominaux (les cas essentiels et occasionnels) ».",
+   "level": "C1"
+  },
+  "M028": {
+   "percent": 88.0,
+   "notes": [
+    18,
+    18,
+    18,
+    16,
+    18
+   ],
+   "weakness": "Le recours au kappa de Cohen pour comparer des notes chiffrées de copies reste techniquement inadéquat (une corrélation intraclasse s'imposerait), et le calque « la calibration des notes » détonne dans un texte par ailleurs très sûr ; la consigne ART est la partie la plus sommaire, les livrables attendus n'étant pas détaillés.",
+   "level": "C2"
+  },
+  "T6": {
+   "percent": 63.0,
+   "notes": [
+    13,
+    13,
+    10,
+    13,
+    14
+   ],
+   "weakness": "Le jugement de gestion est le point faible : la copie présume la faute de la correctrice (« entretien de régulation », « clause de conformité ») sans vérifier au préalable si l'écart de 2,6 points tient à la composition des groupes du samedi et du site délocalisé, ignore purement et simplement les deux recours déposés, et propose de créer un poste tout en affirmant ne pas alourdir le budget. S'ajoutent, dans une épreuve de typographie et de ponctuation, deux point-virgules collés au mot précédent (« bureautique; ») et l'absence, parmi les trois erreurs majeures, de la contradiction factuelle sur l'employeur.",
+   "level": "C1"
+  },
+  "M001": {
+   "percent": 84.0,
+   "notes": [
+    17,
+    16,
+    18,
+    17,
+    16
+   ],
+   "weakness": "La mesure est fragilisée par un étalonnage calculé sur cinq copies seulement, échantillon trop mince pour un kappa interprétable, et par un tutorat « d'une heure hebdomadaire » qui excède les trois heures disponibles ; la langue, exacte, reste d'un style nominal un peu sec (« une grille à quatre critères, notée sur 4 chacun » est bancal) et conserve sans commentaire le « Suite à » initial.",
+   "level": "C1"
+  }
+ },
+ "D1-0-2": {
+  "T5": {
+   "percent": 82.0,
+   "notes": [
+    17,
+    15,
+    17,
+    17,
+    16
+   ],
+   "weakness": "Le relevé d'erreurs est complet et juste, mais l'explication parle de « double négation complète » là où il faut dire négation discontinue (ne… pas) : une double négation signifie tout autre chose. S'y ajoute une parenthèse garbée sur l'absentéisme (« sept apprenants sur trois séances » au lieu d'une séance sur trois) et un plan de quatre semaines trop squelettique, qui n'articule jamais les quatre séances aux douze restantes ni ne dit comment la capsule asynchrone est produite avec les moyens annoncés comme inexistants.",
+   "level": "C1"
+  },
+  "M048": {
+   "percent": 70.0,
+   "notes": [
+    14,
+    12,
+    15,
+    16,
+    13
+   ],
+   "weakness": "Faute de langue patente dans une copie qui doit être rédigée en C2 : « et je organise » (élision manquante). S'y ajoutent deux erreurs de fond : le corrigé propose « retomber malade de nouveau », pléonasme puisque le préfixe re- porte déjà l'itération, et l'analyse de « encore » (remplacé par « de nouveau ») passe à côté du vrai problème, qui est la place de l'adverbe et le choix de retomber. Enfin, le plan repose sur une lecture erronée du dossier (« 12 séances […] soit trois par semaine ») alors que le groupe est celui du mardi soir, à raison d'une séance hebdomadaire.",
+   "level": "C1"
+  },
+  "M059": {
+   "percent": 85.0,
+   "notes": [
+    17,
+    17,
+    18,
+    17,
+    16
+   ],
+   "weakness": "Copie la plus sûre : seule à lire correctement le rythme hebdomadaire du groupe, et traitement du conflit remarquable, la correction croisée étant dépersonnalisée en procédure ordinaire du département. Les faiblesses sont de détail mais réelles : « sans leurs copies comparées entre elles » est une construction fautive, « retomber » est rangé à tort parmi les erreurs d'orthographe alors qu'il relève du lexique aspectuel, et l'on annonce vingt copies calibrées pour un groupe de seize apprenants. Les 999 mots et l'en-tête nominatif ajoutent une délayure que l'exercice ne demandait pas.",
+   "level": "C1"
+  },
+  "M042": {
+   "percent": 75.0,
+   "notes": [
+    12,
+    14,
+    16,
+    17,
+    16
+   ],
+   "weakness": "Le corrigé dérape en réécriture d'auteur : « qu'il fallait que j'aille », « celui-ci m'a prescrit », « je reprends le travail » substituent un texte plus élégant à la correction attendue, et surtout l'affirmation selon laquelle « le subjonctif après falloir est une structure que l'apprenant doit maîtriser dès ce niveau » est didactiquement fausse — le subjonctif relève de B1 dans le CECR et n'est, en A2, qu'un bloc lexicalisé. Le point simple à enseigner, la concordance « m'a dit que je devais », se trouve ainsi escamoté. Côté gestion, demander à l'examinatrice de recorriger cinq copies de la bénévole cible précisément la personne que l'on prétendait ne pas mettre en cause, et le seuil d'échantillonnage passe sans explication de cinq copies à 20 %.",
+   "level": "C1"
+  }
+ },
+ "D4-0-2": {
+  "T6": {
+   "percent": 71.0,
+   "notes": [
+    14,
+    14,
+    12,
+    16,
+    15
+   ],
+   "weakness": "Elle ne retient pas la contradiction factuelle (« fermé ses portes en 2019 » / « j'y travaille encore aujourd'hui ») parmi les erreurs majeures, alors que c'est la faute la plus lourde du courrier : elle la rature en silence sans l'expliquer, et laisse subsister le zeugme « mon ancien employeur, qui a fermé ses portes », le « Suite à » impropre au registre soutenu ainsi que la formule finale amputée du rappel « Madame, Monsieur ». La typographie du point-virgule (absence d'espace avant) est fautive à deux reprises dans une copie qui corrige la ponctuation d'autrui. Le plan ne se raccorde jamais aux ressources réelles (dix séances de deux heures, trois heures de tutorat) et la partie gestion ignore purement et simplement le sort des deux recours déjà déposés, qui est pourtant le cœur du risque juridique.",
+   "level": "C1"
+  },
+  "M028": {
+   "percent": 86.0,
+   "notes": [
+    18,
+    18,
+    17,
+    16,
+    17
+   ],
+   "weakness": "Très peu de prise : la correction est complète (y compris « à la suite de », « dont l'agence a fermé », rappel de l'appellation dans la formule finale) et le plan épuise exactement les dix séances et les trois heures de tutorat. On relève deux impropriétés lexicales : « un double correcteur évalue 20 % des copies » (pour « un second correcteur ») et « la calibration des notes », anglicisme là où le français dit « calibrage » ou « harmonisation ». La cible κ ≥ 0,61 est posée sans dire sur quelle grille ordinale elle se calcule, et l'ART, correct, reste le moins détaillé des quatre quant aux livrables attendus.",
+   "level": "C2"
+  },
+  "M041": {
+   "percent": 76.0,
+   "notes": [
+    16,
+    14,
+    17,
+    16,
+    13
+   ],
+   "weakness": "« Je organise » : faute d'élision indéfendable dans une épreuve de grammaire et d'orthographe, qui ruine l'autorité du propos correcteur. S'y ajoutent une arithmétique fausse du plan — neuf séances décomptées au lieu de dix et quatre heures de tutorat alors que trois seulement sont disponibles — et une règle énoncée de façon approximative : « bien que (suivi du subjonctif dans la plupart des cas) », alors que la subordination y est toujours au subjonctif. La virgule fautive devant « et vous prie » est reconduite dans la version dite corrigée, et la formule finale n'est pas rétablie. Le jugement de gestion, lui, est le plus solide de la copie.",
+   "level": "C1"
+  },
+  "M001": {
+   "percent": 80.0,
+   "notes": [
+    17,
+    15,
+    17,
+    16,
+    15
+   ],
+   "weakness": "« Une grille à quatre critères […], notée sur 4 chacun » : accord incohérent (féminin singulier repris par « chacun ») dans la copie même qui sanctionne les accords d'autrui ; et « Suite à votre annonce » subsiste intact dans une lettre présentée comme réécrite au registre soutenu. Le plan annonce « une heure hebdomadaire » de tutorat pour les plus faibles, soit quatre heures, quand trois seulement sont budgétées, et prétend qu'« un kappa d'au moins 0,6 garantit une grille comprise de tous » sur cinq copies : l'inférence est statistiquement intenable. Le maintien de la correctrice sur le samedi est décidé seul alors que la reconduction est renvoyée aux RH, ce qui crée une tension non résolue.",
+   "level": "C1"
+  }
+ },
+ "D6-1-1": {
+  "M016": {
+   "percent": 80.0,
+   "notes": [
+    15,
+    17,
+    16,
+    15,
+    17
+   ],
+   "weakness": "Les « trois erreurs principales » regroupent en réalité cinq ou six fautes distinctes (accord, anglicisme, régime verbal) sous trois intitulés, ce qui dilue l'analyse ciblée demandée.",
+   "level": "C1"
+  },
+  "M005": {
+   "percent": 79.0,
+   "notes": [
+    15,
+    15,
+    16,
+    17,
+    16
+   ],
+   "weakness": "Modifie « peut » en « pourrait » dans la phrase sur le budget sans qu'il s'agisse d'une erreur à corriger, introduisant un changement de sens non justifié dans la copie.",
+   "level": "C1"
+  },
+  "M053": {
+   "percent": 77.0,
+   "notes": [
+    17,
+    14,
+    14,
+    16,
+    16
+   ],
+   "weakness": "Invoque une « compétence 13 : principes éthiques » non référencée et non vérifiable, et bascule vers la terminologie NCLC sans signaler l'écart avec le CLB donné dans l'énoncé.",
+   "level": "C1"
+  },
+  "T2": {
+   "percent": 78.0,
+   "notes": [
+    14,
+    18,
+    17,
+    13,
+    16
+   ],
+   "weakness": "La consigne ART finale n'intègre pas la clause de conflit d'intérêts pourtant développée en partie 3, et l'accord du participe passé (déposée) est absent des trois erreurs jugées prioritaires.",
+   "level": "C1"
+  }
+ },
+ "D5-0-1": {
+  "M031": {
+   "percent": 81.0,
+   "notes": [
+    15,
+    15,
+    17,
+    17,
+    17
+   ],
+   "weakness": "La révision reste incomplète: l'ordre des mots fautif de « j'ai compris presque tout » (pour « j'ai presque tout compris ») n'est pas redressé, et la faute de préposition initiale (« de la misère DE comprendre » → « à ») est corrigée en silence, par substitution lexicale, sans jamais être identifiée comme telle. L'explication de « comprendent » reste par ailleurs approximative (« le radical du pluriel est prenn- ») et passe sous silence le contexte de subjonctif.",
+   "level": "C2"
+  },
+  "T3": {
+   "percent": 83.0,
+   "notes": [
+    17,
+    17,
+    16,
+    16,
+    17
+   ],
+   "weakness": "La copie corrigée conserve « ce qui a fait drôle », c'est-à-dire précisément la tournure défectueuse de l'original: le pronom régime (« ça m'a fait drôle ») manque toujours, alors même que l'auteur prétend avoir statué sur cet énoncé au titre du registre. S'y ajoutent « Le premier jour de travail », syntaxiquement bancal sans déterminant possessif, l'omission complète de la question de la suppléance pourtant posée par l'énoncé, et une sortie de rôle malvenue (« En tant que personnage IA »).",
+   "level": "C2"
+  },
+  "M030": {
+   "percent": 80.0,
+   "notes": [
+    14,
+    16,
+    15,
+    18,
+    17
+   ],
+   "weakness": "Le classement des erreurs est bâclé: « tout suite » est rangé parmi les marques d'« oral familier » alors qu'il s'agit d'une réduction phonétique transposée à l'écrit, non d'un fait de registre; la rubrique 2 agglomère conjugaison et anglicisme, de sorte que les « trois erreurs » n'en font en réalité que deux et demie; l'inversion « j'ai compris presque tout » échappe à la correction. Sur le plan de la gestion, décréter que la calibration se tiendra « pendant l'heure de laboratoire déjà prévue, sans heures supplémentaires » escamote le litige au lieu de le trancher: on ampute le temps de contact avec les apprenants pour contourner une question salariale.",
+   "level": "C2"
+  },
+  "M039": {
+   "percent": 74.0,
+   "notes": [
+    12,
+    15,
+    16,
+    16,
+    15
+   ],
+   "weakness": "La copie dite corrigée laisse subsister « À ma première journée de travail », calque temporel non standard qu'il fallait rendre par « Lors de ma première journée » ou « Le premier jour »; l'inversion « j'ai compris presque tout » demeure elle aussi. La reformulation « je prononce tu avec trop d'insistance » dissout l'indice phonétique central de la copie (l'affrication notée « tsu »), que l'auteur place pourtant au cœur de son plan. L'explication « accord au féminin du référent » pour « ma professeure » est conceptuellement fausse: l'accord se fait sur le genre du nom, non sur celui du référent. Enfin, la parenthèse de la semaine 4 se contredit (« reformulation et indices métalinguistiques, qui poussent davantage à l'autocorrection que la simple reformulation »).",
+   "level": "C1"
+  }
+ },
+ "D6-1-2": {
+  "T2": {
+   "percent": 80.0,
+   "notes": [
+    17,
+    16,
+    16,
+    14,
+    17
+   ],
+   "weakness": "L'ART proposée reste générique et n'intègre pas le conflit d'intérêts pourtant central dans le cas, alors que c'est l'enjeu majeur de l'énoncé.",
+   "level": "C2"
+  },
+  "M053": {
+   "percent": 79.0,
+   "notes": [
+    17,
+    13,
+    17,
+    16,
+    16
+   ],
+   "weakness": "L'allocation horaire du plan (18h concentrées sur seulement 4 semaines) ignore l'articulation avec les 10 semaines annoncées dans l'énoncé, créant une incohérence budgétaire non justifiée.",
+   "level": "C2"
+  },
+  "M016": {
+   "percent": 80.0,
+   "notes": [
+    14,
+    17,
+    17,
+    16,
+    16
+   ],
+   "weakness": "Les « trois erreurs les plus importantes » regroupent en réalité six fautes distinctes sous trois titres (ex. accord de genre et régime verbal confondus), ce qui dilue l'analyse individuelle demandée.",
+   "level": "C2"
+  },
+  "M005": {
+   "percent": 71.0,
+   "notes": [
+    13,
+    15,
+    12,
+    15,
+    16
+   ],
+   "weakness": "La solution retenue (retrait total de l'évaluateur de toutes les corrections orales, exámens maintenus) contredit frontalement la contrainte énoncée dans le cas — annulation faute de remplaçant — sans que cette contradiction soit relevée ni résolue.",
+   "level": "C2"
+  }
+ },
+ "D1-1-1": {
+  "M042": {
+   "percent": 76.0,
+   "notes": [
+    14,
+    16,
+    15,
+    15,
+    16
+   ],
+   "weakness": "L'explication de la deuxième erreur confond la simple concordance des temps (je dois → je devais) avec une exigence de subjonctif liée à une reformulation en 'il fallait que', ce qui brouille le diagnostic grammatical; de plus la correction de l'imparfait ('j'ai habité' → 'j'habitais') est classée à tort sous 'orthographe lexicale et registre'.",
+   "level": "C2"
+  },
+  "M048": {
+   "percent": 78.0,
+   "notes": [
+    15,
+    16,
+    16,
+    15,
+    16
+   ],
+   "weakness": "Le troisième point regroupe sans grande précision des erreurs de nature très différente (pronominalisation, négation, registre, orthographe), ce qui dilue l'analyse des 'trois erreurs les plus importantes' demandée; la version corrigée introduit en outre un léger pléonasme ('retomber malade de nouveau').",
+   "level": "C2"
+  },
+  "M059": {
+   "percent": 80.0,
+   "notes": [
+    14,
+    17,
+    17,
+    16,
+    16
+   ],
+   "weakness": "La copie s'auto-identifie ('Réponse de Simon Allard'), ce qui rompt l'anonymat attendu de l'exercice; par ailleurs 'retomber' est classé à tort comme erreur d'orthographe alors qu'il s'agit d'un choix lexical, non d'une faute d'usage graphique.",
+   "level": "C2"
+  },
+  "T5": {
+   "percent": 67.0,
+   "notes": [
+    10,
+    15,
+    13,
+    15,
+    14
+   ],
+   "weakness": "La correction transforme à tort une phrase déjà correcte ('je retourne au travail', présent à valeur de futur proche) en futur simple, présentant comme une faute ce qui n'en est pas une; de plus l'erreur de temps 'j'ai habité'/'j'habitais', pourtant classique au niveau A2, n'est pas retenue parmi les trois erreurs prioritaires alors qu'elle est plus significative que l'omission du 'ne'.",
+   "level": "C1"
+  }
+ },
+ "D5-0-2": {
+  "M030": {
+   "percent": 79.0,
+   "notes": [
+    15,
+    15,
+    16,
+    17,
+    16
+   ],
+   "weakness": "La correction laisse passer des fautes: « j'ai compris presque tout » (pour « j'ai presque tout compris ») est reproduit tel quel, et le calque « j'appelle le gouvernement » n'est pas relevé; par ailleurs « ça a fait drôle » n'est pas corrigé mais remplacé par « ce qui m'a surpris », ce qui change le sens au lieu de rétablir le pronom manquant (« ce qui m'a fait drôle »). Le plan, correct et bien calé sur le calendrier, reste le plus générique des quatre (« phonétique segmentale ciblée », « jeux de rôle ») et ne descend jamais au niveau du contenu réel des séances. Petites impropriétés: « calibration » pour étalonnage, et « copies étalons » / « copie recorrigée » pour des productions orales enregistrées.",
+   "level": "C1"
+  },
+  "M031": {
+   "percent": 73.0,
+   "notes": [
+    14,
+    15,
+    15,
+    14,
+    15
+   ],
+   "weakness": "L'explication de la deuxième erreur est bâclée: la copie cite une forme « ils comprendent » qui ne figure pas dans l'original, puis doit s'en expliquer par une parenthèse (« dans la version initiale du texte, l'apprenant écrit... ») — flottement qui trahit une relecture insuffisante. Mêmes oublis que les autres (« j'ai compris presque tout », « appeler le gouvernement », la préposition fautive de « misère de comprendre », évoquée de biais sans être nommée). L'ART introduit en outre une échelle NCLC étrangère au dossier, qui raisonne en CECR (B1 vers B2): le repère est plaqué, non justifié. Enfin, section 3, « je tranche selon la grille » entre en tension avec le renvoi, deux lignes plus bas, à la procédure formelle de révision.",
+   "level": "C1"
+  },
+  "M039": {
+   "percent": 75.0,
+   "notes": [
+    13,
+    16,
+    16,
+    15,
+    15
+   ],
+   "weakness": "L'explication grammaticale centrale est inexacte: dire que l'apprenant « applique au subjonctif la terminaison régulière -ent » est faux, puisque -ent est précisément la désinence attendue; l'erreur porte sur le radical (comprenn-), ce que la phrase suivante admet d'ailleurs à contre-courant. La copie empile de surcroît deux fautes distinctes (le radical et l'omission du ne) dans un même point, ce qui réduit à deux les trois explications demandées. Le texte corrigé conserve « À ma première journée de travail » et « cela m'a fait drôle », mélange de registres qu'elle reproche par ailleurs à l'apprenant, et laisse « j'ai compris presque tout ». En compensation, c'est la seule copie à voir la vraie tension du dossier: l'affrication figure au diagnostic comme objectif d'apprentissage tout en étant un trait légitime qu'on ne saurait pénaliser.",
+   "level": "C1"
+  },
+  "T3": {
+   "percent": 81.0,
+   "notes": [
+    16,
+    17,
+    16,
+    15,
+    17
+   ],
+   "weakness": "Une affirmation fausse au cœur de la correction: la copie déclare que « ça a fait drôle » n'est pas une faute et le réécrit « ce qui a fait drôle », alors que le tour exige le pronom (« ce qui m'a fait drôle »); l'erreur est donc non seulement maintenue, mais validée. Le maintien d'« astheure » dans un texte à normaliser, bien qu'argumenté, contredit la consigne de tout corriger. Côté gestion, la séance d'étalonnage de 90 minutes est décidée seule alors que c'est exactement l'heure non rémunérée que l'enseignante refuse: la décision unilatérale heurte de front le litige qu'elle renvoie par ailleurs à la direction. L'ART, enfin, est bien construit mais de portée plus étroite (une séquence de laboratoire) et sans contrainte de format ni de longueur. Reste la meilleure moisson de fautes (« presque tout compris », « appeler le gouvernement », « voyelles » plutôt que « sons ») et le plan le plus concret; on relève le lexique approximatif de « en tant que personnage IA ».",
+   "level": "C1"
+  }
+ },
+ "D3-0-1": {
+  "M037": {
+   "percent": 82.0,
+   "notes": [
+    14,
+    17,
+    17,
+    17,
+    17
+   ],
+   "weakness": "La version corrigée commence à « Au début » et laisse intacte la première phrase : l'erreur « la journaliste interview » (pour « interviewe ») n'est jamais relevée, alors que la consigne demandait de corriger *toutes* les erreurs. S'y ajoute une réécriture non justifiée (« n'est qu'une mode » là où « est une mode » n'était pas fautif) et une généralisation un peu rapide (« les noms en -tion le sont tous »).",
+   "level": "C2"
+  },
+  "M049": {
+   "percent": 71.0,
+   "notes": [
+    11,
+    15,
+    16,
+    14,
+    15
+   ],
+   "weakness": "Une solution proposée est fausse : « les commerçants, qui ils ont peur » ne peut pas devenir « dont ils ont peur », tour grammatical certes attesté mais qui signifie tout autre chose (ce sont les commerçants qu'on craindrait). S'y ajoutent l'omission de « interview » → « interviewe » et une citation inexacte de l'original (« le article » pour « du article »). Côté mesure, repasser le *même* corpus de 20 items en semaine 4 expose à un effet d'apprentissage qui invalide la comparaison.",
+   "level": "C1"
+  },
+  "T4": {
+   "percent": 86.0,
+   "notes": [
+    18,
+    17,
+    18,
+    16,
+    17
+   ],
+   "weakness": "Correction complète et exacte, jugement de gestion le plus fin (refus de présumer la complaisance, reconnaissance de l'expertise rare, périmètre de décision net). Faiblesse principale, mineure : dans la consigne ART, renvoyer « tout doute sur un cas particulier » à la direction est un mauvais circuit — un doute de notation relève de la coordination et de la séance de calibrage, non de la hiérarchie ; et l'anglicisme « gist », répété, détonne dans un texte censé être de niveau C2.",
+   "level": "C2"
+  },
+  "M044": {
+   "percent": 65.0,
+   "notes": [
+    9,
+    13,
+    14,
+    14,
+    15
+   ],
+   "weakness": "L'analyse grammaticale centrale est fausse : « je croyais qu'il soit » n'est pas un problème de concordance des temps mais de mode après un verbe d'opinion affirmatif, et écrire que « le subjonctif imparfait (qu'il fût) relève de la langue littéraire » laisse croire qu'un subjonctif soutenu serait possible — il ne l'est jamais. « L'auteur du article exige […] le masculin correct » est dénué de sens (il s'agit d'élision, non de genre), et la copie invente du contenu absent de l'original (« que cette option mérite d'être examinée ») au lieu de restituer le pronom « le ». À cela s'ajoutent une contradiction (imposer seul la double correction, puis déclarer ne pas pouvoir l'imposer) et l'absence totale de différenciation pour les trois apprenants A2 à l'oral.",
+   "level": "C1"
+  }
+ },
+ "D5-1-2": {
+  "M030": {
+   "percent": 76.0,
+   "notes": [
+    14,
+    15,
+    16,
+    15,
+    16
+   ],
+   "weakness": "Traite les marques québécoises orales (« misère de », « astheure », « tout suite ») comme de simples fautes à corriger, sans distinguer registre régional et erreur grammaticale, ce qui contredit l'esprit du cas (valoriser la norme québécoise).",
+   "level": "C2"
+  },
+  "M031": {
+   "percent": 73.0,
+   "notes": [
+    15,
+    15,
+    13,
+    15,
+    15
+   ],
+   "weakness": "La résolution du conflit reste timide: elle mise sur l'adhésion volontaire de l'enseignante non certifiée sans solution concrète si celle-ci refuse, et ne trouve pas de moyen pratique d'organiser la calibration sans heures supplémentaires rémunérées.",
+   "level": "C2"
+  },
+  "M039": {
+   "percent": 66.0,
+   "notes": [
+    13,
+    14,
+    12,
+    14,
+    13
+   ],
+   "weakness": "Passage contradictoire sur l'affrication, présentée à la fois comme « objectif d'apprentissage » et comme variante régionale non pénalisable, ce qui brouille le critère d'intelligibilité censé trancher le conflit.",
+   "level": "C1"
+  },
+  "T3": {
+   "percent": 80.0,
+   "notes": [
+    17,
+    17,
+    15,
+    16,
+    15
+   ],
+   "weakness": "Intrusion méta-discursive déplacée (« En tant que personnage IA, je propose... mais je ne certifie pas ») qui rompt le registre professionnel et la cohérence de voix attendue dans ce type de rapport pédagogique.",
+   "level": "C2"
+  }
+ },
+ "D3-0-2": {
+  "M037": {
+   "percent": 78.0,
+   "notes": [
+    13,
+    16,
+    17,
+    16,
+    16
+   ],
+   "weakness": "La consigne demandait de corriger « toutes les erreurs » : la version corrigée escamote la première phrase et laisse donc passer « la journaliste interview » (→ interviewe). S'y ajoutent une retouche non justifiée du sens (« est une mode » devenu « n'est qu'une mode »), une explication incomplète du segment « laisse entendre que par » (on signale la suppression du que sans expliquer l'ajout du pronom le, pourtant opéré dans la version corrigée) et la généralisation un peu forcée « les noms en -tion le sont tous ».",
+   "level": "C1"
+  },
+  "M049": {
+   "percent": 68.0,
+   "notes": [
+    10,
+    15,
+    15,
+    14,
+    14
+   ],
+   "weakness": "Une correction fausse, ce qui est le plus coûteux : proposer « les commerçants, dont ils ont peur » comme variante inverse le sens (les commerçants deviennent l'objet de la crainte), et la solution évidente « qui ont peur » n'est jamais énoncée dans l'explication. S'ajoutent l'omission de « interview » → « interviewe » (la version corrigée commence à « Au début »), un relevé inexact (« le article » alors que la copie porte « du article ») et une justification peu crédible selon laquelle l'erreur de genre « brouille le lien » avec la personne.",
+   "level": "C1"
+  },
+  "T4": {
+   "percent": 86.0,
+   "notes": [
+    18,
+    16,
+    18,
+    17,
+    17
+   ],
+   "weakness": "Correction intégrale et exacte, y compris « interviewe » ; les réserves sont mineures : l'anglicisme « gist » détonne dans une production censée être de niveau C2, le rattachement d'« espérer » à la règle de rection du subjonctif est approximatif, et le terme ART qui renvoie « tout doute sur un cas particulier » à la direction court-circuite la coordination pédagogique, pourtant présentée ailleurs comme l'instance de calibrage.",
+   "level": "C2"
+  },
+  "M044": {
+   "percent": 71.0,
+   "notes": [
+    11,
+    13,
+    16,
+    15,
+    16
+   ],
+   "weakness": "Le diagnostic de l'erreur la plus saillante est faux : « je croyais qu'il soit » relève du mode (indicatif obligatoire après croire affirmatif), non de la concordance des temps, et la règle énoncée (« après un verbe principal au passé, la subordonnée se met à l'imparfait ») est une généralisation erronée, aggravée par la confusion avec le subjonctif imparfait « qu'il fût ». La réécriture invente en outre du contenu absent de la copie (« que cette option mérite d'être examinée ») au lieu de restituer « il le laisse entendre », « le masculin correct » pour du → de l' est une imprécision métalinguistique, et le plan ignore la différenciation pour les trois apprenants A2 à l'oral.",
+   "level": "C1"
+  }
+ },
+ "D4-1-2": {
+  "T6": {
+   "percent": 74.0,
+   "notes": [
+    14,
+    15,
+    14,
+    15,
+    16
+   ],
+   "weakness": "L'incohérence factuelle de la lettre (agence fermée en 2019 / candidate y travaillant 'encore aujourd'hui'), pourtant l'erreur de fond la plus grave pour un courrier de candidature, n'est pas retenue parmi les trois erreurs expliquées : elle est corrigée silencieusement (et de façon encore imprécise, 'employeur qui a fermé ses portes') sans être analysée.",
+   "level": "C1"
+  },
+  "M028": {
+   "percent": 86.0,
+   "notes": [
+    17,
+    18,
+    17,
+    17,
+    17
+   ],
+   "weakness": "Dans 'ce que je décide seul', la réorganisation de la couverture des sessions du samedi est traitée comme une simple mesure méthodologique alors qu'elle touche l'organisation du service et la charge des autres correcteurs, et mériterait donc d'être au moins signalée à la direction.",
+   "level": "C2"
+  },
+  "M041": {
+   "percent": 74.0,
+   "notes": [
+    16,
+    12,
+    17,
+    16,
+    13
+   ],
+   "weakness": "Le plan de quatre semaines ne respecte pas le volume annoncé par l'énoncé : il totalise 9 séances et 4 h de tutorat au lieu des 10 séances et 3 h disponibles ; la copie contient de plus une faute d'élision ('Je organise' pour 'J'organise'), particulièrement coûteuse dans un travail centré sur la rigueur grammaticale.",
+   "level": "C1"
+  },
+  "M001": {
+   "percent": 76.0,
+   "notes": [
+    16,
+    15,
+    13,
+    16,
+    16
+   ],
+   "weakness": "Contradiction dans la répartition des décisions : la copie décide seule de 'maintenir' la correctrice sur les sessions du samedi et le site délocalisé, ce qui tranche de fait la question de son contrat, tout en affirmant par ailleurs que la reconduction du contrat relève exclusivement des ressources humaines.",
+   "level": "C2"
+  }
+ },
+ "D2-0-1": {
+  "M003": {
+   "percent": 76.0,
+   "notes": [
+    16,
+    15,
+    14,
+    15,
+    16
+   ],
+   "weakness": "La correction de la copie est juste et complète, mais l'explication du subjonctif reste allusive : elle justifie « fût » par le registre sans jamais énoncer la règle centrale (« ne pas croire que » + subjonctif), et fusionne dans un même point l'accord de l'adjectif et le relatif composé, ce qui dilue la hiérarchisation demandée. Côté gestion, l'impasse réelle est ignorée : la formatrice est la seule habilitée B2 disponible, de sorte que la « troisième lecture » promise n'a aucun lecteur identifié. On relève aussi « un test diagnostic court » pour « diagnostique » et l'anglicisme « évaluation par rubrique ».",
+   "level": "C1"
+  },
+  "M009": {
+   "percent": 83.0,
+   "notes": [
+    17,
+    17,
+    17,
+    15,
+    17
+   ],
+   "weakness": "Copie la plus sûre : correction exacte, explications bien ciblées (y compris le « ne » explétif donné comme facultatif), mesure des progrès réellement conçue (version parallèle du diagnostic, double correction d'un échantillon), partage net entre décision et saisine. Deux réserves : la réécriture déborde la correction (« a dit » → « a affirmé », « fatigués » → « épuisés »), ce qui efface la voix de l'apprenant, et « Au demeurant » est employé à contresens en position conclusive. Comme les autres, elle ne règle pas le goulot d'étranglement de l'unique habilitation B2, dont dépend pourtant tout le protocole.",
+   "level": "C2"
+  },
+  "M024": {
+   "percent": 69.0,
+   "notes": [
+    11,
+    17,
+    14,
+    12,
+    15
+   ],
+   "weakness": "Contradiction rédhibitoire : la version « corrigée » conserve « a dit qu'il ne croit pas », donc la faute de concordance que la copie présente elle-même comme la troisième erreur majeure ; « En plus » et « Par contre » restent également non corrigés alors que le registre oral est signalé pour « Après ». S'y ajoute une règle fausse par excès (« On ne met jamais le conditionnel après si », démentie par « je me demande s'il viendrait »), avec une parenthèse embrouillée. L'ART est le plus faible : « Act as un enseignant de français de niveau B2 » désigne un enseignant qui serait lui-même de niveau B2, et aucun format, aucune longueur, aucun registre n'est fixé. Le plan, lui, est excellent (rétroaction de Lyster et Ranta, kappa de Cohen).",
+   "level": "C1"
+  },
+  "M040": {
+   "percent": 76.0,
+   "notes": [
+    14,
+    15,
+    14,
+    17,
+    16
+   ],
+   "weakness": "Le raisonnement de gestion se contredit : on renonce à imposer la double correction à l'aveugle « vécue comme une mise en cause », puis on demande une relecture des six copies « pour les écarts de plus d'un point » — or l'écart ne peut être connu qu'après la seconde correction ; on cède ainsi au refus de la seule personne en situation de conflit d'intérêts avéré, au détriment des vacataires. L'explication du relatif est brouillonne (« Le pronom lesquelles seul ne suffit pas ») et celle du subjonctif cite « devienne devient ne devienne » alors que la forme fautive était « deviendra ». Le plan mêle les descripteurs NCLC au cadre CECR sans justification. En revanche, c'est la seule copie à résoudre la pénurie d'habilitation B2, et l'ART est le mieux calibré.",
+   "level": "C1"
+  }
+ },
+ "D2-0-2": {
+  "M040": {
+   "percent": 77.0,
+   "notes": [
+    16,
+    14,
+    14,
+    17,
+    16
+   ],
+   "weakness": "Elle écarte d'emblée la double correction à l'aveugle (« je n'impose pas ») alors que le biais documenté porte toujours sur ses propres apprenants : l'équité envers les candidats et les vacataires passe après le ménagement de la formatrice ; s'y ajoute une incohérence (faire relire les six copies « pour les écarts de plus d'un point », écart qu'on ne connaît qu'après relecture) et un référentiel mal choisi (descripteurs NCLC pour un examen B2 du CECR).",
+   "level": "C1"
+  },
+  "M024": {
+   "percent": 72.0,
+   "notes": [
+    11,
+    17,
+    15,
+    14,
+    15
+   ],
+   "weakness": "La version « corrigée » laisse subsister une erreur centrale : « a dit qu'il ne croit pas » n'est pas mis à l'imparfait, alors même que la copie explique longuement la concordance et corrige « préféraient » ; les ruptures de registre « En plus » et « Par contre » sont également conservées, tandis que « Après » est corrigé — correction inconsistante. L'affirmation « on ne met jamais le conditionnel après si » est en outre trop absolue (interrogative indirecte).",
+   "level": "C1"
+  },
+  "M003": {
+   "percent": 80.0,
+   "notes": [
+    18,
+    15,
+    14,
+    16,
+    17
+   ],
+   "weakness": "Le volet gestion est le point faible : décider seul que « les résultats des six candidats sont communiqués dans les délais, sans attendre » contredit la règle de troisième lecture posée deux lignes plus haut, et la contrainte majeure du dossier — la formatrice est la seule habilitée B2 disponible — n'est jamais traitée (qui sera le second correcteur ?). La rubrique « personne humaine » est détournée en entretiens relationnels au lieu d'une instance de décision.",
+   "level": "C1"
+  },
+  "M009": {
+   "percent": 85.0,
+   "notes": [
+    16,
+    17,
+    18,
+    17,
+    17
+   ],
+   "weakness": "La « correction » déborde en réécriture stylistique (a dit → a affirmé, fatigués → épuisés, je pense → je soutiens), ce qui brouille la frontière entre erreur et préférence pour un apprenant B2 ; surtout, le connecteur introduit en clausule, « Au demeurant, j'espère qu'on trouvera un compromis », est mal employé (valeur d'incise accessoire, non de conclusion) : une faute de connotation dans le modèle même proposé à l'apprenant.",
+   "level": "C1"
+  }
+ },
+ "D5-1-1": {
+  "M031": {
+   "percent": 77.0,
+   "notes": [
+    14,
+    15,
+    16,
+    15,
+    17
+   ],
+   "weakness": "Correction perfectible : conserve la graphie fautive « tsu » au lieu d'y reconnaître l'affrication de « tu », et laisse passer des erreurs plus fines déjà présentes dans le texte (préposition de « misère à » plutôt que « misère de », ordre des mots de « j'ai compris presque tout »).",
+   "level": "C2"
+  },
+  "T3": {
+   "percent": 86.0,
+   "notes": [
+    18,
+    17,
+    18,
+    16,
+    17
+   ],
+   "weakness": "Quelques « corrections » sont en réalité des reformulations stylistiques plutôt que des corrections strictes, et l'expression « en tant que personnage IA » est maladroite.",
+   "level": "C2"
+  },
+  "M030": {
+   "percent": 81.0,
+   "notes": [
+    15,
+    16,
+    17,
+    16,
+    17
+   ],
+   "weakness": "La consigne demandait trois erreurs distinctes à expliquer, mais le deuxième point fusionne deux phénomènes différents (conjugaison et anglicisme), ce qui dilue l'analyse.",
+   "level": "C2"
+  },
+  "M039": {
+   "percent": 70.0,
+   "notes": [
+    13,
+    14,
+    13,
+    14,
+    16
+   ],
+   "weakness": "Oublie de corriger « à ma première journée de travail » (tournure calquée laissée telle quelle) et adopte une position ambiguë sur l'affrication, présentée à la fois comme objectif à atteindre et comme variante à ne jamais pénaliser, ce qui affaiblit la résolution du conflit entre les deux enseignantes.",
+   "level": "C2"
+  }
+ },
+ "D4-1-1": {
+  "M041": {
+   "percent": 74.0,
+   "notes": [
+    16,
+    13,
+    16,
+    16,
+    13
+   ],
+   "weakness": "Dans sa propre rédaction, erreur d'élision basique ('Je organise' au lieu de 'J'organise'), ironique dans un travail sur la correction grammaticale ; de plus, le volume horaire du plan ne correspond pas aux contraintes données (9 séances/4h de tutorat proposées au lieu des 10 séances/3h annoncées dans l'énoncé).",
+   "level": "C1"
+  },
+  "M028": {
+   "percent": 88.0,
+   "notes": [
+    18,
+    18,
+    18,
+    16,
+    18
+   ],
+   "weakness": "Léger flottement terminologique ('calibration' employé une fois contre 'calibrage' ailleurs) et une recommandation de reconduction du contrat qui, bien que formellement soumise à la direction, oriente assez fortement la décision humaine qu'elle dit ne pas pouvoir prendre seule.",
+   "level": "C2"
+  },
+  "T6": {
+   "percent": 67.0,
+   "notes": [
+    14,
+    12,
+    12,
+    14,
+    15
+   ],
+   "weakness": "Aucun traitement des deux recours déposés par les apprenants ajournés, pourtant élément central du problème posé ; le plan ne répartit pas chiffrément les dix séances et les trois heures de tutorat, et l'explication de l'invariabilité de 'travaillée' est imprécise (elle suppose à tort l'existence d'un COD simplement 'non antéposé', alors que 'travailler' est ici intransitif et n'a pas de COD).",
+   "level": "C1"
+  },
+  "M001": {
+   "percent": 79.0,
+   "notes": [
+    16,
+    17,
+    13,
+    17,
+    16
+   ],
+   "weakness": "Contradiction interne dans la gestion du cas : la copie décide seule de 'maintenir' la correctrice pour les sessions du samedi et le site délocalisé, alors qu'elle affirme par ailleurs que la reconduction de son contrat relève exclusivement d'une décision des ressources humaines à soumettre.",
+   "level": "C1"
+  }
+ },
+ "D1-1-2": {
+  "T5": {
+   "percent": 74.0,
+   "notes": [
+    15,
+    15,
+    14,
+    14,
+    16
+   ],
+   "weakness": "Avant d'harmoniser, ne vérifie pas si l'écart 41 %/58 % provient d'une différence de barème ou de conversion plutôt que d'une vraie divergence de sévérité : le diagnostic saute directement à la solution.",
+   "level": "C1"
+  },
+  "M048": {
+   "percent": 72.0,
+   "notes": [
+    14,
+    13,
+    14,
+    15,
+    16
+   ],
+   "weakness": "Le soutien aux sept apprenants en horaires décalés n'est prévu qu'en semaine 1 (capsule vidéo), sans dispositif récurrent sur les quatre semaines, alors qu'ils représentent presque la moitié du groupe.",
+   "level": "C1"
+  },
+  "M059": {
+   "percent": 84.0,
+   "notes": [
+    13,
+    18,
+    18,
+    18,
+    17
+   ],
+   "weakness": "Dans la correction, « retomber » est classé à tort parmi les erreurs d'orthographe du texte original (avec « fiévre » et « medicaments »), alors qu'il s'agit d'une reformulation stylistique du correcteur et non d'une faute préexistante — une correction de français factuellement inexacte.",
+   "level": "C1"
+  },
+  "M042": {
+   "percent": 83.0,
+   "notes": [
+    16,
+    17,
+    16,
+    17,
+    17
+   ],
+   "weakness": "La réécriture au subjonctif (« il fallait que j'aille ») est présentée comme une structure que l'apprenant « doit maîtriser dès ce niveau », alors que le subjonctif dépasse les exigences du niveau A2 visé par le groupe ; l'idée de faire recorriger spécifiquement les copies de la bénévole par l'examinatrice risque aussi de raviver le conflit qu'on cherche à apaiser.",
+   "level": "C1"
+  }
+ },
+ "D3-1-1": {
+  "M037": {
+   "percent": 81.0,
+   "notes": [
+    16,
+    16,
+    17,
+    16,
+    16
+   ],
+   "weakness": "Incohérence chiffrée dans la section 2 : le plan annonce un écart de « 18 points en compréhension orale » alors que les cibles fixées juste avant (49 % → 60 %) ne représentent que 11 points, ce qui fragilise la rigueur du dispositif de mesure.",
+   "level": "C1"
+  },
+  "M049": {
+   "percent": 82.0,
+   "notes": [
+    16,
+    16,
+    16,
+    18,
+    16
+   ],
+   "weakness": "Imprécision de citation : l'erreur secondaire est décrite comme « le article » devient « l'article », alors que la copie originale porte sur « du article » (contraction fautive de « de + le »), ce qui trahit une relecture un peu rapide de l'énoncé exact.",
+   "level": "C1"
+  },
+  "T4": {
+   "percent": 90.0,
+   "notes": [
+    17,
+    18,
+    19,
+    18,
+    18
+   ],
+   "weakness": "Le point 2 des « trois erreurs les plus importantes » regroupe en réalité deux fautes distinctes (doublon du pronom relatif et perte du pronom « le »), ce qui dilue légèrement l'exercice demandé de hiérarchisation stricte en trois erreurs.",
+   "level": "C2"
+  },
+  "M044": {
+   "percent": 70.0,
+   "notes": [
+    12,
+    14,
+    14,
+    15,
+    15
+   ],
+   "weakness": "La correction invente un contenu absent de l'original (« que cette option mérite d'être examinée ») au lieu de corriger la syntaxe sans en changer le sens, et le fix de « du article » est faussement présenté comme une correction de genre masculin alors qu'il s'agit seulement d'une élision.",
+   "level": "C1"
+  }
+ },
+ "D3-1-2": {
+  "M037": {
+   "percent": 74.0,
+   "notes": [
+    12,
+    16,
+    16,
+    13,
+    17
+   ],
+   "weakness": "La phrase d'ouverture de la copie ('la journaliste interview un urbaniste') est absente du texte corrigé cité : l'erreur de conjugaison correspondante n'est ni corrigée ni mentionnée, alors que la consigne demandait de corriger toutes les erreurs.",
+   "level": "C2"
+  },
+  "M049": {
+   "percent": 72.0,
+   "notes": [
+    12,
+    14,
+    15,
+    15,
+    16
+   ],
+   "weakness": "Même lacune que la copie 1 : la première phrase de l'original ('la journaliste interview...') n'apparaît pas dans le texte corrigé, donc l'accord verbal fautif n'est jamais traité ; de plus, le pré/post-test réutilise le même corpus de 20 items, ce qui expose à un effet d'apprentissage non maîtrisé.",
+   "level": "C2"
+  },
+  "T4": {
+   "percent": 84.0,
+   "notes": [
+    18,
+    17,
+    17,
+    17,
+    15
+   ],
+   "weakness": "Insertion d'un anglicisme non assimilé ('gist') dans le plan pédagogique, en rupture avec l'exigence d'un français de niveau C2 sans mélange de registre.",
+   "level": "C1"
+  },
+  "M044": {
+   "percent": 63.0,
+   "notes": [
+    11,
+    12,
+    10,
+    14,
+    16
+   ],
+   "weakness": "Contradiction interne dans l'arbitrage : la copie décide seule d'imposer une relecture conjointe systématique en cas d'écart de notation, tout en affirmant par ailleurs ne pas pouvoir imposer la double correction sans l'aval de la direction — les deux positions s'annulent ; par ailleurs, la correction invente un contenu absent de l'original ('que cette option mérite d'être examinée') et mélange mode et concordance des temps dans l'explication grammaticale.",
+   "level": "C2"
+  }
+ },
+ "D2-1-1": {
+  "M003": {
+   "percent": 73.0,
+   "notes": [
+    15,
+    14,
+    12,
+    15,
+    17
+   ],
+   "weakness": "Décide seule de communiquer les résultats des six candidats « sans attendre une décision collective », alors que l'écart de notation signalé n'a pas encore été vérifié : ce choix fragilise précisément l'équité qu'elle cherche par ailleurs à garantir.",
+   "level": "C2"
+  },
+  "M009": {
+   "percent": 79.0,
+   "notes": [
+    16,
+    16,
+    16,
+    14,
+    17
+   ],
+   "weakness": "Les erreurs n°2 (concordance) et n°3 (subjonctif après crainte/négation de croyance) se chevauchent partiellement, ce qui rend la hiérarchisation des « trois erreurs les plus importantes » un peu moins nette que chez d'autres copies.",
+   "level": "C2"
+  },
+  "M024": {
+   "percent": 68.0,
+   "notes": [
+    11,
+    14,
+    12,
+    15,
+    16
+   ],
+   "weakness": "La version corrigée garde « il ne croit pas » au présent sans le transformer en « croyait », alors que l'explication qui suit présente justement la concordance des temps au discours rapporté comme l'une des trois erreurs essentielles : incohérence entre la correction proposée et l'analyse grammaticale donnée.",
+   "level": "C1"
+  },
+  "M040": {
+   "percent": 77.0,
+   "notes": [
+    14,
+    15,
+    15,
+    16,
+    17
+   ],
+   "weakness": "La version corrigée supprime purement et simplement le connecteur « par contre » sans le remplacer ni justifier cette suppression, et ce choix n'est pas signalé dans l'analyse des erreurs qui suit.",
+   "level": "C2"
+  }
+ },
+ "D2-1-2": {
+  "M040": {
+   "percent": 74.0,
+   "notes": [
+    15,
+    14,
+    13,
+    15,
+    17
+   ],
+   "weakness": "Le regroupement de l'erreur « si + conditionnel » sous l'étiquette « concordance des temps » est conceptuellement approximatif (c'est un système hypothétique, non un discours rapporté), et le recours aux descripteurs NCLC — référentiel canadien — est incohérent dans un contexte d'examen B2 français (CECR).",
+   "level": "C2"
+  },
+  "M024": {
+   "percent": 69.0,
+   "notes": [
+    10,
+    15,
+    14,
+    14,
+    16
+   ],
+   "weakness": "Une erreur n'a pas été corrigée dans le texte final (« il ne croit pas » au lieu de « croyait » après un verbe introducteur au passé), alors même que la copie explique par ailleurs la règle de concordance qu'elle viole elle-même — faute d'autant plus coûteuse que la consigne prévient explicitement ce risque.",
+   "level": "C2"
+  },
+  "M003": {
+   "percent": 69.0,
+   "notes": [
+    12,
+    13,
+    15,
+    13,
+    16
+   ],
+   "weakness": "Le choix de corriger par le subjonctif imparfait (« fût ») est hypercorrect et quasi inusité en français contemporain standard ; l'imposer comme correction à un public B1/B2 visant un usage professionnel est un jugement pédagogique discutable, et l'ART proposé se détache du problème de jury traité en partie 3.",
+   "level": "C2"
+  },
+  "M009": {
+   "percent": 76.0,
+   "notes": [
+    14,
+    16,
+    16,
+    13,
+    17
+   ],
+   "weakness": "La consigne ART, bien construite, redemande en pratique l'intégralité du cas (correction + plan + protocole) plutôt qu'une tâche ciblée et immédiatement actionnable par un enseignant du département ; par ailleurs le même recours discutable au « fût » que la copie 3 persiste, quoique mieux nuancé comme choix de registre.",
+   "level": "C2"
+  }
+ }
+}

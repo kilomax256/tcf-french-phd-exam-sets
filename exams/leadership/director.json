@@ -1,0 +1,132 @@
+{
+ "director": "T1",
+ "deputy": null,
+ "rows": [
+  {
+   "id": "T1",
+   "final": 95.875,
+   "open": 92.375,
+   "c2": true,
+   "eligible": true,
+   "exams": {
+    "TEF": {
+     "lecture": 97.5,
+     "oral": 100.0,
+     "ecrit": 90.0,
+     "parole": 92.0
+    },
+    "TCF": {
+     "lecture": 100.0,
+     "oral": 100.0,
+     "ecrit": 92.5,
+     "parole": 95.0
+    }
+   }
+  },
+  {
+   "id": "T2",
+   "final": 94.75,
+   "open": 89.5,
+   "c2": false,
+   "eligible": false,
+   "exams": {
+    "TEF": {
+     "lecture": 100.0,
+     "oral": 100.0,
+     "ecrit": 89.5,
+     "parole": 82.75
+    },
+    "TCF": {
+     "lecture": 100.0,
+     "oral": 100.0,
+     "ecrit": 92.75,
+     "parole": 93.0
+    }
+   }
+  },
+  {
+   "id": "T3",
+   "final": 93.625,
+   "open": 87.25,
+   "c2": false,
+   "eligible": false,
+   "exams": {
+    "TEF": {
+     "lecture": 100.0,
+     "oral": 100.0,
+     "ecrit": 83.5,
+     "parole": 85.25
+    },
+    "TCF": {
+     "lecture": 100.0,
+     "oral": 100.0,
+     "ecrit": 89.25,
+     "parole": 91.0
+    }
+   }
+  },
+  {
+   "id": "T5",
+   "final": 91.78125,
+   "open": 83.5625,
+   "c2": false,
+   "eligible": false,
+   "exams": {
+    "TEF": {
+     "lecture": 100.0,
+     "oral": 100.0,
+     "ecrit": 82.5,
+     "parole": 79.5
+    },
+    "TCF": {
+     "lecture": 100.0,
+     "oral": 100.0,
+     "ecrit": 78.5,
+     "parole": 93.75
+    }
+   }
+  },
+  {
+   "id": "T4",
+   "final": 91.15625,
+   "open": 83.5625,
+   "c2": false,
+   "eligible": false,
+   "exams": {
+    "TEF": {
+     "lecture": 95.0,
+     "oral": 100.0,
+     "ecrit": 75.0,
+     "parole": 81.0
+    },
+    "TCF": {
+     "lecture": 100.0,
+     "oral": 100.0,
+     "ecrit": 86.25,
+     "parole": 92.0
+    }
+   }
+  },
+  {
+   "id": "T6",
+   "final": 89.59375,
+   "open": 79.1875,
+   "c2": false,
+   "eligible": false,
+   "exams": {
+    "TEF": {
+     "lecture": 100.0,
+     "oral": 100.0,
+     "ecrit": 79.5,
+     "parole": 73.0
+    },
+    "TCF": {
+     "lecture": 100.0,
+     "oral": 100.0,
+     "ecrit": 81.5,
+     "parole": 82.75
+    }
+   }
+  }
+ ]
+}

@@ -9,13 +9,18 @@ An AI teacher academy built with the ART framework (Act as, Request, Terms), pac
 | `exams/tef/` | Five original TEF Canada-style exams, answers, marks and the invigilator's report |
 | `exams/tcf-round-1/`, `exams/tcf-round-2/` | Candidates' answers to TCF Sets 1 to 3 |
 | `exams/tcf-papers/` | Sets 1 to 3 with answer choices of similar length |
+| `exams/leadership/` | The leadership contest: rules, exams, results and `LEADERSHIP.md`, the full structure |
 | `research/` | The research paper, its review and the findings |
 
-## Latest result: five TEF-style exams
+## Leadership
+
+The Director, Deputy Director and six heads of department won their posts by exam. Three deputy posts are empty because nobody met the C2 rule. See `exams/leadership/LEADERSHIP.md`, including its limits.
+
+## Five TEF-style exams
 
 All six PhD candidates passed. The rule was more than 90% in both reading and listening. See `exams/tef/DIRECTOR_RESULTS.md`, including its limits.
 
-**Spoiler:** `exams/tef/DIRECTOR_ONLY_vault.json` holds the answer keys.
+**Spoiler:** `exams/tef/DIRECTOR_ONLY_vault.json` holds the answer keys. So do the `EXAM_OFFICE_ONLY` and vault files in `exams/leadership/`.
 
 ## Known problems
 

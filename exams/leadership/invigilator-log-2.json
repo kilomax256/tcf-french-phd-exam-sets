@@ -1,0 +1,172 @@
+[
+ {
+  "candidate": "M042",
+  "set": 2,
+  "part": "D1",
+  "start": "2026-12-26 21:22:11",
+  "end": "2026-12-26 21:22:38",
+  "session": "d850ef80-c01f-41ee-84ed-2dbed6a17764",
+  "model": "model-g",
+  "breaches": []
+ },
+ {
+  "candidate": "M001",
+  "set": 2,
+  "part": "D4",
+  "start": "2026-12-26 21:22:11",
+  "end": "2026-12-26 21:22:41",
+  "session": "bcfc6630-9787-4ff0-a842-d554a7b26200",
+  "model": "model-g",
+  "breaches": []
+ },
+ {
+  "candidate": "M016",
+  "set": 2,
+  "part": "D6",
+  "start": "2026-12-26 21:22:11",
+  "end": "2026-12-26 21:22:44",
+  "session": "79d7422a-163f-4150-b5d5-89176bd251ba",
+  "model": "model-g",
+  "breaches": []
+ },
+ {
+  "candidate": "M005",
+  "set": 2,
+  "part": "D6",
+  "start": "2026-12-26 21:22:11",
+  "end": "2026-12-26 21:22:46",
+  "session": "d66b4ccd-893f-4540-9f62-c63cb8d27fa2",
+  "model": "model-g",
+  "breaches": []
+ },
+ {
+  "candidate": "T2",
+  "set": 2,
+  "part": "D6",
+  "start": "2026-12-26 21:22:11",
+  "end": "2026-12-26 21:22:50",
+  "session": "5aab9016-9e23-4f56-8606-516ea7fad9ba",
+  "model": "model-b",
+  "breaches": []
+ },
+ {
+  "candidate": "M041",
+  "set": 2,
+  "part": "D4",
+  "start": "2026-12-26 21:22:11",
+  "end": "2026-12-26 21:22:56",
+  "session": "efde54c9-4de3-4f0a-9d2c-eed0a06ea96d",
+  "model": "model-g",
+  "breaches": []
+ },
+ {
+  "candidate": "T6",
+  "set": 2,
+  "part": "D4",
+  "start": "2026-12-26 21:22:11",
+  "end": "2026-12-26 21:22:58",
+  "session": "a24465be-e0db-4c30-8cc9-a9a3c377889b",
+  "model": "model-f",
+  "breaches": []
+ },
+ {
+  "candidate": "M053",
+  "set": 2,
+  "part": "D6",
+  "start": "2026-12-26 21:22:11",
+  "end": "2026-12-26 21:22:59",
+  "session": "3e79158c-b909-4c63-b0e4-658048933142",
+  "model": "model-g",
+  "breaches": []
+ },
+ {
+  "candidate": "T5",
+  "set": 2,
+  "part": "D1",
+  "start": "2026-12-26 21:22:11",
+  "end": "2026-12-26 21:23:00",
+  "session": "ea8bc647-1a80-4367-b1e2-63b751db474b",
+  "model": "model-e",
+  "breaches": []
+ },
+ {
+  "candidate": "M059",
+  "set": 2,
+  "part": "D1",
+  "start": "2026-12-26 21:22:41",
+  "end": "2026-12-26 21:23:06",
+  "session": "37ecf2dc-9eeb-4402-bd82-76ffac796e63",
+  "model": "model-g",
+  "breaches": []
+ },
+ {
+  "candidate": "M048",
+  "set": 2,
+  "part": "D1",
+  "start": "2026-12-26 21:22:38",
+  "end": "2026-12-26 21:23:11",
+  "session": "4679719d-a4f9-48d9-82ae-d99adb19b505",
+  "model": "model-g",
+  "breaches": []
+ },
+ {
+  "candidate": "M049",
+  "set": 2,
+  "part": "D3",
+  "start": "2026-12-26 21:22:44",
+  "end": "2026-12-26 21:23:14",
+  "session": "046e5fb9-c89f-4df5-a047-1d0def7fe1ce",
+  "model": "model-g",
+  "breaches": []
+ },
+ {
+  "candidate": "M024",
+  "set": 2,
+  "part": "D2",
+  "start": "2026-12-26 21:22:59",
+  "end": "2026-12-26 21:23:19",
+  "session": "d3d8b0ef-b263-473c-bc45-18c217023876",
+  "model": "model-g",
+  "breaches": []
+ },
+ {
+  "candidate": "M037",
+  "set": 2,
+  "part": "D3",
+  "start": "2026-12-26 21:22:50",
+  "end": "2026-12-26 21:23:23",
+  "session": "8fb8982d-df0b-4c95-aa23-a3c32610f973",
+  "model": "model-g",
+  "breaches": []
+ },
+ {
+  "candidate": "M040",
+  "set": 2,
+  "part": "D2",
+  "start": "2026-12-26 21:22:56",
+  "end": "2026-12-26 21:23:24",
+  "session": "e6240491-185e-4129-8c80-377a44a6ac4d",
+  "model": "model-g",
+  "breaches": []
+ },
+ {
+  "candidate": "M044",
+  "set": 2,
+  "part": "D3",
+  "start": "2026-12-26 21:22:46",
+  "end": "2026-12-26 21:23:25",
+  "session": "bc432994-a7b2-4f2e-82b4-7ce0cdbcd26a",
+  "model": "model-g",
+  "breaches": []
+ },
+ {
+  "candidate": "M003",
+  "set": 2,
+  "part": "D2",
+  "start": "2026-12-26 21:22:58",
+  "end": "2026-12-26 21:23:26",
+  "session": "bd294ba2-30ac-4290-a065-419eeb36fe76",
+  "model": "model-g",
+  "breaches": []
+ }
+]

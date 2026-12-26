@@ -1,0 +1,1350 @@
+{
+ "key-oral-1": {
+  "1": "B",
+  "2": "C",
+  "3": "A",
+  "4": "D",
+  "5": "B",
+  "6": "A",
+  "7": "C",
+  "8": "D",
+  "9": "B",
+  "10": "A",
+  "11": "D",
+  "12": "C",
+  "13": "B",
+  "14": "A",
+  "15": "D",
+  "16": "C",
+  "17": "A",
+  "18": "B",
+  "19": "D",
+  "20": "C",
+  "21": "A",
+  "22": "B",
+  "23": "D",
+  "24": "C",
+  "25": "A",
+  "26": "D",
+  "27": "B",
+  "28": "C",
+  "29": "A",
+  "30": "D",
+  "31": "B",
+  "32": "C",
+  "33": "A",
+  "34": "D",
+  "35": "B",
+  "36": "A",
+  "37": "C",
+  "38": "D",
+  "39": "B"
+ },
+ "key-lecture-0": {
+  "1": "C",
+  "2": "A",
+  "3": "D",
+  "4": "B",
+  "5": "C",
+  "6": "D",
+  "7": "A",
+  "8": "B",
+  "9": "C",
+  "10": "D",
+  "11": "A",
+  "12": "B",
+  "13": "D",
+  "14": "C",
+  "15": "A",
+  "16": "B",
+  "17": "D",
+  "18": "B",
+  "19": "D",
+  "20": "B",
+  "21": "A",
+  "22": "C",
+  "23": "A",
+  "24": "A",
+  "25": "B",
+  "26": "C",
+  "27": "A",
+  "28": "D",
+  "29": "B",
+  "30": "C",
+  "31": "A",
+  "32": "D",
+  "33": "B",
+  "34": "C",
+  "35": "B",
+  "36": "D",
+  "37": "B",
+  "38": "A",
+  "39": "C"
+ },
+ "key-lecture-1": {
+  "1": "C",
+  "2": "A",
+  "3": "D",
+  "4": "B",
+  "5": "C",
+  "6": "D",
+  "7": "A",
+  "8": "B",
+  "9": "C",
+  "10": "D",
+  "11": "A",
+  "12": "B",
+  "13": "D",
+  "14": "C",
+  "15": "A",
+  "16": "B",
+  "17": "D",
+  "18": "B",
+  "19": "D",
+  "20": "B",
+  "21": "A",
+  "22": "C",
+  "23": "A",
+  "24": "A",
+  "25": "B",
+  "26": "C",
+  "27": "A",
+  "28": "D",
+  "29": "B",
+  "30": "C",
+  "31": "A",
+  "32": "D",
+  "33": "B",
+  "34": "C",
+  "35": "B",
+  "36": "D",
+  "37": "B",
+  "38": "A",
+  "39": "C"
+ },
+ "key-oral-0": {
+  "1": "B",
+  "2": "C",
+  "3": "A",
+  "4": "D",
+  "5": "B",
+  "6": "A",
+  "7": "C",
+  "8": "D",
+  "9": "B",
+  "10": "A",
+  "11": "D",
+  "12": "C",
+  "13": "B",
+  "14": "A",
+  "15": "D",
+  "16": "C",
+  "17": "A",
+  "18": "B",
+  "19": "D",
+  "20": "C",
+  "21": "A",
+  "22": "B",
+  "23": "D",
+  "24": "C",
+  "25": "A",
+  "26": "D",
+  "27": "B",
+  "28": "C",
+  "29": "A",
+  "30": "D",
+  "31": "B",
+  "32": "C",
+  "33": "A",
+  "34": "D",
+  "35": "B",
+  "36": "A",
+  "37": "C",
+  "38": "D",
+  "39": "B"
+ },
+ "TEF-ecrit-0-2": {
+  "T6": {
+   "percent": 80.0,
+   "notes": [
+    16,
+    16,
+    16,
+    17,
+    15
+   ],
+   "weakness": "Lourdeur et répétition dès l'attaque du premier argument : « Premièrement, l'objectif premier d'une entreprise privée demeure... » ; de plus, la coordination « dans le secteur ferroviaire britannique ou les résidences pour personnes âgées privatisées » laisse la préposition en suspens (il faudrait « ou dans les résidences »).",
+   "level": "C1"
+  },
+  "T3": {
+   "percent": 84.0,
+   "notes": [
+    17,
+    17,
+    16,
+    17,
+    17
+   ],
+   "weakness": "Flottement référentiel dans le deuxième argument : « Il faut rémunérer les actionnaires, rédiger des contrats complexes et payer des contrôleurs pour vérifier leur respect » — le sujet logique (la collectivité) n'est jamais nommé et « leur » renvoie à un antécédent éloigné ; le lexique reste par ailleurs volontairement simple, sans véritable prise de risque stylistique.",
+   "level": "C1"
+  },
+  "T5": {
+   "percent": 82.0,
+   "notes": [
+    16,
+    17,
+    16,
+    17,
+    16
+   ],
+   "weakness": "Pléonasme « ce jardin potager » (un potager est un jardin), et dans la première phrase l'insertion de « heureusement » entre le sujet et le verbe de la subordonnée — « sans qu'aucun blessé ne soit heureusement à déplorer » — crée une maladresse rythmique ; la section B frôle le minimum exigé (212 mots), ce qui limite le développement.",
+   "level": "C1"
+  },
+  "T1": {
+   "percent": 91.0,
+   "notes": [
+    19,
+    18,
+    18,
+    18,
+    18
+   ],
+   "weakness": "Attaque bancale de la lettre : « Lectrice ou lecteur, chacun de nous dépend chaque jour des services publics » mêle une apostrophe adressée au destinataire et un sujet à la première personne du pluriel, si bien que l'on ne sait plus qui parle à qui ; signalons aussi l'absence d'espace avant le point-virgule (« peut en changer; il ne peut pas »).",
+   "level": "C2"
+  },
+  "T2": {
+   "percent": 92.0,
+   "notes": [
+    19,
+    19,
+    18,
+    18,
+    18
+   ],
+   "weakness": "Deux imprécisions lexicales : « les compagnies privées des eaux » (on attendrait « les compagnies des eaux privatisées » ou « les distributeurs privés d'eau ») et « les clients les plus avantageux », où l'adjectif inverse le point de vue — ce sont les clients les plus rentables pour l'entreprise, non ceux qui lui sont avantageux.",
+   "level": "C2"
+  },
+  "T4": {
+   "percent": 76.0,
+   "notes": [
+    15,
+    16,
+    14,
+    16,
+    15
+   ],
+   "weakness": "Argument affaibli par une impropriété : « L'État doit payer des contrats complexes » — on paie un service ou la rédaction d'un contrat, non le contrat lui-même ; dans la section A, la justification de Mathieu (« Je pensais que la structure tiendrait, car le propriétaire m'avait donné son accord ») repose sur un lien logique peu convaincant, l'accord du propriétaire ne garantissant nullement la solidité de la charpente. Le vocabulaire demeure correct mais convenu.",
+   "level": "C1"
+  }
+ },
+ "TEF-ecrit-0-1": {
+  "T5": {
+   "percent": 83.0,
+   "notes": [
+    17,
+    17,
+    16,
+    17,
+    16
+   ],
+   "weakness": "Pléonasme dans « ce jardin potager » (Section A) et section B tout juste au-dessus du minimum (212 mots), ce qui donne des arguments justes mais un peu expédiés ; la formule finale « Je vous prie d'agréer, Monsieur, mes salutations distinguées » est tronquée (« l'expression de »).",
+   "level": "C1"
+  },
+  "T1": {
+   "percent": 91.0,
+   "notes": [
+    18,
+    19,
+    18,
+    18,
+    18
+   ],
+   "weakness": "L'ouverture « Lectrice ou lecteur, chacun de nous dépend chaque jour… » est une rupture de construction : l'apposition initiale ne se rattache à aucun sujet de la phrase. Ailleurs, la langue est remarquablement idiomatique (« l'économie d'aujourd'hui deviendra la facture de demain »).",
+   "level": "C2"
+  },
+  "T2": {
+   "percent": 89.0,
+   "notes": [
+    18,
+    18,
+    18,
+    17,
+    18
+   ],
+   "weakness": "« les compagnies privées des eaux » : l'ordre des mots est fautif, on attend « les compagnies des eaux privatisées » ou « les sociétés privées de distribution d'eau ». Par ailleurs, excellente exploitation d'exemples précis et datés.",
+   "level": "C1"
+  },
+  "T6": {
+   "percent": 78.0,
+   "notes": [
+    15,
+    16,
+    16,
+    16,
+    15
+   ],
+   "weakness": "Coordination bancale : « Les exemples ne manquent pas dans le secteur ferroviaire britannique ou les résidences pour personnes âgées privatisées » — la préposition « dans » n'est pas reprise devant le second terme. La lettre s'achève aussi brutalement sur le quatrième argument, sans phrase de clôture avant la formule de politesse, et la signature « Dr » détonne dans une lettre de lecteur.",
+   "level": "C1"
+  },
+  "T3": {
+   "percent": 80.0,
+   "notes": [
+    16,
+    16,
+    15,
+    17,
+    16
+   ],
+   "weakness": "Collocation maladroite : « La pièce a été recouverte de boue et de plants de tomates » — on ne « recouvre » pas une pièce de plants ; « jonchée de » conviendrait. Le propos de la section B reste solide mais le lexique demeure courant, sans véritable nuance lexicale.",
+   "level": "C1"
+  },
+  "T4": {
+   "percent": 74.0,
+   "notes": [
+    15,
+    15,
+    14,
+    16,
+    14
+   ],
+   "weakness": "« produire des profits » est une collocation impropre (on dit « dégager / réaliser des profits »). Le raisonnement, correct, procède par énumération de phrases courtes et juxtaposées, avec peu de subordination et une concession finale très brève, ce qui limite la densité du discours ; la section A (126 mots) s'achève sur une anecdote (couvertures et café) qui n'apporte rien à l'information.",
+   "level": "B2"
+  }
+ },
+ "TEF-parole-0-1": {
+  "T5": {
+   "percent": 82.0,
+   "notes": [
+    16,
+    17,
+    16,
+    17,
+    16
+   ],
+   "weakness": "Formulation bancale dans la section A : « pourriez-vous me dire de quel ordre de montant il s'agit ? » mélange maladroitement « de quel ordre » et « quel montant ». La section B, plus courte que la section A ne le laissait prévoir, épuise rapidement les objections (froid, incompétence, troc, horaire) sans vraiment approfondir l'argumentation.",
+   "level": "C1"
+  },
+  "T4": {
+   "percent": 78.0,
+   "notes": [
+    16,
+    16,
+    15,
+    15,
+    16
+   ],
+   "weakness": "Phrase fautive et confuse : « ou je t'en donne la moitié des miennes pour mon balcon » — double emploi du pronom « en » et de « des miennes », et complément « pour mon balcon » illogique dans une offre faite à l'ami. On relève aussi « ça nous donne même plus de graines », tournure comparative mal construite.",
+   "level": "C1"
+  },
+  "T2": {
+   "percent": 80.0,
+   "notes": [
+    16,
+    16,
+    16,
+    16,
+    16
+   ],
+   "weakness": "Répétition sonore immédiate et peu heureuse dès l'ouverture de la section B : « j'ai trouvé une sortie qui sort vraiment de l'ordinaire ». Par ailleurs, la prudence répétée face aux informations absentes (« le document n'indique aucun prix », « l'annonce ne mentionne pas de limite de places ») est honnête mais finit par affaiblir la force de conviction demandée.",
+   "level": "C1"
+  },
+  "T1": {
+   "percent": 93.0,
+   "notes": [
+    19,
+    18,
+    19,
+    18,
+    19
+   ],
+   "weakness": "Très peu de prise : signalons seulement « Quelle belle idée ! » lancé en plein échange téléphonique formel, commentaire affectif un peu déplacé dans une série de questions de renseignement, et une dernière réplique (« si je perds un orteil, c'est toi qui arroses mes plantes tout l'été ») dont la logique temporelle flotte légèrement. La maîtrise idiomatique (« si tu cognes des clous », « elles goûtent l'eau », « laisse le cactus reposer en paix ») et la souplesse du registre sont remarquables.",
+   "level": "C2"
+  },
+  "T3": {
+   "percent": 85.0,
+   "notes": [
+    17,
+    17,
+    17,
+    17,
+    17
+   ],
+   "weakness": "Incohérence pratique dans l'argumentation : « Il suffit d'arriver un peu tôt, vers 18 h » — or l'événement commence précisément à 18 h, ce qui ruine l'argument censé rassurer sur l'inscription sur place. L'enchaînement des objections reste aussi un peu mécanique (une objection, une réponse, suivant).",
+   "level": "C1"
+  },
+  "T6": {
+   "percent": 73.0,
+   "notes": [
+    15,
+    15,
+    14,
+    14,
+    15
+   ],
+   "weakness": "« Je trouve ça super atmosphérique, non ? » est un calque de l'anglais *atmospheric* : en français on dirait « ça crée une ambiance », « c'est une ambiance folle ». On note aussi « des variétés qu'on trouve plus au supermarché », où l'omission du « ne » se cumule avec une chute très orale généralisée (« t'es », « j'ai même pas », « personne s'attend »), acceptable par endroits mais qui, répétée, aplatit le registre au lieu de le colorer.",
+   "level": "C1"
+  }
+ },
+ "TEF-parole-0-2": {
+  "T3": {
+   "percent": 90.0,
+   "notes": [
+    18,
+    18,
+    18,
+    17,
+    19
+   ],
+   "weakness": "Après une tournure négative d'opinion, l'indicatif est employé à tort : « je ne pense pas qu'on s'ennuiera » appelle le subjonctif (« qu'on s'ennuie »). Par ailleurs, « ils vont nous surveiller de près » reste vague là où une reformulation (« un animateur encadre l'atelier ») aurait été plus précise. Prestation par ailleurs très riche, idiomatique et parfaitement adaptée aux deux registres.",
+   "level": "C1"
+  },
+  "T5": {
+   "percent": 79.0,
+   "notes": [
+    14,
+    16,
+    16,
+    17,
+    16
+   ],
+   "weakness": "La section B est nettement sous-développée : 420 mots pour dix minutes, avec seulement quatre objections traitées, alors que la consigne demande un véritable travail de conviction ; la copie est pénalisée pour cette insuffisance. S'ajoute une dislocation maladroite : « On va geler sur place, ton histoire », où le détachement final ne se rattache à rien de grammaticalement correct. La section A, en revanche, est exemplaire de tenue formelle.",
+   "level": "C1"
+  },
+  "T2": {
+   "percent": 85.0,
+   "notes": [
+    17,
+    17,
+    16,
+    18,
+    17
+   ],
+   "weakness": "Répétition fâcheuse dès la première réplique de la section B : « une sortie qui sort vraiment de l'ordinaire ». L'indication horaire est aussi flottante : l'annonce dit 18 h, la candidate dit « de six heures à minuit », puis « on arrive dès six heures », ce qui crée une ambiguïté matin/soir. On apprécie en revanche l'honnêteté constante face au document (« l'annonce ne précise pas les conditions »), qui est une vraie qualité de compréhension.",
+   "level": "C1"
+  },
+  "T1": {
+   "percent": 97.0,
+   "notes": [
+    19,
+    19,
+    20,
+    19,
+    20
+   ],
+   "weakness": "Faiblesse relevée, mineure et typographique : l'absence systématique d'espace avant les points d'interrogation et d'exclamation (« Auriez-vous quelques minutes? »), tolérée en usage québécois mais non normée. On note aussi un enchaînement par simple juxtaposition : « Ma mère garde des graines de haricots dans des petits pots, il y en a pour une armée ». Pour le reste, maîtrise remarquable : idiomatismes justes (« si tu cognes des clous », « elles goûtent l'eau », « laisse le cactus reposer en paix »), argumentation progressive, humour dosé, registres nettement différenciés.",
+   "level": "C2"
+  },
+  "T6": {
+   "percent": 76.0,
+   "notes": [
+    15,
+    15,
+    14,
+    16,
+    16
+   ],
+   "weakness": "« Je trouve ça super atmosphérique » est un calque de l'anglais : en français on dirait « ça crée une ambiance » ou « c'est très évocateur ». Le registre familier dérape par endroits au-delà de l'amical (« T'es malade ou quoi? », « Encore un truc végane sans goût? »), et les omissions du « ne » sont trop systématiques pour relever du seul oral spontané. La section A reste correcte mais les questions y sont juxtaposées sans véritable relance.",
+   "level": "B2"
+  },
+  "T4": {
+   "percent": 83.0,
+   "notes": [
+    17,
+    17,
+    16,
+    16,
+    17
+   ],
+   "weakness": "Pléonasme dans « je t'en donne la moitié des miennes » : il faut choisir entre « je t'en donne la moitié » et « je te donne la moitié des miennes ». On relève aussi une incohérence d'identité, le locuteur passant de « Candidat » en section A à « Candidate » en section B, et une formule bancale : « ça nous donne même plus de graines à partager ». L'argumentation, elle, est solide et les objections sont toutes traitées avec nuance.",
+   "level": "C1"
+  }
+ },
+ "TCF-ecrit-0-1": {
+  "T3": {
+   "percent": 95.0,
+   "notes": [
+    19,
+    19,
+    19,
+    19,
+    19
+   ],
+   "weakness": "Flottement terminologique entre « préregistrement » (tâche 3, §2), calque de l'anglais, et « préenregistrement » employé par le sujet lui-même ; la chute « elle la rend légitime » reste par ailleurs un peu elliptique, la confiance étant « légitimée » plutôt que « rendue légitime ».",
+   "level": "C2"
+  },
+  "T2": {
+   "percent": 95.0,
+   "notes": [
+    19,
+    19,
+    19,
+    19,
+    19
+   ],
+   "weakness": "Dans la tâche 2, « elle soumet à 412 recruteurs des lettres identiques, où seuls varient les erreurs et le diplôme » : outre la lourdeur de la double subordination, l'affirmation « des lettres identiques » contredit littéralement la variation annoncée dans la même phrase (il fallait « par ailleurs identiques »).",
+   "level": "C2"
+  },
+  "T1": {
+   "percent": 93.0,
+   "notes": [
+    19,
+    18,
+    19,
+    19,
+    18
+   ],
+   "weakness": "La tâche 2 omet la date et l'éditeur de l'ouvrage pourtant présenté comme récent, alors que la consigne demande une présentation vraisemblable ; on relève aussi l'imprécision de « les voyelles fermées s'assourdissent » là où la phonétique parle de dévoisement, l'assourdissement renvoyant plutôt à l'effet perçu.",
+   "level": "C2"
+  },
+  "T5": {
+   "percent": 84.0,
+   "notes": [
+    17,
+    17,
+    16,
+    17,
+    17
+   ],
+   "weakness": "Gentilé fautif : « l'ancrage reste presque exclusivement moncquois » — on attend « monctonien ». La tâche 3 reste par ailleurs la plus abstraite du lot : un seul exemple (les prépublications pandémiques), aucune donnée ni cas précis pour étayer le premier point de vue, contrairement à ce qu'exige la consigne.",
+   "level": "C1"
+  },
+  "T4": {
+   "percent": 89.0,
+   "notes": [
+    18,
+    18,
+    17,
+    18,
+    18
+   ],
+   "weakness": "« Les préimpressions sur la COVID-19 » : calque erroné de *preprints*, qui désigne en français des prépublications — d'autant plus visible que le reste du lexique métascientifique est juste. On note aussi l'ordre des mots maladroit de « des pistes de formation des correcteurs réalistes », où l'adjectif se rattache syntaxiquement au mauvais nom.",
+   "level": "C1"
+  },
+  "T6": {
+   "percent": 86.0,
+   "notes": [
+    17,
+    17,
+    17,
+    18,
+    17
+   ],
+   "weakness": "Erreur de raisonnement dans la tâche 3 : « le préenregistrement, par exemple, a contribué à révéler la crise de reproductibilité en psychologie sociale » inverse la chronologie — le préenregistrement est une réponse à cette crise, non son révélateur. L'enchaînement « assainissant ainsi le champ » affirme en outre, sans aucune modalisation, un résultat que la consigne invitait à présenter comme probable.",
+   "level": "C1"
+  }
+ },
+ "TEF-ecrit-1-1": {
+  "T5": {
+   "percent": 86.0,
+   "notes": [
+    16,
+    18,
+    17,
+    18,
+    17
+   ],
+   "weakness": "Les trois arguments restent assez abstraits et généraux, sans aucun exemple concret ou factuel pour les étayer, contrairement à des lettres qui citent des cas précis.",
+   "level": "C1"
+  },
+  "T1": {
+   "percent": 89.0,
+   "notes": [
+    18,
+    18,
+    18,
+    17,
+    18
+   ],
+   "weakness": "L'apostrophe d'ouverture « Lectrice ou lecteur, chacun de nous dépend... » est une formule maladroite et redondante pour amorcer une lettre au rédacteur, qui emploie ensuite le vouvoiement classique.",
+   "level": "C1"
+  },
+  "T2": {
+   "percent": 88.0,
+   "notes": [
+    18,
+    17,
+    18,
+    18,
+    17
+   ],
+   "weakness": "Le paragraphe de concession sur les mérites du privé est très bref et peu développé face à la richesse du reste de l'argumentation, ce qui déséquilibre légèrement la démonstration.",
+   "level": "C1"
+  },
+  "T6": {
+   "percent": 76.0,
+   "notes": [
+    15,
+    14,
+    16,
+    16,
+    15
+   ],
+   "weakness": "La lettre énumère ses arguments sans aucune nuance ni paragraphe de concession, et s'achève abruptement sur le dernier point sans phrase de synthèse avant la formule de politesse.",
+   "level": "B2"
+  },
+  "T3": {
+   "percent": 85.0,
+   "notes": [
+    17,
+    17,
+    17,
+    17,
+    17
+   ],
+   "weakness": "Le référent du pronom dans « payer des contrôleurs pour vérifier leur respect » reste ambigu, ce qui nuit légèrement à la clarté de la phrase.",
+   "level": "C1"
+  },
+  "T4": {
+   "percent": 73.0,
+   "notes": [
+    15,
+    16,
+    13,
+    15,
+    14
+   ],
+   "weakness": "La collocation « L'État doit payer des contrats complexes » est lexicalement imprécise (on rédige, négocie ou finance un contrat, mais on ne le « paie » pas directement), révélant une maîtrise encore approximative du vocabulaire socio-économique.",
+   "level": "B2"
+  }
+ },
+ "TEF-ecrit-1-2": {
+  "T6": {
+   "percent": 84.0,
+   "notes": [
+    17,
+    17,
+    17,
+    16,
+    17
+   ],
+   "weakness": "Rupture de parallélisme prépositionnel : « Les exemples ne manquent pas dans le secteur ferroviaire britannique ou les résidences pour personnes âgées privatisées » (il manque « dans » devant « les résidences »).",
+   "level": "C1"
+  },
+  "T3": {
+   "percent": 85.0,
+   "notes": [
+    17,
+    18,
+    17,
+    17,
+    16
+   ],
+   "weakness": "Rupture de registre dans une lettre formelle : « Ce n'est pas un défaut, c'est sa nature » — tournure orale/aphoristique peu adaptée au ton attendu.",
+   "level": "C1"
+  },
+  "T5": {
+   "percent": 79.0,
+   "notes": [
+    16,
+    16,
+    16,
+    16,
+    15
+   ],
+   "weakness": "Emploi peu naturel du pluriel dans « Plusieurs privatisations de transports ou d'énergie » (on attendrait « du transport », au singulier collectif) ; lettre sans signature finale.",
+   "level": "B2"
+  },
+  "T1": {
+   "percent": 89.0,
+   "notes": [
+    18,
+    18,
+    18,
+    18,
+    17
+   ],
+   "weakness": "Apostrophe initiale maladroite et peu idiomatique dans une lettre formelle : « Lectrice ou lecteur, chacun de nous dépend chaque jour des services publics. »",
+   "level": "C1"
+  },
+  "T2": {
+   "percent": 89.0,
+   "notes": [
+    18,
+    18,
+    18,
+    17,
+    18
+   ],
+   "weakness": "Collocation imprécise : « les compagnies privées des eaux » au lieu de « les compagnies privées de distribution d'eau » ou « les compagnies des eaux, privatisées ».",
+   "level": "C1"
+  },
+  "T4": {
+   "percent": 77.0,
+   "notes": [
+    16,
+    16,
+    15,
+    16,
+    14
+   ],
+   "weakness": "Collocation inexacte : « L'État doit payer des contrats complexes » (on dit plutôt « financer/payer pour des contrats » ou « assumer le coût de contrats complexes »).",
+   "level": "B2"
+  }
+ },
+ "TCF-ecrit-0-2": {
+  "T6": {
+   "percent": 82.0,
+   "notes": [
+    16,
+    17,
+    16,
+    17,
+    16
+   ],
+   "weakness": "Clôture de la tâche 1 inexacte : « un contexte francophone nord-américain difficilement généralisable » — ce n'est pas le contexte, mais les résultats, qui se généralisent mal ; de même, « le préenregistrement a contribué à révéler la crise de reproductibilité » intervertit cause et remède, et « assainissant ainsi le champ » est une affirmation non étayée, précisément ce que la consigne demandait d'éviter.",
+   "level": "C1"
+  },
+  "T4": {
+   "percent": 86.0,
+   "notes": [
+    18,
+    17,
+    16,
+    18,
+    17
+   ],
+   "weakness": "« Les préimpressions sur la COVID-19 » : calque de l'anglais *preprint*, le terme établi étant « prépublications » (le mot correct apparaît d'ailleurs dans la phrase suivante, ce qui souligne l'incohérence lexicale). Par ailleurs, le préambule « on la soupçonne aussi » laisse l'agent indéterminé là où la tâche appelait des points de vue identifiés.",
+   "level": "C1"
+  },
+  "T1": {
+   "percent": 95.0,
+   "notes": [
+    19,
+    19,
+    19,
+    19,
+    19
+   ],
+   "weakness": "Travail d'une grande maîtrise, où la modalisation est tenue de bout en bout (« que notre étude transversale ne peut toutefois démontrer », « demeure une hypothèse »). Réserve : « six locutrices de Saguenay » — la région exige l'article (« du Saguenay ») ; si la ville est visée, une précision eût évité l'ambiguïté. L'ouverture de la tâche 3 sur la propriété des voix enregistrées, brillante, reste un instant elliptique avant d'être raccordée au sujet.",
+   "level": "C2"
+  },
+  "T5": {
+   "percent": 82.0,
+   "notes": [
+    16,
+    17,
+    16,
+    17,
+    16
+   ],
+   "weakness": "« l'ancrage reste presque exclusivement moncquois » : le gentilé est « monctonien » ; la forme employée est une création. La tâche 3 pèche en outre par l'imprécision de ses preuves — « il est établi que plusieurs résultats célèbres n'ont pu être reproduits » ne nomme ni discipline, ni projet, ni date, alors que la consigne réclamait des exemples étayés.",
+   "level": "C1"
+  },
+  "T2": {
+   "percent": 93.0,
+   "notes": [
+    19,
+    18,
+    19,
+    18,
+    19
+   ],
+   "weakness": "Flottement dans le compte rendu : l'objet est introduit comme un article (« « La faute tolérée » (2025) », entre guillemets), puis désigné à trois reprises comme « l'ouvrage » et « le livre » — l'identification du genre éditorial, qui conditionne l'évaluation des preuves, reste donc incertaine. La langue, en revanche, est d'une justesse remarquable, jusqu'à l'analogie grammaticale de la conclusion.",
+   "level": "C2"
+  },
+  "T3": {
+   "percent": 88.0,
+   "notes": [
+    18,
+    18,
+    17,
+    17,
+    18
+   ],
+   "weakness": "« Le préregistrement limite l'ajustement des hypothèses » : calque de l'anglais, alors que le terme français — fourni par le sujet lui-même — est « préenregistrement ». La conclusion souffre aussi d'une imprécision notionnelle : « elle ne garantit pas la confiance, mais elle la rend légitime » — on ne rend pas une confiance légitime, on la fonde en raison ; le glissement affaiblit la chute.",
+   "level": "C1"
+  }
+ },
+ "TEF-parole-1-2": {
+  "T3": {
+   "percent": 86.0,
+   "notes": [
+    17,
+    17,
+    17,
+    18,
+    17
+   ],
+   "weakness": "Léger excès de connecteurs répétés ('Justement' revient plusieurs fois en section B), ce qui réduit un peu la variété lexicale malgré une langue par ailleurs très maîtrisée.",
+   "level": "C1"
+  },
+  "T5": {
+   "percent": 72.0,
+   "notes": [
+    14,
+    14,
+    14,
+    16,
+    14
+   ],
+   "weakness": "La section B reste trop brève et peu argumentée : l'ami cède presque sans résistance, ce qui limite la démonstration réelle de persuasion attendue par la consigne.",
+   "level": "B2"
+  },
+  "T2": {
+   "percent": 81.0,
+   "notes": [
+    16,
+    16,
+    16,
+    17,
+    16
+   ],
+   "weakness": "Tournure un peu calquée et maladroite : « Je ne vais pas te promettre que c'est gratuit » au lieu d'une formulation plus naturelle comme « je ne peux pas te garantir que ce sera gratuit ».",
+   "level": "C1"
+  },
+  "T1": {
+   "percent": 89.0,
+   "notes": [
+    18,
+    18,
+    18,
+    17,
+    18
+   ],
+   "weakness": "Confusion entre conditionnel et futur : « Est-ce que je serais seul en cabine le soir de la séance ? » aurait dû être au futur simple ('je serai'), la situation n'étant pas hypothétique.",
+   "level": "C1"
+  },
+  "T6": {
+   "percent": 71.0,
+   "notes": [
+    14,
+    14,
+    14,
+    15,
+    14
+   ],
+   "weakness": "Chute systématique du 'ne' de négation ('j'ai même pas de jardin', 'je sais pas, moi', 'c'est pas mieux que') : acceptable à l'oral familier, mais trop récurrente pour témoigner d'une pleine maîtrise grammaticale.",
+   "level": "B2"
+  },
+  "T4": {
+   "percent": 80.0,
+   "notes": [
+    16,
+    16,
+    16,
+    16,
+    16
+   ],
+   "weakness": "Quelques collocations approximatives, par exemple 'ça te ferait même des tomates cet été' au lieu de 'ça te donnerait/produirait des tomates'.",
+   "level": "C1"
+  }
+ },
+ "TCF-parole-0-1": {
+  "T2": {
+   "percent": 95.0,
+   "notes": [
+    19,
+    19,
+    19,
+    19,
+    19
+   ],
+   "weakness": "Expression approximative dans « La virgule fautive serait rare sous dix syllabes » : « sous » pour « en deçà de » ou « au-dessous de » est un raccourci impropre, surtout dans un passage qui prétend à la précision métrique. On relève aussi quelques phrases nominales très elliptiques (« Chaque tâtonnement, oui, ce serait excessif ») qui, à l'oral, passent, mais frôlent l'anacoluthe.",
+   "level": "C2"
+  },
+  "T4": {
+   "percent": 88.0,
+   "notes": [
+    18,
+    18,
+    17,
+    17,
+    18
+   ],
+   "weakness": "« la fidélité entre correcteurs en écriture seconde » est un calque opaque de l'anglais (second language writing) : en français on dirait « en production écrite en langue seconde ». Même gêne avec « devis » employé au sens de research design, compréhensible en contexte québécois mais non glosé devant un jury. Le lexique spécialisé est donc moins sûr que le raisonnement, lui excellent.",
+   "level": "C1"
+  },
+  "T6": {
+   "percent": 83.0,
+   "notes": [
+    17,
+    17,
+    16,
+    17,
+    16
+   ],
+   "weakness": "Instabilité de l'énonciation : le candidat dit partout « j'ai conduit », « mes données », puis glisse soudain à « selon nos données » dans la réponse sur le modèle en tandem. S'ajoute la phrase sans déterminant « Transparence imposée sans moyens équivaudrait à une injonction paradoxale », tournure journalistique fautive à l'écrit comme à l'oral soutenu. Le propos, par ailleurs, reste souvent une récitation de lieux communs de la science ouverte (réplicabilité, biais de publication) sans l'ancrage dans le projet qu'exigeait la tâche 3.",
+   "level": "C1"
+  },
+  "T5": {
+   "percent": 93.0,
+   "notes": [
+    19,
+    19,
+    18,
+    18,
+    19
+   ],
+   "weakness": "« les locuteurs les plus insécures » : l'adjectif « insécure » est un anglicisme non attesté en français standard — il fallait « les plus en insécurité linguistique ». Par ailleurs, l'apposition « son poids démographique, le plus lourd des minorités francophones hors Québec » boite (un poids n'est pas « le plus lourd des minorités » : il manque « de celui de »). Rhétorique remarquable, maîtrise lexicale très légèrement en retrait.",
+   "level": "C2"
+  },
+  "T3": {
+   "percent": 90.0,
+   "notes": [
+    18,
+    18,
+    18,
+    18,
+    18
+   ],
+   "weakness": "« Les premiers résultats sont encourageants, mais ils restent prudents » : la prudence est celle du chercheur, non des résultats — attribution fautive de la propriété au sujet grammatical. Autre relâchement, « la rétroaction asynchrone à l'oral reste un champ presque vierge » (une rétroaction n'est pas un champ ; il fallait « son étude »). Ce sont des scories isolées dans une copie d'une grande netteté argumentative, notamment sur la distinction entre l'effet du dispositif et la corrélation écoute/gain.",
+   "level": "C2"
+  },
+  "T1": {
+   "percent": 97.0,
+   "notes": [
+    19,
+    20,
+    19,
+    19,
+    20
+   ],
+   "weakness": "« il est probable que vous ayez dit » : avec « il est probable que », la norme demande l'indicatif (« que vous avez dit »), le subjonctif étant réservé à « il est possible / peu probable que ». Faute d'autant plus visible que le reste de la copie — l'ouverture en interpellation, la formule « L'effet survit à sa cause », l'aveu « c'est l'objection qui m'ébranle le plus » — témoigne d'un français d'une rare justesse.",
+   "level": "C2"
+  }
+ },
+ "TCF-parole-0-2": {
+  "T4": {
+   "percent": 94.0,
+   "notes": [
+    19,
+    19,
+    18,
+    19,
+    19
+   ],
+   "weakness": "Calque mal naturalisé : « la fidélité entre correcteurs en écriture seconde » décalque l'anglais *second language writing* ; en français on écrirait « dans l'écriture en langue seconde ». Ailleurs, « le dispositif sait la mettre à l'épreuve » personnifie le dispositif de façon un peu forcée.",
+   "level": "C2"
+  },
+  "T5": {
+   "percent": 93.0,
+   "notes": [
+    19,
+    18,
+    19,
+    18,
+    19
+   ],
+   "weakness": "L'emploi adjectival de « insécure » (« les locuteurs les plus insécures », « les sujets déjà insécures ») n'appartient pas au français standard ; la discipline dit « en situation d'insécurité linguistique ». Jargon toléré entre spécialistes, mais à signaler dans une soutenance.",
+   "level": "C2"
+  },
+  "T2": {
+   "percent": 93.0,
+   "notes": [
+    19,
+    19,
+    18,
+    19,
+    18
+   ],
+   "weakness": "Imprécision terminologique : « une courte épreuve complète le tout », « l'épreuve de ponctuation » — on attendait « tâche » ou « expérience », « épreuve » renvoyant à l'évaluation scolaire, ce qui brouille le statut du volet expérimental. Le cadre fictif, rappelé par « un pilote imaginaire », affaiblit aussi la force des résultats annoncés.",
+   "level": "C2"
+  },
+  "T3": {
+   "percent": 88.0,
+   "notes": [
+    18,
+    18,
+    17,
+    18,
+    17
+   ],
+   "weakness": "Collocation fautive : « Les premiers résultats sont encourageants, mais ils restent prudents » — ce sont les conclusions ou le chercheur qui sont prudents, non les résultats. De même, « des apprenants très fluides » calque l'anglais *fluent* (on dirait « d'une grande aisance »).",
+   "level": "C2"
+  },
+  "T6": {
+   "percent": 83.0,
+   "notes": [
+    17,
+    17,
+    16,
+    17,
+    16
+   ],
+   "weakness": "Instabilité de l'énonciation : le candidat passe de « mes données », « j'ai conduit » à « selon nos données » sans justification, alors qu'aucune équipe n'a été mentionnée. Le propos reste par ailleurs très proche d'un gabarit académique (« C'est une question essentielle », « Absolument »), avec peu d'exemples concrets tirés du terrain, ce qui donne un discours correct mais plus convenu que personnel.",
+   "level": "C1"
+  },
+  "T1": {
+   "percent": 94.0,
+   "notes": [
+    19,
+    19,
+    19,
+    18,
+    19
+   ],
+   "weakness": "« il est probable que vous ayez dit » : avec « il est probable que », le français demande l'indicatif (« que vous avez dit »), le subjonctif étant réservé à « il est possible/peu probable que » — faute d'autant plus visible que la phrase suivante, « Il est possible aussi que l'une des voyelles ait... », fait le bon choix.",
+   "level": "C2"
+  }
+ },
+ "TCF-parole-1-1": {
+  "T2": {
+   "percent": 93.0,
+   "notes": [
+    19,
+    18,
+    19,
+    19,
+    18
+   ],
+   "weakness": "Collocation légèrement calquée : « ceux qui bâtiront sur lui » pour désigner les chercheurs s'appuyant sur un résultat, tournure un peu artificielle en français standard.",
+   "level": "C2"
+  },
+  "T4": {
+   "percent": 92.0,
+   "notes": [
+    19,
+    19,
+    18,
+    18,
+    18
+   ],
+   "weakness": "Le terme répété « écriture seconde » (au lieu de « écrit en langue seconde » ou « production écrite en L2 ») est une formulation imprécise qui prête à confusion avec l'acquisition de l'écriture elle-même.",
+   "level": "C2"
+  },
+  "T6": {
+   "percent": 79.0,
+   "notes": [
+    16,
+    15,
+    16,
+    17,
+    15
+   ],
+   "weakness": "Organisation trop mécanique : presque chaque réponse suit le même schéma « D'abord... Ensuite... Enfin... », ce qui donne un discours scolaire et répétitif plutôt que la fluidité argumentative attendue au niveau le plus élevé.",
+   "level": "C1"
+  },
+  "T5": {
+   "percent": 95.0,
+   "notes": [
+    19,
+    19,
+    19,
+    19,
+    19
+   ],
+   "weakness": "Emploi du verbe « corréler » de façon absolue (« l'insécurité ne corrèle pas ») est un usage techniciste à la limite de l'anglicisme, plus fréquent en anglais statistique qu'en français académique standard.",
+   "level": "C2"
+  },
+  "T3": {
+   "percent": 91.0,
+   "notes": [
+    18,
+    18,
+    18,
+    19,
+    18
+   ],
+   "weakness": "Phrase finale de la réponse sur la contribution scientifique (« Un résultat qui délimite le champ d'efficacité d'une pratique n'est pas marginal pour les enseignants qui doivent choisir où investir leur temps ») est syntaxiquement chargée et perd en clarté par rapport au reste du texte.",
+   "level": "C2"
+  },
+  "T1": {
+   "percent": 95.0,
+   "notes": [
+    19,
+    19,
+    19,
+    19,
+    19
+   ],
+   "weakness": "Dans l'introduction phonétique, l'enchaînement de phrases très courtes et juxtaposées (« Il est probable que... Il est possible aussi que... ») crée un léger effet haché qui tranche avec la fluidité soutenue du reste de la production.",
+   "level": "C2"
+  }
+ },
+ "TEF-parole-1-1": {
+  "T5": {
+   "percent": 85.0,
+   "notes": [
+    17,
+    16,
+    17,
+    18,
+    17
+   ],
+   "weakness": "Dans la section A, la quasi-totalité des questions suit la même formule (« Pourriez-vous me dire/préciser… »), ce qui manque de variété syntaxique malgré un contenu solide.",
+   "level": "C1"
+  },
+  "T4": {
+   "percent": 83.0,
+   "notes": [
+    17,
+    16,
+    17,
+    17,
+    16
+   ],
+   "weakness": "La persuasion de la section B suit un schéma très mécanique objection/réponse point par point, ce qui nuit un peu à la spontanéité attendue dans un échange amical.",
+   "level": "C1"
+  },
+  "T2": {
+   "percent": 85.0,
+   "notes": [
+    17,
+    17,
+    17,
+    17,
+    17
+   ],
+   "weakness": "Redondance stylistique dès l'ouverture : « une sortie qui sort vraiment de l'ordinaire » répète la même racine lexicale de façon maladroite.",
+   "level": "C1"
+  },
+  "T1": {
+   "percent": 89.0,
+   "notes": [
+    18,
+    17,
+    18,
+    18,
+    18
+   ],
+   "weakness": "Léger relâchement du registre formel dans la section A avec l'interjection « Tant mieux! », un peu trop familière pour un appel en « vous ».",
+   "level": "C2"
+  },
+  "T3": {
+   "percent": 80.0,
+   "notes": [
+    16,
+    16,
+    16,
+    17,
+    15
+   ],
+   "weakness": "Quelques interjections informelles (« Ah, formidable! ») viennent rompre ponctuellement le registre soutenu attendu au téléphone formel.",
+   "level": "C1"
+  },
+  "T6": {
+   "percent": 72.0,
+   "notes": [
+    14,
+    14,
+    14,
+    15,
+    15
+   ],
+   "weakness": "Incohérence de contenu dans la section B : l'amie dit vivre en appartement sans jardin, puis la candidate lui suppose un balcon sans qu'elle le confirme, ce qui fragilise la logique de l'argumentation.",
+   "level": "B2"
+  }
+ },
+ "TCF-parole-1-2": {
+  "T4": {
+   "percent": 94.0,
+   "notes": [
+    19,
+    19,
+    19,
+    19,
+    18
+   ],
+   "weakness": "Tournure prépositionnelle légèrement incorrecte : « les copies proviennent d'un seul établissement, par échantillon de convenance » (on attendrait « selon un échantillon de convenance »).",
+   "level": "C2"
+  },
+  "T5": {
+   "percent": 94.0,
+   "notes": [
+    18,
+    19,
+    19,
+    19,
+    19
+   ],
+   "weakness": "Imprécision référentielle dans l'état des connaissances : le concept de « marché linguistique » est attribué à Labov alors qu'il est d'origine bourdieusienne.",
+   "level": "C2"
+  },
+  "T2": {
+   "percent": 91.0,
+   "notes": [
+    18,
+    18,
+    18,
+    19,
+    18
+   ],
+   "weakness": "Style parfois trop elliptique à l'oral, par exemple « la presse a été relue : l'absence de virgule y renseigne sur le réviseur autant que sur l'auteur », qui nuit légèrement à la fluidité du propos.",
+   "level": "C2"
+  },
+  "T3": {
+   "percent": 95.0,
+   "notes": [
+    19,
+    19,
+    19,
+    19,
+    19
+   ],
+   "weakness": "Structuration répétitive par « d'abord / ensuite / enfin » dans presque chaque réponse, qui donne un ton légèrement mécanique à l'argumentation.",
+   "level": "C2"
+  },
+  "T6": {
+   "percent": 86.0,
+   "notes": [
+    17,
+    17,
+    17,
+    18,
+    17
+   ],
+   "weakness": "Tournure peu idiomatique : « l'exigence de transparence restera vécue comme une charge supplémentaire » (on attendrait plutôt « continuera d'être perçue comme »), révélatrice d'une langue académique correcte mais moins idiomatique que dans les autres copies.",
+   "level": "C1"
+  },
+  "T1": {
+   "percent": 94.0,
+   "notes": [
+    19,
+    19,
+    19,
+    19,
+    18
+   ],
+   "weakness": "Quelques formulations trop littéraires pour le registre scientifique attendu, comme « L'effet survit à sa cause », qui flirtent avec l'aphorisme plutôt qu'avec l'exposé académique rigoureux.",
+   "level": "C2"
+  }
+ },
+ "TCF-ecrit-1-2": {
+  "T6": {
+   "percent": 78.0,
+   "notes": [
+    15,
+    16,
+    15,
+    17,
+    15
+   ],
+   "weakness": "Glissement logique dans 'un contexte francophone nord-américain difficilement généralisable' : c'est la portée des résultats, non le contexte lui-même, qui peut ou non se généraliser ; par ailleurs le développement de la Tâche 3 reste correct mais peu étayé par des exemples datés ou nommés, contrairement aux autres copies.",
+   "level": "C1"
+  },
+  "T4": {
+   "percent": 86.0,
+   "notes": [
+    17,
+    17,
+    17,
+    18,
+    17
+   ],
+   "weakness": "L'opposition des deux thèses dans la Tâche 3 est amenée de façon un peu mécanique ('Selon une première thèse... Selon la thèse inverse...'), ce qui donne par moments un air d'exercice scolaire malgré la grande précision des exemples (COVID, Climategate, réplication 2015).",
+   "level": "C1"
+  },
+  "T1": {
+   "percent": 90.0,
+   "notes": [
+    18,
+    18,
+    18,
+    18,
+    18
+   ],
+   "weakness": "Collocation légèrement approximative : 'une imitation de Paris aurait dû emporter les deux traits' (on attendrait plutôt 'toucher' ou 'affecter'), seule imperfection notable dans un ensemble remarquablement précis et cohérent d'une tâche à l'autre.",
+   "level": "C2"
+  },
+  "T5": {
+   "percent": 72.0,
+   "notes": [
+    14,
+    15,
+    14,
+    15,
+    14
+   ],
+   "weakness": "Néologisme non conventionnel 'moncquois' pour qualifier ce qui relève de Moncton (on attendrait 'monctonien'), révélateur d'un vocabulaire un peu moins maîtrisé que dans les autres copies malgré une argumentation globalement solide.",
+   "level": "C1"
+  },
+  "T2": {
+   "percent": 90.0,
+   "notes": [
+    18,
+    18,
+    18,
+    18,
+    18
+   ],
+   "weakness": "Légère ambiguïté syntaxique dans 'elle se prive de comparer le poids de la nature des fautes à celui du statut, pourtant au cœur de sa thèse', où le référent de l'apposition finale reste incertain ; imperfection mineure dans un ensemble par ailleurs très maîtrisé, avec une belle unité thématique entre les trois tâches.",
+   "level": "C2"
+  },
+  "T3": {
+   "percent": 79.0,
+   "notes": [
+    16,
+    16,
+    16,
+    16,
+    15
+   ],
+   "weakness": "Apposition maladroite dans 'une pratique que la crise de la reproductibilité en psychologie a mise au jour', dont le référent ('une pratique') reste flou par rapport à la proposition précédente ; l'ensemble demeure cependant solide et bien informé (référence à la plateforme IRIS).",
+   "level": "C1"
+  }
+ },
+ "TCF-ecrit-1-1": {
+  "T3": {
+   "percent": 95.0,
+   "notes": [
+    19,
+    19,
+    19,
+    19,
+    19
+   ],
+   "weakness": "Légère répétition du marqueur modal « sans doute » à deux reprises rapprochées dans la tâche 3, qui nuit modestement à la variété de la modalisation par ailleurs très maîtrisée.",
+   "level": "C2"
+  },
+  "T2": {
+   "percent": 93.0,
+   "notes": [
+    19,
+    18,
+    19,
+    19,
+    18
+   ],
+   "weakness": "La formulation elliptique « les institutions devraient le reconnaître » (tâche 3) laisse le référent du pronom « le » légèrement implicite, ce qui demande un effort de relecture.",
+   "level": "C2"
+  },
+  "T1": {
+   "percent": 92.0,
+   "notes": [
+    18,
+    19,
+    19,
+    18,
+    18
+   ],
+   "weakness": "Le titre de l'ouvrage cité en tâche 2 (« La Voyelle surveillée ») n'est signalé par aucune marque typographique (italique ou guillemets), contrairement à l'usage attendu dans un compte rendu académique.",
+   "level": "C2"
+  },
+  "T5": {
+   "percent": 76.0,
+   "notes": [
+    16,
+    16,
+    15,
+    14,
+    15
+   ],
+   "weakness": "Erreur d'accord en nombre dans la tâche 1 (« la perception de la légitimité de son propre parler » pour des élèves au pluriel, au lieu de « leur propre parler ») et adjectif non standard « moncquois » en tâche 2 (on attendrait « monctonien »).",
+   "level": "C1"
+  },
+  "T4": {
+   "percent": 84.0,
+   "notes": [
+    18,
+    17,
+    18,
+    14,
+    17
+   ],
+   "weakness": "Absence systématique de l'espace requise avant les signes doubles (?, ;, :) dans les trois tâches, faute d'orthotypographie récurrente malgré une grande sophistication par ailleurs.",
+   "level": "C1"
+  },
+  "T6": {
+   "percent": 80.0,
+   "notes": [
+    16,
+    17,
+    16,
+    16,
+    15
+   ],
+   "weakness": "L'exemple censé illustrer l'instrumentalisation de la science en tâche 3 (« comme on l'a observé lors de controverses climatiques ») reste vague et non référencé, alors que la consigne demande des exemples précis, contrairement aux cas nommés par d'autres candidats.",
+   "level": "C1"
+  }
+ }
+}

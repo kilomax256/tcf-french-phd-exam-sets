@@ -1,0 +1,610 @@
+{
+ "D6-0-2": {
+  "M005": {
+   "percent": 75.0,
+   "notes": [
+    13,
+    15,
+    15,
+    16,
+    16
+   ],
+   "weakness": "Elle ne livre aucune version corrigée complète de la lettre alors que la consigne exige de « corriger toutes les erreurs », et son relevé laisse passer l'absence d'élision (« parce que une » pour « parce qu'une ») ainsi que le calque « Finalement » en tête de conclusion. L'explication de « peu de » est en outre approximative (« quantité négative » au lieu de faible quantité). Décision de rejuger seul les soixante copies prise sans en mesurer la charge imposée au correcteur qui menace de partir.",
+   "level": "C1"
+  },
+  "M053": {
+   "percent": 74.0,
+   "notes": [
+    14,
+    17,
+    16,
+    13,
+    14
+   ],
+   "weakness": "Deux fautes de correction la pénalisent : elle impose « Madame, Monsieur, j'ai » en minuscule, contraire à l'usage épistolaire français (nouvelle ligne et majuscule après la formule d'appel), et annonce « après si, on emploie l'imparfait » avant d'illustrer par un plus-que-parfait. Sa propre langue fléchit gravement avec « Son apprécié ne suffit pas », inacceptable à un niveau C2. L'ART se trompe enfin de destinataire : la consigne devait s'adresser à l'enseignant, non faire jouer le chef de département.",
+   "level": "C1"
+  },
+  "M016": {
+   "percent": 83.0,
+   "notes": [
+    17,
+    16,
+    17,
+    15,
+    18
+   ],
+   "weakness": "Le traitement de « peu des moyens » n'apparaît que dans la réécriture, sans jamais figurer au relevé commenté, alors que l'élision retenue à sa place pèse moins lourd. La structure de la section B, besoin explicitement déclaré par le groupe, est reléguée à une demi-séance de la semaine 3. Le raisonnement confond par ailleurs note d'examen blanc et note « engageante », puisque aucune correction interne n'a de valeur officielle. Quelques lourdeurs (« ne relève pas d'un choix de département »).",
+   "level": "C2"
+  }
+ },
+ "D4-0-1": {
+  "M041": {
+   "percent": 80.0,
+   "notes": [
+    16,
+    16,
+    17,
+    14,
+    17
+   ],
+   "weakness": "Elle réécrit la copie au lieu de la corriger: suppression silencieuse de « En effet » et refonte de la formule de remerciement, alors que sa propre consigne ART ordonne de « ne pas modifier le texte de l'apprenant » — contradiction interne. La formule finale fautive (« Veuillez agréer, Madame, Monsieur, ... ») n'est pas rétablie, et la virgule parasite de « après avoir, payé », corrigée en silence, disparaît de l'analyse au profit d'un troisième point qui agrège deux erreurs distinctes.",
+   "level": "C1"
+  },
+  "M001": {
+   "percent": 78.0,
+   "notes": [
+    15,
+    17,
+    16,
+    16,
+    14
+   ],
+   "weakness": "Une faute d'élision dans une copie consacrée à la grammaire: « option que je écarte » (pour « que j'écarte ») — défaut rédhibitoire sur ce sujet. S'y ajoute une correction fausse: « ou bien » n'est nullement « redondant avec ou », c'est une locution attestée du registre soigné; sanctionner l'apprenant sur ce point est une erreur de correcteur. La formule de congé incomplète n'est pas relevée. En revanche, c'est la seule copie à expliquer la virgule intruse et à proposer des indicateurs réellement mesurables (erreurs pour cent mots, tâche identique en entrée et en sortie).",
+   "level": "C1"
+  },
+  "T6": {
+   "percent": 81.0,
+   "notes": [
+    17,
+    16,
+    14,
+    16,
+    18
+   ],
+   "weakness": "Le jugement de gestion est le maillon faible: fixer seul un écart toléré d'un point et discuter « jusqu'à consensus » revient à imposer la grille à un collègue qui la refuse, et l'évocation d'un retrait d'habilitation ignore la contrainte centrale de l'énoncé — ce formateur est le seul habilité et son département ne peut s'en passer. Sur le plan linguistique, l'explication du subjonctif passé est imprécise (le procès est antérieur à celui de la principale, non « au moment de l'énonciation »), et la virgule parasite, corrigée dans le texte, n'est pas expliquée. C'est la seule copie à rétablir la formule de congé complète.",
+   "level": "C2"
+  }
+ },
+ "D4-0-2": {
+  "M041": {
+   "percent": 82.0,
+   "notes": [
+    15,
+    16,
+    17,
+    17,
+    17
+   ],
+   "weakness": "Elle réécrit la copie de l'apprenant au-delà de la correction (suppression de « En effet », remplacement de la clausule par « dans les meilleurs délais ») alors que sa propre consigne ART interdit de modifier le texte, et elle ne relève jamais la virgule fautive d'« après avoir, payé » ni l'absence de « Madame, Monsieur » dans la formule finale ; son troisième « point important » agglomère en outre deux fautes distinctes.",
+   "level": "C2"
+  },
+  "T6": {
+   "percent": 77.0,
+   "notes": [
+    15,
+    15,
+    15,
+    16,
+    16
+   ],
+   "weakness": "L'explication du subjonctif est inexacte (« le procès est antérieur au moment de l'énonciation » : l'antériorité se mesure par rapport à la principale, non à l'énonciation) et la virgule parasite d'« après avoir, payé » est corrigée en silence, sans jamais figurer dans l'analyse ; le plan, enfermé dans un tableau, ignore la contrainte réelle des 11 séances et des absences.",
+   "level": "C2"
+  },
+  "M001": {
+   "percent": 71.0,
+   "notes": [
+    13,
+    16,
+    15,
+    14,
+    13
+   ],
+   "weakness": "Elle invente une faute inexistante — « ou bien » présenté comme redondant, alors que la locution est parfaitement standard — et modifie la copie en conséquence ; s'y ajoute une faute d'élision dans sa propre rédaction (« option que je écarte ») et une formulation inversée de la règle (« Envoyés et choisie reprennent le pronom que »), ce qui fragilise l'autorité linguistique de l'ensemble.",
+   "level": "C1"
+  }
+ },
+ "D1-0-1": {
+  "M048": {
+   "percent": 71.0,
+   "notes": [
+    14,
+    13,
+    12,
+    16,
+    16
+   ],
+   "weakness": "Le montage proposé (échange d'affectations pour que la formatrice examine « des apprenants qu'elle n'enseigne plus ») contourne la lettre du règlement sans en respecter l'esprit : elle reste l'enseignante qui les a préparés, donc le conflit d'intérêts subsiste. S'y ajoutent une erreur de calcul (deux séances retirées de douze laissent dix séances, non neuf), l'absence de version corrigée intégrale alors que la consigne l'exigeait, et l'emploi fautif de « bailleur » pour « financeur », report sémantique de la copie d'apprenant.",
+   "level": "C1"
+  },
+  "M042": {
+   "percent": 77.0,
+   "notes": [
+    15,
+    15,
+    15,
+    16,
+    16
+   ],
+   "weakness": "La hiérarchisation des trois erreurs majeures écarte la confusion passé composé / imparfait, pourtant corrigée dans la version révisée et signalée comme récurrence du groupe, au profit d'une orthographe d'accent ; et la justification de cet accent est confuse (« se mémorise par la paire pièce/pièces » n'explique rien de l'accent grave). Reste aussi le calque « Je veux beaucoup apprendre le français », non idiomatique, et une résolution qui suspend tout à un délai que le financeur peut refuser, sans envisager l'examinateur externe.",
+   "level": "C1"
+  },
+  "M059": {
+   "percent": 72.0,
+   "notes": [
+    9,
+    16,
+    16,
+    16,
+    15
+   ],
+   "weakness": "La copie invente une faute absente de l'original (« une appartement » : le texte porte bien « un appartement ») et se contredit gravement en saluant comme un acquis la « bonne maîtrise de l'imparfait descriptif (j'habitais) », alors que « j'habitais » est précisément sa propre correction de « j'ai habité » — la seule faute d'aspect du texte est ainsi transformée en réussite. L'allusion aux niveaux NCLC est par ailleurs hors contexte dans un dispositif français.",
+   "level": "C1"
+  }
+ },
+ "D6-0-1": {
+  "M005": {
+   "percent": 74.0,
+   "notes": [
+    12,
+    15,
+    15,
+    16,
+    16
+   ],
+   "weakness": "La consigne 1 n'est pas remplie : aucune version corrigée de la lettre n'est produite et plusieurs erreurs restent intactes, dont l'absence d'élision (« parce que une » pour « parce qu'une »), l'ordre « gérer mieux » au lieu de « mieux gérer » et le calque « Finalement » employé comme marqueur d'énumération (pour « Enfin »). Les trois explications données sont justes, mais la couverture est lacunaire ; accessoirement, le seuil de troisième lecture fixé à « un niveau et demi » reproduit exactement l'écart constaté et laisserait donc passer l'essentiel du biais.",
+   "level": "C1"
+  },
+  "M016": {
+   "percent": 84.0,
+   "notes": [
+    17,
+    15,
+    17,
+    17,
+    18
+   ],
+   "weakness": "Le choix du troisième « point majeur » est discutable : l'élision de « parce qu'une » est une faute de surface, alors que « peu des moyens » (corrigé dans le texte mais non commenté) relève d'une véritable méconnaissance du régime des quantifieurs. Par ailleurs, le plan sous-dote l'habileté la plus faible du groupe : avec 48 % en expression écrite et une demande explicite portant sur la structure de la section B, celle-ci n'apparaît qu'en fin de semaine 3, derrière un étalonnage des correcteurs qui occupe la première semaine.",
+   "level": "C2"
+  },
+  "M053": {
+   "percent": 68.0,
+   "notes": [
+    11,
+    17,
+    15,
+    12,
+    13
+   ],
+   "weakness": "Une correction fausse : la copie remplace « Madame, Monsieur, J'ai » par « j'ai » en minuscule, alors que l'usage épistolaire français impose précisément l'inverse — alinéa et majuscule après la formule d'appel. S'y ajoutent une imprécision (« après si, on emploie l'imparfait », contredite par le « si j'avais eu » proposé juste après, qui est un plus-que-parfait), l'anglicisme « Finalement » laissé tel quel, une faute propre à la copie (« Son apprécié ne suffit pas ») et un ART mal ciblé, puisque la consigne devait s'adresser à un enseignant du département alors qu'elle fait endosser le rôle de chef de département.",
+   "level": "C1"
+  }
+ },
+ "D4-1-1": {
+  "M041": {
+   "percent": 81.0,
+   "notes": [
+    15,
+    16,
+    17,
+    16,
+    17
+   ],
+   "weakness": "La troisième « faute la plus importante » mélange deux erreurs sans lien (accord de « se passer » et conjugaison de « j'écris »), avec une justification de gravité fondée sur la position dans la phrase plutôt que sur la règle grammaticale.",
+   "level": "C2"
+  },
+  "M001": {
+   "percent": 76.0,
+   "notes": [
+    17,
+    17,
+    15,
+    14,
+    13
+   ],
+   "weakness": "Erreur d'élision non corrigée dans sa propre rédaction : « option que je écarte » au lieu de « que j'écarte », ce qui contredit le niveau de maîtrise affiché par ailleurs.",
+   "level": "C1"
+  },
+  "T6": {
+   "percent": 79.0,
+   "notes": [
+    17,
+    16,
+    15,
+    14,
+    17
+   ],
+   "weakness": "Traitement du conflit entre correcteurs moins approfondi sur l'arbitrage temporel (harmoniser avant ou après juin) et section Terms de l'ART assez sommaire par rapport au reste de la copie.",
+   "level": "C2"
+  }
+ },
+ "D4-1-2": {
+  "M041": {
+   "percent": 81.0,
+   "notes": [
+    16,
+    16,
+    17,
+    15,
+    17
+   ],
+   "weakness": "Dans l'explication des « trois fautes les plus importantes », le troisième point mélange deux erreurs distinctes (l'accord de « se passer » et la conjugaison de « j'écris ») au lieu de les isoler, et la confusion ce/se n'est jamais nommée comme telle — ce qui nuit à la précision pédagogique attendue.",
+   "level": "C2"
+  },
+  "T6": {
+   "percent": 83.0,
+   "notes": [
+    17,
+    17,
+    16,
+    16,
+    17
+   ],
+   "weakness": "Incohérence factuelle entre le nombre de mots annoncé en en-tête (674) et le total indiqué en fin de copie (798), révélant un manque de rigueur dans la relecture — un défaut d'autant plus gênant que la copie exige elle-même la rigueur de la correction d'autrui.",
+   "level": "C2"
+  },
+  "M001": {
+   "percent": 68.0,
+   "notes": [
+    13,
+    15,
+    13,
+    14,
+    13
+   ],
+   "weakness": "Faute d'élision manifeste : « option que je écarte » au lieu de « que j'écarte », erreur basique inattendue à ce niveau ; par ailleurs, la confusion ce/se est mal analysée, présentée comme un simple « accord du sujet » alors qu'il s'agit d'une confusion homophonique entre pronom démonstratif et pronom réfléchi.",
+   "level": "B2"
+  }
+ },
+ "D3-0-1": {
+  "M044": {
+   "percent": 82.0,
+   "notes": [
+    16,
+    16,
+    17,
+    16,
+    17
+   ],
+   "weakness": "La concordance des temps (« j'ai compris qu'il est plutôt critique », après « j'ai cru qu'il était ») n'est ni corrigée ni discutée, alors qu'elle est l'un des points les plus formateurs de la copie ; le glissement de « par contre » à « en revanche » est opéré en silence, sans explication de registre. Dans l'ART, le « contexte d'immigration » est une donnée inventée, absente du dossier.",
+   "level": "C1"
+  },
+  "M037": {
+   "percent": 71.0,
+   "notes": [
+    13,
+    13,
+    16,
+    14,
+    15
+   ],
+   "weakness": "Les diagnostics grammaticaux sont approximatifs ou faux : « défend » appelle un accent, non une « correction de radical » ; « essaye » n'est pas fautif en soi, seule l'élision l'est ; et surtout « le journaliste il parle » est rangé parmi les fautes d'« inattention » alors qu'il s'agit d'une structure orale ou d'un transfert de L1, erreur d'analyse lourde pour un enseignant. S'y ajoutent une redondance (« son position » traité deux fois) et une arithmétique fausse du plan (« trois séances par semaine », incompatible avec douze séances sur sept semaines).",
+   "level": "C1"
+  },
+  "M049": {
+   "percent": 73.0,
+   "notes": [
+    14,
+    13,
+    17,
+    16,
+    13
+   ],
+   "weakness": "Une faute d'accord dans une copie exigée en C2 : « une grille qu'elle a contribuée à écrire » (le participe reste invariable, « que » étant complément de « écrire »). La correction confond par ailleurs erreur et préférence stylistique : « inachevées » pour « non terminées », « explicitement » pour « clairement », « À l'écoute » pour « Quand j'écoute » réécrivent des formulations correctes, ce qui brouille le retour fait à l'apprenant. Le plan, enfin, n'utilise que six séances sur les dix disponibles, sans justification tenable.",
+   "level": "C1"
+  }
+ },
+ "D1-0-2": {
+  "M059": {
+   "percent": 72.0,
+   "notes": [
+    11,
+    15,
+    16,
+    16,
+    14
+   ],
+   "weakness": "La correction est minée par une faute fabriquée et une contradiction : elle range « une appartement » parmi les fautes alors que la copie porte bien « un appartement », puis félicite l'apprenante de sa « bonne maîtrise de l'imparfait descriptif (j'habitais) » — or « j'habitais » est la correction apportée par la copie elle-même, l'original disant « j'ai habité ». S'y ajoute une justification incohérente (l'accord muet « s'entend mal à l'écrit ») et une référence aux « niveaux NCLC », cadre canadien étranger au contexte rennais.",
+   "level": "C1"
+  },
+  "M042": {
+   "percent": 77.0,
+   "notes": [
+    15,
+    15,
+    15,
+    16,
+    16
+   ],
+   "weakness": "La version corrigée est exacte et complète, mais le classement des trois erreurs majeures manque la hiérarchie attendue : deux des trois rubriques portent sur l'accord en genre, et la confusion passé composé / imparfait — pourtant corrigée dans le texte et identifiée comme récurrence centrale du groupe — disparaît du commentaire au profit d'un accent grave assorti d'un procédé mnémotechnique vide (« la paire pièce/pièces »). Le volet gestion, par ailleurs sensé et humain, n'envisage jamais l'examinateur habilité extérieur, piste la moins coûteuse.",
+   "level": "C1"
+  },
+  "M048": {
+   "percent": 66.0,
+   "notes": [
+    13,
+    13,
+    12,
+    14,
+    14
+   ],
+   "weakness": "Le règlement du problème se contredit et se fragilise : la copie annonce décider seule « l'échange des affectations », puis soumet à la direction « la validation de l'échange ». Surtout, la permutation ne lève le conflit qu'en apparence — la formatrice a préparé ces candidats pendant toute la formation, un échange à quatre semaines de l'épreuve relève du contournement formel et prive le groupe du soir de son enseignante au moment décisif. S'ajoutent une analyse fausse (« à le propriétaire » présenté comme une hésitation entre *le* et *lui*, alors qu'il s'agit de la contraction obligatoire), un kappa de Cohen calculé sur 20 % de quatorze copies, soit trois, et l'emploi de « bailleur » pour le financeur.",
+   "level": "C1"
+  }
+ },
+ "D3-0-2": {
+  "M049": {
+   "percent": 79.0,
+   "notes": [
+    16,
+    16,
+    17,
+    16,
+    14
+   ],
+   "weakness": "Le texte exige un français C2 mais en commet une faute d'accord notable : « une grille qu'elle a contribuée à écrire » (contribuer étant intransitif, le participe reste invariable : « contribué »). S'y ajoutent « En quelle qualité j'agis » au lieu de « agis-je » et une typographie fautive (« arbitre? »). Sur le fond, le troisième « point » d'explication agglomère quatre erreurs hétérogènes (régime prépositionnel, élision, accord sujet-verbe, genre du nom), ce qui esquive la consigne « explique les trois plus importantes » en les comptant comme une seule.",
+   "level": "C1"
+  },
+  "M037": {
+   "percent": 70.0,
+   "notes": [
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "weakness": "Une explication fausse, la plus coûteuse des trois copies : « “Après les exemples” inverse la démarche décrite » — or l'original dit bien « d'abord de repérer le ton, après les exemples », où « après » vaut « ensuite » ; l'ordre est juste, seul le registre du connecteur est en cause. S'ajoutent deux imprécisions métalinguistiques : « défend » relèverait d'une « correction de radical » alors qu'il s'agit d'un simple accent manquant, et « essaye » est traité comme une négligence alors que la seule faute est l'absence d'élision (« je essaye »). Le plan contredit enfin les données : « trois séances par semaine » pour douze séances étalées sur sept semaines.",
+   "level": "C1"
+  },
+  "M044": {
+   "percent": 73.0,
+   "notes": [
+    14,
+    16,
+    14,
+    13,
+    16
+   ],
+   "weakness": "La version corrigée laisse subsister « j'ai compris qu'il est plutôt critique » sans un mot d'explication : le choix est défendable (le point de vue du journaliste reste vrai), mais la copie ne le justifie pas et paraît donc avoir omis le point grammatical le plus discutable du texte, juste à côté de « j'ai cru qu'il était neutre ». La consigne ART invente par ailleurs un « contexte d'immigration » absent du dossier et ne fixe aucune contrainte de format ou de longueur. Le volet gestion ne prévoit enfin aucune issue si la collègue la plus ancienne refuse de co-rédiger, ni aucune mesure de protection des apprenants déjà certifiés sous deux protocoles. Mélange de « tu » et de « Corrigez aussi ».",
+   "level": "C1"
+  }
+ },
+ "D3-1-1": {
+  "M044": {
+   "percent": 76.0,
+   "notes": [
+    16,
+    15,
+    14,
+    14,
+    17
+   ],
+   "weakness": "Le traitement du conflit avec la collègue la plus ancienne et de la question d'équité reste correct mais assez convenu et peu développé, moins approfondi que ce qu'exigeait un cas de gestion aussi sensible.",
+   "level": "C2"
+  },
+  "M037": {
+   "percent": 68.0,
+   "notes": [
+    12,
+    14,
+    15,
+    14,
+    13
+   ],
+   "weakness": "Les « trois erreurs les plus importantes » ne sont pas réellement isolées : le troisième point agglomère plusieurs fautes distinctes (régime verbal, genre, conjugaison) et sa formulation finale est syntaxiquement confuse ; de plus, « par contre » est présenté à tort comme une erreur grammaticale alors qu'il s'agit d'une question de registre.",
+   "level": "C1"
+  },
+  "M049": {
+   "percent": 78.0,
+   "notes": [
+    14,
+    16,
+    17,
+    15,
+    16
+   ],
+   "weakness": "Le point 1, censé isoler les trois erreurs les plus importantes, regroupe en réalité plusieurs fautes distinctes (régime, genre, conjugaison) sous un même numéro, ce qui dilue la rigueur de l'analyse malgré la richesse et la finesse du reste de la copie.",
+   "level": "C2"
+  }
+ },
+ "D3-1-2": {
+  "M049": {
+   "percent": 84.0,
+   "notes": [
+    17,
+    16,
+    17,
+    16,
+    18
+   ],
+   "weakness": "Les « trois erreurs les plus importantes » regroupent en réalité plusieurs fautes hétérogènes sous une seule rubrique (point 3 : préposition, conjugaison, genre mélangés), ce qui dilue l'exercice demandé d'isoler et d'expliquer distinctement trois erreurs.",
+   "level": "C2"
+  },
+  "M037": {
+   "percent": 75.0,
+   "notes": [
+    15,
+    12,
+    15,
+    16,
+    17
+   ],
+   "weakness": "Le plan de quatre semaines contredit la contrainte donnée (12 séances réparties sur sept semaines) en concentrant les douze séances sur les quatre premières semaines à raison de trois par semaine, ce qui ne laisse rien pour les semaines 5 à 7 pourtant prévues.",
+   "level": "C2"
+  },
+  "M044": {
+   "percent": 73.0,
+   "notes": [
+    11,
+    15,
+    16,
+    15,
+    16
+   ],
+   "weakness": "La version corrigée laisse subsister l'erreur de concordance des temps (« j'ai compris qu'il est » au lieu de « qu'il était »), qui n'est ni corrigée ni même mentionnée parmi les trois erreurs principales, alors que la consigne demandait de corriger toutes les erreurs de la copie.",
+   "level": "C1"
+  }
+ },
+ "D1-1-2": {
+  "M059": {
+   "percent": 77.0,
+   "notes": [
+    13,
+    16,
+    16,
+    16,
+    16
+   ],
+   "weakness": "Invente une erreur absente de la copie source (« une appartement »), alors que le texte écrit déjà correctement « un appartement » : l'exercice de correction s'appuie sur une faute fictive.",
+   "level": "C1"
+  },
+  "M042": {
+   "percent": 82.0,
+   "notes": [
+    16,
+    17,
+    15,
+    17,
+    17
+   ],
+   "weakness": "Classe l'erreur d'accent de « piéces » sous « le genre des noms et des adjectifs », catégorisation linguistiquement inexacte qui mélange orthographe et accord.",
+   "level": "C1"
+  },
+  "M048": {
+   "percent": 75.0,
+   "notes": [
+    15,
+    13,
+    17,
+    15,
+    15
+   ],
+   "weakness": "Erreur de calcul dans le plan : sur 12 séances dont 2 (6 h) réservées à l'examen blanc et à la remédiation, il reste 10 séances pour le programme, et non neuf comme annoncé — incohérent avec son propre découpage hebdomadaire.",
+   "level": "C1"
+  }
+ },
+ "D1-1-1": {
+  "M048": {
+   "percent": 80.0,
+   "notes": [
+    14,
+    17,
+    16,
+    16,
+    17
+   ],
+   "weakness": "Dans l'analyse des pronoms, confond deux phénomènes distincts en les présentant comme 'la même hésitation entre le et lui' : l'erreur dans « à le propriétaire » est un défaut de contraction (à+le=au), pas une confusion COD/COI comme dans « je le demande ». L'explication grammaticale est donc imprécise sur un point central.",
+   "level": "C2"
+  },
+  "M042": {
+   "percent": 79.0,
+   "notes": [
+    14,
+    17,
+    15,
+    15,
+    18
+   ],
+   "weakness": "N'identifie pas la confusion passé composé/imparfait (« j'ai habité » → « j'habitais ») parmi les trois erreurs les plus importantes, alors qu'elle est explicitement citée comme récurrence du groupe et qu'elle est corrigée silencieusement dans la réécriture ; la troisième catégorie d'erreur mélange en outre accord d'adjectif (chère/cher) et accent orthographique (piéces/pièces), deux phénomènes de nature différente.",
+   "level": "C2"
+  },
+  "M059": {
+   "percent": 67.0,
+   "notes": [
+    9,
+    13,
+    14,
+    15,
+    16
+   ],
+   "weakness": "Contient deux inexactitudes factuelles sur le texte source : elle invente une faute absente de la copie (« une appartement », alors que l'original écrit correctement « un appartement ») et affirme que « j'habitais » figurait dans l'original comme preuve de bonne maîtrise de l'imparfait, alors que l'original portait « j'ai habité » — une erreur que la copie corrige elle-même sans s'en rendre compte, ce qui est contradictoire.",
+   "level": "C1"
+  }
+ },
+ "D6-1-1": {
+  "M005": {
+   "percent": 68.0,
+   "notes": [
+    12,
+    15,
+    12,
+    14,
+    15
+   ],
+   "weakness": "La copie n'offre pas de réécriture complète de la lettre et omet une erreur réelle (« parce que une note », faute d'élision) ; de plus, elle décide seule de refaire relire les soixante copies, alors que le cas souligne que cette opération, coûteuse et sensible pour des candidats payants, mérite d'être arbitrée avec la direction.",
+   "level": "C2"
+  },
+  "M016": {
+   "percent": 82.0,
+   "notes": [
+    17,
+    16,
+    17,
+    15,
+    17
+   ],
+   "weakness": "Le rôle choisi pour la consigne ART (« Act as un correcteur ») s'écarte de la consigne demandée (« pour un enseignant du département ») ; c'est la seule imprécision notable dans une copie par ailleurs très maîtrisée.",
+   "level": "C2"
+  },
+  "M053": {
+   "percent": 70.0,
+   "notes": [
+    16,
+    15,
+    14,
+    13,
+    12
+   ],
+   "weakness": "La copie contient elle-même une faute de langue (« Son apprécié ne suffit pas à justifier... », participe employé fautivement comme nom), ce qui est particulièrement pénalisant dans un exercice centré sur la rigueur grammaticale ; par ailleurs la consigne ART fait agir l'IA comme chef de département plutôt que comme enseignant, ce qui s'écarte de la demande.",
+   "level": "C1"
+  }
+ },
+ "D6-1-2": {
+  "M005": {
+   "percent": 66.0,
+   "notes": [
+    12,
+    14,
+    12,
+    13,
+    15
+   ],
+   "weakness": "L'erreur d'élision « parce que une » (→ « parce qu'une ») n'est corrigée nulle part ni mentionnée, alors que la consigne exige de corriger toutes les erreurs; en outre, la décision de rejuger seul les soixante copies est justifiée en affirmant que les notes « n'ont aucune incidence », ce qui élude plutôt que résout l'enjeu financier posé par l'énoncé.",
+   "level": "C1"
+  },
+  "M053": {
+   "percent": 67.0,
+   "notes": [
+    12,
+    16,
+    16,
+    11,
+    12
+   ],
+   "weakness": "L'explication de l'erreur la plus importante est factuellement fausse (« après si, on emploie l'imparfait », alors que le texte corrigé utilise un plus-que-parfait « j'avais eu »), et la copie commet elle-même une faute de langue (« Son apprécié ne suffit pas »), ce qui est particulièrement coûteux dans un exercice consacré à la correction du français.",
+   "level": "C1"
+  },
+  "M016": {
+   "percent": 78.0,
+   "notes": [
+    15,
+    14,
+    17,
+    16,
+    16
+   ],
+   "weakness": "Le choix de l'élision « parce que/qu'une » comme troisième erreur « majeure » est discutable: c'est un point mineur d'orthographe, bien moins significatif que l'erreur de partitif « peu des moyens », qui est corrigée dans le texte mais jamais expliquée alors qu'elle méritait de figurer parmi les trois erreurs analysées.",
+   "level": "C2"
+  }
+ }
+}

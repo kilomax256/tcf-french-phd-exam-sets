@@ -1,0 +1,858 @@
+{
+ "D1-0-1": {
+  "M059": {
+   "percent": 73.0,
+   "notes": [
+    16,
+    14,
+    15,
+    13,
+    15
+   ],
+   "weakness": "Hiérarchisation discutable des erreurs : l'opposition passé composé/imparfait (« a été », « j'ai eu mal »), pourtant le point le plus faible du groupe (39 %), est reléguée parmi les corrections « plus légères », au profit d'accords écrits ; la rubrique REQUEST de l'ART mélange en outre une tâche d'enseignant et une tâche de coordination.",
+   "level": "C1"
+  },
+  "M048": {
+   "percent": 77.0,
+   "notes": [
+    10,
+    17,
+    17,
+    17,
+    16
+   ],
+   "weakness": "Faute de correction majeure dès la première phrase : « J'habiterai ici pendant huit mois » introduit un futur contredit par le contexte (« Avant, je restais chez ma cousine ») et escamote l'erreur « pendant » pour « depuis », jamais expliquée ; le reste du devoir, excellent, en pâtit.",
+   "level": "C1"
+  },
+  "M042": {
+   "percent": 63.0,
+   "notes": [
+    9,
+    14,
+    15,
+    11,
+    14
+   ],
+   "weakness": "La consigne « corrige toutes les erreurs » n'est pas tenue : « son quartier a été trop bruyant » subsiste tel quel dans la version dite corrigée et n'est même pas signalé en erreur secondaire ; s'y ajoute une remarque hors sujet sur le subjonctif, absent de la copie, et un ART mal cadré (persona de chef de département au lieu d'enseignant).",
+   "level": "C1"
+  },
+  "T5": {
+   "percent": 82.0,
+   "notes": [
+    18,
+    14,
+    16,
+    16,
+    18
+   ],
+   "weakness": "Le sort des notes déjà attribuées avec le bonus « effort » n'est jamais tranché ni même soumis à la direction, alors que l'attestation exigée par les services sociaux en dépend ; le dispositif de mesure, par ailleurs bien pensé (formes parallèles), reste dépourvu de cibles chiffrées et de suivi individuel des absents.",
+   "level": "C2"
+  }
+ },
+ "D6-0-2": {
+  "M005": {
+   "percent": 78.0,
+   "notes": [
+    15,
+    15,
+    16,
+    15,
+    17
+   ],
+   "weakness": "Le calque « une place calme » (pour « un endroit/lieu calme ») n'est pas corrigé, alors que la consigne exigeait de corriger toutes les erreurs ; le plan reste par ailleurs très générique (intitulés d'épreuves plutôt que contenus linguistiques), et le renvoi à « la compétence 13 sur les principes éthiques » tient de l'autorité inventée.",
+   "level": "C1"
+  },
+  "M053": {
+   "percent": 79.0,
+   "notes": [
+    16,
+    16,
+    16,
+    15,
+    16
+   ],
+   "weakness": "Même oubli de l'anglicisme « une place calme », et le raisonnement sur « augmenté à 20 % » est approximatif (ce n'est pas une base manquante, c'est la confusion entre niveau atteint et ampleur de la hausse) ; une phrase de la section 3 est syntaxiquement brisée : « je confie cette réécoute aux enregistrements, à une personne habilitée ».",
+   "level": "C1"
+  },
+  "M016": {
+   "percent": 73.0,
+   "notes": [
+    11,
+    16,
+    14,
+    15,
+    17
+   ],
+   "weakness": "La correction est incomplète et sans texte réécrit : la rupture de concordance « si ce service ferme… perdraient » — l'une des deux fautes les plus lourdes — est purement et simplement omise, comme l'anglicisme « une place calme » et « dans les deux dernières années » ; de plus, suspendre l'évaluation orale de tout le groupe alors qu'une seule personne est habilitée désarme la préparation à six semaines de la session.",
+   "level": "C2"
+  },
+  "T2": {
+   "percent": 81.0,
+   "notes": [
+    18,
+    12,
+    17,
+    17,
+    17
+   ],
+   "weakness": "Le plan contredit la donnée centrale : il postule « une séance hebdomadaire de trois heures » et n'emploie donc que 4 des 11 séances disponibles, laissant 21 heures inexploitées ; le tableau en reste à des intitulés sans progression linguistique explicite. La correction, elle, est la seule à relever l'anglicisme « place » et l'elliptique « garder l'après-midi ».",
+   "level": "C2"
+  }
+ },
+ "D6-0-1": {
+  "T2": {
+   "percent": 83.0,
+   "notes": [
+    18,
+    12,
+    17,
+    18,
+    18
+   ],
+   "weakness": "Le plan repose sur une hypothèse fausse — « une séance hebdomadaire de trois heures » — alors que l'énoncé donne 11 séances avant mars : les trois quarts du temps disponible disparaissent, et la grille de quatre semaines ne couvre que quatre séances. Pour le reste, c'est la seule copie à corriger l'anglicisme « une place calme » et à rétablir « maintenir l'ouverture l'après-midi ».",
+   "level": "C2"
+  },
+  "M016": {
+   "percent": 76.0,
+   "notes": [
+    12,
+    16,
+    17,
+    15,
+    16
+   ],
+   "weakness": "La consigne demandait de corriger toutes les erreurs : aucune version corrigée n'est produite, et l'inventaire omet l'anglicisme « une place calme », la concordance « si ce service ferme / perdraient » (faute structurante, ignorée alors que trois copies la relèvent) et « dans les deux dernières années ». S'ajoute un renvoi flottant : « j'en suspends l'évaluation ».",
+   "level": "C1"
+  },
+  "M005": {
+   "percent": 70.0,
+   "notes": [
+    14,
+    15,
+    13,
+    13,
+    15
+   ],
+   "weakness": "Le jugement de gestion s'appuie sur des éléments inventés ou impossibles : « la compétence 13 sur les principes éthiques » est une référence fabriquée, et confier les enregistrements à « deux évaluateurs qui ignorent l'identité des candidats » contredit la donnée centrale du cas (une seule personne habilitée, habilitation = 3 200 $ et six semaines). La copie corrigée conserve « une place calme » et introduit un « je ne partage pas cet argument » peu idiomatique ; « deux évaluateurs aveugles » pour « en aveugle » est fautif.",
+   "level": "C1"
+  },
+  "M053": {
+   "percent": 78.0,
+   "notes": [
+    15,
+    16,
+    17,
+    16,
+    14
+   ],
+   "weakness": "La langue décroche là où la décision doit être la plus nette : « je confie cette réécoute aux enregistrements, à une personne habilitée d'un autre département » est agrammatical et rend la mesure illisible ; la copie corrigée garde l'anglicisme « une place calme » et y substitue « ce qui suggère que », calque de l'anglais, tandis que la correction de « augmenté à 20 % » est reléguée en remarque après coup alors qu'elle figure déjà dans le texte.",
+   "level": "C1"
+  }
+ },
+ "D4-0-1": {
+  "T6": {
+   "percent": 77.0,
+   "notes": [
+    16,
+    16,
+    15,
+    15,
+    15
+   ],
+   "weakness": "Deux imprécisions de métalangage et un défaut d'exhaustivité : l'accord de « se sont dits satisfaits » est attribué au sujet alors qu'il se fait avec le pronom réfléchi COD, et la copie ne dresse aucun inventaire des corrections secondaires (virgule fautive entre « la rigueur » et « la patience », élision, « suite à », « la place »), que seul le texte réécrit laisse deviner ; « trois erreurs à élucider » est un emploi impropre (pour « expliciter »), et le lieu-date final est une fioriture inventée.",
+   "level": "C1"
+  },
+  "M001": {
+   "percent": 74.0,
+   "notes": [
+    13,
+    15,
+    16,
+    16,
+    14
+   ],
+   "weakness": "Une bévue grammaticale dans la rubrique même de grammaire : « \"J'ai travaillé\" exige l'infinitif -é » confond participe passé et infinitif, soit exactement la faute à corriger ; et la rupture de construction de l'original n'est pas levée, la version corrigée conservant « quelqu'un d'organisé, ponctuel, et qui apprécie le travail en équipe », où deux adjectifs restent coordonnés à une relative. La consigne ART vise en outre un « conseiller pédagogique » là où était demandé un enseignant du département.",
+   "level": "C1"
+  },
+  "M041": {
+   "percent": 82.0,
+   "notes": [
+    16,
+    16,
+    17,
+    16,
+    17
+   ],
+   "weakness": "Elle laisse subsister « se sont toujours dit satisfaits » : l'accord de « dit » avec le pronom réfléchi complément d'objet direct (« dits ») est exigé par la norme, et la copie ne mentionne même pas la difficulté, se bornant à accorder l'attribut. S'y ajoute une affirmation fausse : pour « remonter », le subjonctif et l'indicatif se confondent aussi à l'écrit (« qu'il remonte » / « il remonte »), contrairement à ce qu'avance le commentaire.",
+   "level": "C2"
+  }
+ },
+ "D4-0-2": {
+  "T6": {
+   "percent": 76.0,
+   "notes": [
+    15,
+    16,
+    15,
+    14,
+    16
+   ],
+   "weakness": "Le choix des trois erreurs « majeures » est contestable : deux des trois portent sur le même phénomène (participe passé), tandis que « malgré que » et surtout le « dont » illogique — corrigés en silence dans le texte — ne sont pas expliqués, alors qu'ils relèvent d'une compétence que le groupe ne travaille nulle part ailleurs. S'y ajoute une correction inaboutie : « quelqu'un d'organisé, ponctuel, qui aime le travail en équipe » laisse subsister la coordination bancale entre adjectifs et relative (il fallait « d'organisé, de ponctuel et qui aime… » ou une refonte), et « vous en remercie » reste d'une référence flottante. Enfin la formulation « se dire commande l'accord du participe avec le sujet » est approximative : l'accord se fait avec le pronom réfléchi COD, ce que la copie ne dit pas.",
+   "level": "C1"
+  },
+  "M041": {
+   "percent": 84.0,
+   "notes": [
+    15,
+    17,
+    18,
+    17,
+    17
+   ],
+   "weakness": "Une affirmation grammaticale fausse au cœur de l'explication n° 2 : « à la troisième personne, le subjonctif de remonter se confond avec l'indicatif : seule l'écriture rend la règle visible ». Pour un verbe du premier groupe, « remonte » est rigoureusement homographe et homophone aux deux modes ; l'écriture ne rend rien de visible. L'argument se retourne donc contre lui-même. À quoi s'ajoute le maintien de « se sont toujours dit satisfaits » : l'attribut est bien accordé, mais le participe reste invariable alors que le réfléchi est ici complément d'objet direct (« se sont dits satisfaits »), point d'autant plus gênant que la copie se montre par ailleurs d'une scrupuleuse exhaustivité. Le « Faisant suite à… je me permets » initial laisse aussi un participe mal rattaché.",
+   "level": "C1"
+  },
+  "M001": {
+   "percent": 77.0,
+   "notes": [
+    13,
+    16,
+    16,
+    17,
+    15
+   ],
+   "weakness": "La formule « “J'ai travaillé” exige l'infinitif -é » intervertit les notions mêmes qu'il s'agissait de distinguer : c'est le participe passé, et non l'infinitif, qui est requis. Expliquer la confusion infinitif/participe en la commettant dans l'énoncé de la règle est la faute la plus coûteuse de l'ensemble. La correction du texte laisse par ailleurs intacte la coordination fautive « quelqu'un d'organisé, ponctuel, et qui apprécie », et y ajoute une virgule devant « et » — alors que la copie annonce précisément un module sur la ponctuation du groupe verbal. L'explication de « malgré que » omet l'exigence du subjonctif, et réserver aux trois apprenants les plus absents deux ateliers facultatifs est une réponse peu robuste à une contrainte d'horaires de travail.",
+   "level": "C1"
+  }
+ },
+ "D4-1-1": {
+  "T6": {
+   "percent": 72.0,
+   "notes": [
+    15,
+    15,
+    13,
+    14,
+    15
+   ],
+   "weakness": "Le volet 'harmonisation' reste déclaratif : aucune méthode concrète (grille partagée commentée, calibration inter-correcteurs) n'est proposée pour garantir que les deux correcteurs appliqueront le même barème après la réunion annoncée.",
+   "level": "C1"
+  },
+  "M001": {
+   "percent": 78.0,
+   "notes": [
+    11,
+    17,
+    17,
+    16,
+    17
+   ],
+   "weakness": "L'explication de l'erreur sur 'dont' est grammaticalement fausse : 'remercier de quelque chose' existe bel et bien, donc 'dont' n'est pas syntaxiquement impossible ; le vrai problème est logique (remercier par avance d'un entretien non encore accordé), pas une impossibilité de reprise par 'dont'.",
+   "level": "C2"
+  },
+  "M041": {
+   "percent": 74.0,
+   "notes": [
+    10,
+    17,
+    17,
+    15,
+    15
+   ],
+   "weakness": "La copie corrigée elle-même contient une faute d'accord non corrigée : 'se sont toujours dit satisfaits' aurait dû être 'dits satisfaits' (le participe de 'se dire' s'accorde avec le sujet pluriel) — erreur portant précisément sur le point grammatical visé par le diagnostic du groupe.",
+   "level": "C1"
+  }
+ },
+ "D1-0-2": {
+  "M048": {
+   "percent": 84.0,
+   "notes": [
+    14,
+    17,
+    18,
+    17,
+    18
+   ],
+   "weakness": "La correction la plus visible est fausse: «J'habite ici pendant huit mois» est transformé en «J'habiterai ici pendant huit mois», alors que le contexte («Avant, je restais chez ma cousine») impose «depuis huit mois». La copie manque ainsi l'opposition depuis/pendant, erreur canonique du niveau, et impose à l'apprenante un futur qu'elle n'a pas voulu dire. Accessoirement, pléonasme «Avec la formatrice du jeudi, je corrige ensemble…».",
+   "level": "C2"
+  },
+  "T5": {
+   "percent": 79.0,
+   "notes": [
+    17,
+    14,
+    17,
+    15,
+    16
+   ],
+   "weakness": "Le plan est le point faible: quatre blocs seulement esquissés, sans minutage ni dispositif pour la compréhension orale, pourtant à 52 %, et la phonologie, la compétence la plus déficitaire (41 %), est repoussée en semaine 3; la mesure des progrès se réduit à deux tests parallèles, sans cibles chiffrées ni suivi individuel. On relève aussi «je vérifie l'évidence», calque de l'anglais evidence.",
+   "level": "C1"
+  },
+  "M042": {
+   "percent": 68.0,
+   "notes": [
+    9,
+    15,
+    16,
+    13,
+    15
+   ],
+   "weakness": "La version «corrigée» laisse subsister «son quartier a été trop bruyant», erreur non relevée et pourtant centrale au regard du déficit mesuré sur passé composé/imparfait. S'y ajoute une règle énoncée à faux: dans «je l'ai pris», le COD précède l'auxiliaire et ne le suit pas; l'absence d'accord tient à son genre, non à sa place. La digression sur le subjonctif et «il faut que» ne correspond à rien dans la copie, et l'ART prend la voix d'un chef de département au lieu de celle d'un enseignant.",
+   "level": "C1"
+  },
+  "M059": {
+   "percent": 82.0,
+   "notes": [
+    16,
+    16,
+    17,
+    16,
+    17
+   ],
+   "weakness": "Le commentaire est en retrait sur la version corrigée: le passage de «pendant» à «depuis» et de «visiter» à «rendre visite à» est opéré en silence, sans explication, alors que l'opposition depuis/pendant touche directement les objectifs du groupe (expliquer une durée au médecin, à un propriétaire). La mesure des progrès reste par ailleurs sans cibles chiffrées, et l'ART délègue à l'enseignant l'analyse d'un écart entre correctrices qui relève du responsable.",
+   "level": "C1"
+  }
+ },
+ "D3-0-1": {
+  "M037": {
+   "percent": 79.0,
+   "notes": [
+    15,
+    16,
+    16,
+    17,
+    15
+   ],
+   "weakness": "L'explication grammaticale de « contre complètement » est fausse : « être contre l'automobile » est correct, le problème relève de la place de l'adverbe, non d'« une préposition employée comme adjectif » ; s'y ajoutent des maladresses propres (« ne pas fonder seules une décision », « sans que sa méthode actuelle soit maintenue ») et un kappa calculé sur 20 % de quatorze copies, soit trois, statistiquement vide.",
+   "level": "C1"
+  },
+  "M049": {
+   "percent": 74.0,
+   "notes": [
+    15,
+    13,
+    14,
+    16,
+    16
+   ],
+   "weakness": "Le plan se contredit pédagogiquement : fournir la transcription dès la première écoute annule l'entraînement à la compréhension orale, et un kappa de Cohen sur quatre copies n'a aucune valeur ; par ailleurs l'explication de « contre complètement » est à l'envers (l'adverbe suit « contre », il ne le précède pas) et le qualificatif de « calque » est gratuit. La gestion reste en retrait : rien n'est prévu si le collègue titulaire refuse, et ses apprenants continueront d'échouer au national.",
+   "level": "C1"
+  },
+  "M044": {
+   "percent": 75.0,
+   "notes": [
+    13,
+    17,
+    16,
+    16,
+    13
+   ],
+   "weakness": "Une des trois « erreurs majeures » n'en est pas une : après « veut », « nous faire réfléchir plutôt que nous convaincre » est recevable, les deux infinitifs dépendant du même verbe ; la règle affirmée (« l'infinitif exige une préposition ») est inexacte, et le parenthétique « (accord avec elle) » pour « contre complètement » brouille l'analyse. S'y ajoute la forme inexistante « nous co-écrirao », faute rédhibitoire dans une copie qui corrige l'orthographe d'autrui.",
+   "level": "C1"
+  }
+ },
+ "D4-1-2": {
+  "T6": {
+   "percent": 79.0,
+   "notes": [
+    17,
+    16,
+    15,
+    14,
+    17
+   ],
+   "weakness": "Le plan ne prévoit aucune méthode objective pour vérifier que l'harmonisation entre les deux correcteurs est réellement effective (pas de calibrage mesurable sur copies étalons), contrairement à l'exigence d'équité posée par le cas.",
+   "level": "C2"
+  },
+  "M041": {
+   "percent": 72.0,
+   "notes": [
+    8,
+    17,
+    17,
+    16,
+    14
+   ],
+   "weakness": "La copie 'corrigée' conserve elle-même une faute d'accord non traitée ('se sont toujours dit satisfaits' au lieu de 'dits satisfaits'), erreur oubliée rédhibitoire puisque l'exercice porte précisément sur les accords du participe passé.",
+   "level": "C1"
+  },
+  "M001": {
+   "percent": 84.0,
+   "notes": [
+    16,
+    17,
+    17,
+    17,
+    17
+   ],
+   "weakness": "Pour éviter le piège du double accord de 'se dire', la phrase est entièrement reformulée ('se sont toujours déclarés satisfaits') plutôt que corrigée sur sa construction d'origine, ce qui esquive la démonstration de la règle la plus délicate testée par le cas.",
+   "level": "C2"
+  }
+ },
+ "D3-0-2": {
+  "M037": {
+   "percent": 81.0,
+   "notes": [
+    16,
+    16,
+    17,
+    17,
+    15
+   ],
+   "weakness": "La copie commet elle-même une faute d'accord dans un texte censé être de niveau C2 (« ne pas fonder seules une décision contractuelle sur ces enquêtes », pour « sur ces seules enquêtes ») ; s'y ajoute une analyse métalinguistique approximative de « contre complètement », décrit comme « une préposition employée comme adjectif » alors qu'il s'agit d'un problème de place de l'adverbe et de registre, et le recours au kappa de Cohen sur 20 % de quatorze copies relève du placage statistique.",
+   "level": "C1"
+  },
+  "M049": {
+   "percent": 72.0,
+   "notes": [
+    14,
+    14,
+    14,
+    15,
+    15
+   ],
+   "weakness": "L'explication de l'erreur jugée la plus importante est fausse dans son détail : « contre complètement » est qualifié de « calque » sans préciser de quelle langue, et l'on affirme qu'« un adverbe ne s'intercale pas ainsi devant contre », alors que l'adverbe suit « contre » dans la copie d'origine ; par ailleurs le calcul d'un kappa sur quatre copies n'a aucun sens, et le positionnement institutionnel (simple collègue ou responsable ?) reste flou, si bien que le refus du formateur titulaire n'est jamais réellement traité.",
+   "level": "C1"
+  },
+  "M044": {
+   "percent": 68.0,
+   "notes": [
+    11,
+    16,
+    14,
+    14,
+    13
+   ],
+   "weakness": "Deuxième des « trois erreurs majeures » est une erreur inventée : dans la phrase d'origine, « l'auteur veut nous faire réfléchir plutôt que nous convaincre », les deux infinitifs dépendent de « veut » et la construction est correcte ; l'exigence de « plutôt qu'à nous convaincre » ne vaut que pour la réécriture proposée par la copie elle-même. S'ajoutent l'omission de la négation (« j'ai pas ») ramenée au seul registre et une faute de conjugaison résiduelle (« nous co-écrirao »), qui pèsent lourd dans un travail de correction. En revanche, le refus argumenté du kappa faute de double correction est le meilleur trait de jugement des trois copies.",
+   "level": "C1"
+  }
+ },
+ "D1-1-2": {
+  "M048": {
+   "percent": 74.0,
+   "notes": [
+    10,
+    16,
+    16,
+    15,
+    17
+   ],
+   "weakness": "La correction proposée introduit elle-même une erreur : « j'habiterai ici pendant huit mois » (futur injustifié, et l'opposition depuis/pendant, pourtant un point clé pour le niveau, n'est ni corrigée ni mentionnée dans l'analyse).",
+   "level": "C1"
+  },
+  "T5": {
+   "percent": 82.0,
+   "notes": [
+    18,
+    14,
+    16,
+    16,
+    18
+   ],
+   "weakness": "Correction du texte sans faille, mais le plan en quatre blocs fonctionnels reste moins détaillé séance par séance que chez d'autres copies, et la question du recalcul des notes déjà attribuées avec bonus n'est pas explicitement tranchée.",
+   "level": "C2"
+  },
+  "M042": {
+   "percent": 67.0,
+   "notes": [
+    9,
+    15,
+    15,
+    13,
+    15
+   ],
+   "weakness": "Dans le texte final corrigé, « son quartier a été trop bruyant » n'est pas corrigé en « était », alors qu'il s'agit précisément du point faible ciblé par le groupe (passé composé/imparfait, 39 %) : une erreur oubliée sur le point le plus sensible du cas.",
+   "level": "C1"
+  },
+  "M059": {
+   "percent": 83.0,
+   "notes": [
+    18,
+    15,
+    17,
+    16,
+    17
+   ],
+   "weakness": "Correction exacte et gestion du conflit bien hiérarchisée, mais le plan de mesure des progrès (grille de suivi hebdomadaire) ne fixe aucune cible chiffrée, ce qui le rend moins vérifiable que chez d'autres candidats.",
+   "level": "C2"
+  }
+ },
+ "D6-1-1": {
+  "T2": {
+   "percent": 79.0,
+   "notes": [
+    17,
+    13,
+    16,
+    17,
+    16
+   ],
+   "weakness": "Plan d'enseignement peu relié aux données chiffrées du diagnostic (cibles de 9/14 et 8/14 fixées arbitrairement plutôt que dérivées des taux 46 %/38 % fournis) et interprétation réductrice des '2 créneaux de rétroaction individuelle' comme seulement deux séances totales plutôt que par apprenant.",
+   "level": "C2"
+  },
+  "M016": {
+   "percent": 76.0,
+   "notes": [
+    12,
+    16,
+    14,
+    17,
+    17
+   ],
+   "weakness": "Erreur de correction oubliée : la copie ne corrige ni ne mentionne jamais la discordance de temps 'si ce service ferme... perdraient' (aucun texte corrigé complet n'est présenté), alors que c'est une faute importante de concordance des temps dans le texte source.",
+   "level": "C2"
+  },
+  "M005": {
+   "percent": 82.0,
+   "notes": [
+    17,
+    18,
+    15,
+    16,
+    16
+   ],
+   "weakness": "Mesure de gestion disproportionnée (suspension de l'évaluation orale pour tout le groupe de 14 alors que seuls 3 apprenants sont concernés par le conflit) et référence précise non étayée ('compétence 13 sur les principes éthiques') qui ressemble à une donnée inventée.",
+   "level": "C2"
+  },
+  "M053": {
+   "percent": 77.0,
+   "notes": [
+    18,
+    17,
+    12,
+    15,
+    15
+   ],
+   "weakness": "Erreur factuelle qui inverse le sens du conflit d'intérêts : 'trois apprenants qu'elle rémunère' alors que ce sont les apprenants qui paient Mme Sanou, contredisant la suite du texte ('elle est la répétitrice rémunérée').",
+   "level": "C2"
+  }
+ },
+ "D6-1-2": {
+  "M005": {
+   "percent": 71.0,
+   "notes": [
+    15,
+    14,
+    14,
+    13,
+    15
+   ],
+   "weakness": "Range sous l'unique étiquette «le mode» deux phénomènes grammaticaux distincts (concordance du si et subjonctif), ce qui brouille l'explication; incohérence d'accord entre «qui atteignent» et «celle qui atteint» dans les objectifs chiffrés.",
+   "level": "C1"
+  },
+  "M053": {
+   "percent": 76.0,
+   "notes": [
+    17,
+    16,
+    13,
+    15,
+    15
+   ],
+   "weakness": "Affirme que Mme Sanou «rémunère» les trois apprenants, alors que ce sont eux qui la rémunèrent: cette inversion fausse la description même du conflit d'intérêts qu'elle prétend analyser.",
+   "level": "C1"
+  },
+  "M016": {
+   "percent": 75.0,
+   "notes": [
+    11,
+    16,
+    17,
+    16,
+    15
+   ],
+   "weakness": "Ne reconstitue pas le texte intégralement corrigé et omet de traiter l'erreur de concordance des temps dans la phrase hypothétique («si ce service ferme»/«fermait»), pourtant corrigée par les trois autres copies et explicitement exigée par la consigne.",
+   "level": "C1"
+  },
+  "T2": {
+   "percent": 65.0,
+   "notes": [
+    14,
+    10,
+    13,
+    15,
+    13
+   ],
+   "weakness": "Le plan annoncé («une séance hebdomadaire de trois heures») est arithmétiquement incompatible avec les 11 séances de 3h données dans l'énoncé pour les quatre semaines, révélant une erreur de calcul dans l'élaboration même du plan.",
+   "level": "C1"
+  }
+ },
+ "D2-0-1": {
+  "M040": {
+   "percent": 74.0,
+   "notes": [
+    16,
+    15,
+    16,
+    12,
+    15
+   ],
+   "weakness": "L'ART est circulaire : il demande à l'enseignant du département de refaire mot pour mot l'exercice de l'énoncé (corriger une copie, plan de quatre semaines, décisions seul/soumises) au lieu de produire un outil réellement utile au collègue ; s'y ajoute une incohérence de périmètre (le créneau de rattrapage inscrit à l'emploi du temps et la double correction sont « décidés seul », alors que leurs heures sont simultanément soumises à la direction) et une collocation fautive, « notée à la grille commune ».",
+   "level": "C2"
+  },
+  "M024": {
+   "percent": 73.0,
+   "notes": [
+    15,
+    14,
+    15,
+    13,
+    16
+   ],
+   "weakness": "L'ART se contredit : une « note de deux pages » ne tient pas en « 300 à 400 mots », ce qui ruine l'opérationnalité de la consigne. L'explication métalinguistique est en outre inexacte — « le présent devient l'imparfait ou le conditionnel » ne rend pas compte de « verra », qui est un futur devenant futur du passé — et le plan ignore deux contraintes majeures du dossier (séances amputées, sept abandons possibles).",
+   "level": "C2"
+  },
+  "M003": {
+   "percent": 78.0,
+   "notes": [
+    17,
+    16,
+    14,
+    17,
+    14
+   ],
+   "weakness": "Incohérence de gouvernance : après avoir affirmé que le protocole d'harmonisation « touche à la liberté pédagogique » et « doit être validé formellement », la copie conclut qu'« en cas de refus, la grille commune et la troisième lecture restent en vigueur » — ce qui revient à passer outre l'autorité que l'on vient de saisir et à réviser seul les notes d'une collègue. La langue porte aussi un vrai faux pas : « la note est fixée par un motif écrit » (pour « assortie d'un motif écrit »).",
+   "level": "C1"
+  }
+ },
+ "D2-0-2": {
+  "M040": {
+   "percent": 80.0,
+   "notes": [
+    17,
+    16,
+    16,
+    14,
+    17
+   ],
+   "weakness": "La consigne ART ne fait que paraphraser l'énoncé de l'exercice lui-même (analyser une copie, proposer un plan de quatre semaines, séparer les décisions) : elle n'est guère utilisable par un collègue du département et manque de l'objet concret qu'appelle la situation. S'y ajoute une incohérence : la grille commune est « adoptée dès cette semaine » par décision solitaire, alors que « la politique départementale d'harmonisation face à la liberté pédagogique » est simultanément soumise à la direction. Enfin, le regroupement des « trois erreurs les plus importantes » agrège en réalité cinq phénomènes distincts (concessive, hypothèse, concordance, interrogation indirecte, relatif), ce qui dilue l'exigence de hiérarchisation.",
+   "level": "C2"
+  },
+  "M003": {
+   "percent": 78.0,
+   "notes": [
+    16,
+    15,
+    16,
+    16,
+    15
+   ],
+   "weakness": "Deux défauts se conjuguent. Sur la langue, « la note est fixée par un motif écrit » est une construction fautive (on fixe une note *après* examen, on l'assortit d'un motif), et la justification « antécédent indéfini ouvert » pour *satisfasse* relève d'un jargon approximatif : le subjonctif tient ici au caractère visé et non attesté du compromis. Sur le fond, la copie se contredit : le protocole d'harmonisation « touche à la liberté pédagogique et doit être validé formellement » par la direction, mais « en cas de refus, la grille commune et la troisième lecture restent en vigueur » — on ne peut à la fois subordonner une mesure à une validation et l'appliquer malgré son rejet.",
+   "level": "C1"
+  },
+  "M024": {
+   "percent": 71.0,
+   "notes": [
+    16,
+    14,
+    15,
+    12,
+    14
+   ],
+   "weakness": "La consigne ART se contredit frontalement : elle commande « une note de deux pages » puis impose « une longueur de 300 à 400 mots », volume qui n'excède pas une page ; une consigne qui s'annule ainsi est inexploitable. Le plan souffre par ailleurs d'une cible irréaliste (passer de 11,4 à 14/20 en quatre semaines, là où le groupe perd régulièrement une séance sur deux) et sa semaine 4 impose deux copies par apprenant en double correction à l'aveugle, soit un surcroît de travail qui retombe précisément sur la vacataire non rémunérée que la copie prétend protéger. Enfin, la typographie française est négligée de façon répétée (absence d'espace avant les points-virgules) et le style vire au télégraphique (« correction de type reformulation puis indices métalinguistiques »).",
+   "level": "C1"
+  }
+ },
+ "D1-1-1": {
+  "M059": {
+   "percent": 75.0,
+   "notes": [
+    15,
+    15,
+    16,
+    14,
+    15
+   ],
+   "weakness": "Les trois erreurs prioritaires sont bien traitées, mais la distinction depuis/pendant, pourtant directement liée aux besoins du groupe (durée de séjour, dossier de logement), n'est corrigée que silencieusement, sans analyse ni justification pédagogique.",
+   "level": "C1"
+  },
+  "M048": {
+   "percent": 74.0,
+   "notes": [
+    8,
+    17,
+    17,
+    16,
+    16
+   ],
+   "weakness": "La version corrigée introduit elle-même une erreur: « j'habiterai ici pendant huit mois » change le sens en futur et contredit tout le contexte (elle vit déjà sur place depuis huit mois) — exactement le type de correction fausse que l'exercice signale comme coûteux.",
+   "level": "C1"
+  },
+  "M042": {
+   "percent": 66.0,
+   "notes": [
+    8,
+    16,
+    15,
+    14,
+    13
+   ],
+   "weakness": "La version corrigée laisse « son quartier a été trop bruyant » au lieu de « était »: une erreur oubliée dans le texte modèle, alors même que l'imparfait de l'état est correctement expliqué ailleurs dans la copie; s'y ajoute une phrase confuse sur le genre d'Amira qui nuit à la clarté.",
+   "level": "C1"
+  },
+  "T5": {
+   "percent": 84.0,
+   "notes": [
+    18,
+    15,
+    18,
+    16,
+    17
+   ],
+   "weakness": "Le plan de quatre semaines, bien ciblé, reste moins chiffré que chez les autres copies: aucune cible numérique précise (par compétence) n'est fixée pour mesurer concrètement la progression entre le test d'entrée et le test de sortie.",
+   "level": "C2"
+  }
+ },
+ "D3-1-1": {
+  "M037": {
+   "percent": 71.0,
+   "notes": [
+    14,
+    14,
+    15,
+    13,
+    15
+   ],
+   "weakness": "L'une des explications grammaticales annexes est erronée : qualifier « contre » de « préposition employée comme adjectif » n'a pas de sens linguistique, ce qui fragilise la rigueur de l'analyse.",
+   "level": "C1"
+  },
+  "M049": {
+   "percent": 74.0,
+   "notes": [
+    16,
+    15,
+    14,
+    13,
+    16
+   ],
+   "weakness": "La résolution du conflit reste attentiste : rien n'est prévu si le collègue titulaire refuse la séance commune proposée, laissant le cœur du problème (son refus invoquant l'ancienneté) sans issue tranchée.",
+   "level": "C2"
+  },
+  "M044": {
+   "percent": 64.0,
+   "notes": [
+    11,
+    15,
+    15,
+    14,
+    9
+   ],
+   "weakness": "La copie contient une forme verbale inexistante (« nous co-écrirao »), faute grave dans un exercice portant précisément sur la correction du français, et l'une des « trois erreurs principales » retenues (« plutôt que nous convaincre ») n'est pas une véritable erreur du texte d'origine.",
+   "level": "B2"
+  }
+ },
+ "D3-1-2": {
+  "M037": {
+   "percent": 83.0,
+   "notes": [
+    17,
+    16,
+    17,
+    16,
+    17
+   ],
+   "weakness": "La justification de la faute « contre complètement », qualifiée à tort de « préposition employée comme adjectif », est linguistiquement approximative ; par ailleurs la phrase « ne pas fonder seules une décision contractuelle sur ces enquêtes » crée une ambiguïté d'accord qui nuit légèrement à la clarté.",
+   "level": "C2"
+  },
+  "M049": {
+   "percent": 84.0,
+   "notes": [
+    18,
+    16,
+    15,
+    17,
+    18
+   ],
+   "weakness": "Le traitement du collègue expérimenté reste trop timide : la copie propose un dialogue mais ne prévoit aucune suite si le refus persiste, ce qui laisse le problème de fond non résolu ; de plus, l'usage du kappa de Cohen sur seulement quatre copies double-corrigées est statistiquement peu significatif.",
+   "level": "C2"
+  },
+  "M044": {
+   "percent": 72.0,
+   "notes": [
+    11,
+    17,
+    16,
+    16,
+    12
+   ],
+   "weakness": "Une des trois corrections majeures est fausse : « plutôt que nous convaincre » n'est pas une erreur (l'infinitif après « plutôt que » ne requiert pas systématiquement de préposition), et la règle invoquée est incorrecte ; de plus, la copie contient elle-même une forme verbale inexistante (« nous co-écrirao »), ce qui fragilise la crédibilité linguistique de l'ensemble.",
+   "level": "C1"
+  }
+ },
+ "D2-1-1": {
+  "M040": {
+   "percent": 77.0,
+   "notes": [
+    16,
+    15,
+    16,
+    14,
+    16
+   ],
+   "weakness": "La deuxième 'erreur majeure' regroupe trois phénomènes distincts (hypothèse au conditionnel, concordance du discours rapporté, interrogation indirecte) sous une même étiquette floue, ce qui nuit à la précision de l'explication demandée; par ailleurs, l'harmonisation et la double correction sont décidées et appliquées 'dès cette semaine' sans validation, ce qui frôle le désaveu public que l'énoncé cherche justement à éviter.",
+   "level": "C2"
+  },
+  "M024": {
+   "percent": 72.0,
+   "notes": [
+    17,
+    13,
+    12,
+    15,
+    15
+   ],
+   "weakness": "La gestion du conflit reste timide et esquive la décision explicitement demandée : le plan de rattrapage est seulement 'proposé, sans l'imposer', et les quatre demandes d'élèves sont intégralement renvoyées à la conseillère pédagogique sans réponse personnelle ni tranchage; l'indicateur 'κ de Cohen' pour mesurer l'accord entre deux correctrices sur des notes continues est un emploi statistique mal calibré qui ajoute du jargon sans réelle utilité pédagogique.",
+   "level": "C1"
+  },
+  "M003": {
+   "percent": 82.0,
+   "notes": [
+    17,
+    16,
+    17,
+    16,
+    16
+   ],
+   "weakness": "Traitement le plus abouti sur le fond (procédure concrète pour les écarts de notation, résolution explicite du travail gratuit de la vacataire, alerte décrochage), mais la formulation 'la note est fixée par un motif écrit' est maladroite (on attendrait 'assortie d'un motif écrit'), et la copie, la plus longue des trois, gagnerait en densité à être resserrée.",
+   "level": "C2"
+  }
+ },
+ "D2-1-2": {
+  "M040": {
+   "percent": 86.0,
+   "notes": [
+    18,
+    17,
+    18,
+    15,
+    18
+   ],
+   "weakness": "La consigne ART est trop générique : elle recopie presque intégralement l'énoncé de l'exercice au lieu de produire un outil ciblé et directement réutilisable par un enseignant du département (par exemple pour l'harmonisation), ce qui en limite la portée opérationnelle.",
+   "level": "C2"
+  },
+  "M003": {
+   "percent": 85.0,
+   "notes": [
+    18,
+    17,
+    16,
+    17,
+    17
+   ],
+   "weakness": "La réponse ne traite pas explicitement la demande écrite des quatre apprenants (aucune réponse individuelle n'est prévue à leur égard, seulement une politique générale), et une maladresse lexicale ('la note est fixée par un motif écrit', collocation incorrecte) ternit légèrement la section 3.",
+   "level": "C2"
+  },
+  "M024": {
+   "percent": 81.0,
+   "notes": [
+    17,
+    16,
+    16,
+    17,
+    15
+   ],
+   "weakness": "Faute typographique répétée (absence systématique de l'espace avant les points-virgules, dans presque tous les passages concernés), révélatrice d'un relâchement inhabituel à ce niveau d'exigence ; par ailleurs, la réponse aux quatre apprenants demandeurs est intégralement déléguée à un tiers plutôt que directement assumée.",
+   "level": "C1"
+  }
+ }
+}

@@ -1,0 +1,122 @@
+[
+ {
+  "candidate": "M005",
+  "set": 3,
+  "part": "D6",
+  "start": "2026-12-26 21:32:22",
+  "end": "2026-12-26 21:32:49",
+  "session": "dda3fa2e-89dd-4450-a3c8-7d3b2fbf34d8",
+  "model": "model-g",
+  "breaches": []
+ },
+ {
+  "candidate": "M053",
+  "set": 3,
+  "part": "D6",
+  "start": "2026-12-26 21:32:22",
+  "end": "2026-12-26 21:32:50",
+  "session": "8a63ad05-150e-43a0-9453-ce1367311603",
+  "model": "model-g",
+  "breaches": []
+ },
+ {
+  "candidate": "M041",
+  "set": 3,
+  "part": "D4",
+  "start": "2026-12-26 21:32:22",
+  "end": "2026-12-26 21:32:51",
+  "session": "67eaacf8-a645-4ff7-a64b-e8b94345fc77",
+  "model": "model-g",
+  "breaches": []
+ },
+ {
+  "candidate": "M016",
+  "set": 3,
+  "part": "D6",
+  "start": "2026-12-26 21:32:22",
+  "end": "2026-12-26 21:32:55",
+  "session": "e1f0e17b-330f-40ed-81b4-eb5a5d6e6cf2",
+  "model": "model-g",
+  "breaches": []
+ },
+ {
+  "candidate": "M048",
+  "set": 3,
+  "part": "D1",
+  "start": "2026-12-26 21:32:22",
+  "end": "2026-12-26 21:32:57",
+  "session": "928ef893-5bcc-47be-a5f7-22dbc7f879e7",
+  "model": "model-g",
+  "breaches": []
+ },
+ {
+  "candidate": "M059",
+  "set": 3,
+  "part": "D1",
+  "start": "2026-12-26 21:32:22",
+  "end": "2026-12-26 21:32:57",
+  "session": "e25be219-626c-4270-b50f-31ab47ebef29",
+  "model": "model-g",
+  "breaches": []
+ },
+ {
+  "candidate": "M001",
+  "set": 3,
+  "part": "D4",
+  "start": "2026-12-26 21:32:22",
+  "end": "2026-12-26 21:33:02",
+  "session": "c4167ebd-2796-4772-933a-2eb47cc440a3",
+  "model": "model-g",
+  "breaches": []
+ },
+ {
+  "candidate": "M042",
+  "set": 3,
+  "part": "D1",
+  "start": "2026-12-26 21:32:22",
+  "end": "2026-12-26 21:33:06",
+  "session": "0ed841fe-aab8-424f-b00c-683e723519f5",
+  "model": "model-g",
+  "breaches": []
+ },
+ {
+  "candidate": "T6",
+  "set": 3,
+  "part": "D4",
+  "start": "2026-12-26 21:32:22",
+  "end": "2026-12-26 21:33:08",
+  "session": "9b724a54-6f76-439c-a29c-0630b96cd8e6",
+  "model": "model-f",
+  "breaches": []
+ },
+ {
+  "candidate": "M049",
+  "set": 3,
+  "part": "D3",
+  "start": "2026-12-26 21:32:49",
+  "end": "2026-12-26 21:33:16",
+  "session": "c09495bd-7b80-45d0-a8d1-a3fcf912632d",
+  "model": "model-g",
+  "breaches": []
+ },
+ {
+  "candidate": "M044",
+  "set": 3,
+  "part": "D3",
+  "start": "2026-12-26 21:32:50",
+  "end": "2026-12-26 21:33:17",
+  "session": "eb9bf6b2-5aad-480d-891d-bfee28ff42a0",
+  "model": "model-g",
+  "breaches": []
+ },
+ {
+  "candidate": "M037",
+  "set": 3,
+  "part": "D3",
+  "start": "2026-12-26 21:32:51",
+  "end": "2026-12-26 21:33:18",
+  "session": "b67fb6fd-5def-49b9-808f-a1d5cc36a8ae",
+  "model": "model-g",
+  "breaches": []
+ }
+]

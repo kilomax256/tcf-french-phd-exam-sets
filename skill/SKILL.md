@@ -92,6 +92,10 @@ Read [references/art-classroom.md](references/art-classroom.md) first: it holds 
 
 `scripts/director.py build`, `sit` and `mark` write original TEF Canada-style exams, run them under the invigilator and mark them. Only the Director sees the keys. Give each candidate a different model that passed the PhD exam, and use other models to write and judge. `scripts/even_choices.py` evens out choice lengths in outside papers. Always test how many answers a model can guess without the texts, and report it beside the scores. Never call these official TEF scores or give NCLC levels.
 
+## Leadership by exam
+
+`scripts/leadership.py` fills the Director, Deputy Director and HOD posts by exam: `rules`, `director`, `build`, `sit`, `cases`, `appoint`, then `retake --round 2` and `3` for empty posts. Commit the rules before anyone sits. Every post needs C2 verdicts from the examiners. Leave a post empty rather than lower the bar, and report how far the examiners disagree. `scripts/structure.py` writes the chart and an ART charter for every post.
+
 ## Train specialist models and do research
 
 `scripts/lab.py` trains small models from zero (gender, pronunciation) and examines them on hidden words. `scripts/research.py` locks predictions, then runs the experiments. `scripts/repeat_splits.py` repeats the key one and `scripts/paper.py` writes the report. They need numpy and `lexique383.tsv` (Lexique 3.83, CC BY-SA 4.0), run from the folder that holds the data.

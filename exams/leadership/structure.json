@@ -1,0 +1,469 @@
+{
+ "org": [
+  {
+   "post": "Owner",
+   "holder": "The human owner",
+   "boss": null
+  },
+  {
+   "post": "Exam Office",
+   "holder": null,
+   "boss": "Owner"
+  },
+  {
+   "post": "Chief Invigilator",
+   "holder": null,
+   "boss": "Owner"
+  },
+  {
+   "post": "Auditor",
+   "holder": null,
+   "boss": "Owner"
+  },
+  {
+   "post": "Director",
+   "holder": "T1",
+   "boss": "Owner"
+  },
+  {
+   "post": "Deputy Director",
+   "holder": "T2",
+   "boss": "Director"
+  },
+  {
+   "post": "HOD D1",
+   "holder": "T5",
+   "boss": "Director"
+  },
+  {
+   "post": "Deputy HOD D1",
+   "holder": null,
+   "boss": "HOD D1"
+  },
+  {
+   "post": "Teacher M032",
+   "holder": "M032",
+   "boss": "HOD D1"
+  },
+  {
+   "post": "Teacher M001",
+   "holder": "M001",
+   "boss": "HOD D1"
+  },
+  {
+   "post": "Teacher M059",
+   "holder": "M059",
+   "boss": "HOD D1"
+  },
+  {
+   "post": "Teacher M044",
+   "holder": "M044",
+   "boss": "HOD D1"
+  },
+  {
+   "post": "Teacher M021",
+   "holder": "M021",
+   "boss": "HOD D1"
+  },
+  {
+   "post": "Teacher M042",
+   "holder": "M042",
+   "boss": "HOD D1"
+  },
+  {
+   "post": "Teacher M056",
+   "holder": "M056",
+   "boss": "HOD D1"
+  },
+  {
+   "post": "Teacher M051",
+   "holder": "M051",
+   "boss": "HOD D1"
+  },
+  {
+   "post": "Teacher M020",
+   "holder": "M020",
+   "boss": "HOD D1"
+  },
+  {
+   "post": "Teacher M010",
+   "holder": "M010",
+   "boss": "HOD D1"
+  },
+  {
+   "post": "HOD D2",
+   "holder": "M009",
+   "boss": "Director"
+  },
+  {
+   "post": "Deputy HOD D2",
+   "holder": "M040",
+   "boss": "HOD D2"
+  },
+  {
+   "post": "Teacher M041",
+   "holder": "M041",
+   "boss": "HOD D2"
+  },
+  {
+   "post": "Teacher M015",
+   "holder": "M015",
+   "boss": "HOD D2"
+  },
+  {
+   "post": "Teacher M002",
+   "holder": "M002",
+   "boss": "HOD D2"
+  },
+  {
+   "post": "Teacher M036",
+   "holder": "M036",
+   "boss": "HOD D2"
+  },
+  {
+   "post": "Teacher M012",
+   "holder": "M012",
+   "boss": "HOD D2"
+  },
+  {
+   "post": "Teacher M003",
+   "holder": "M003",
+   "boss": "HOD D2"
+  },
+  {
+   "post": "Teacher M029",
+   "holder": "M029",
+   "boss": "HOD D2"
+  },
+  {
+   "post": "Teacher M048",
+   "holder": "M048",
+   "boss": "HOD D2"
+  },
+  {
+   "post": "Teacher M024",
+   "holder": "M024",
+   "boss": "HOD D2"
+  },
+  {
+   "post": "HOD D3",
+   "holder": "T4",
+   "boss": "Director"
+  },
+  {
+   "post": "Deputy HOD D3",
+   "holder": null,
+   "boss": "HOD D3"
+  },
+  {
+   "post": "Teacher M049",
+   "holder": "M049",
+   "boss": "HOD D3"
+  },
+  {
+   "post": "Teacher M019",
+   "holder": "M019",
+   "boss": "HOD D3"
+  },
+  {
+   "post": "Teacher M047",
+   "holder": "M047",
+   "boss": "HOD D3"
+  },
+  {
+   "post": "Teacher M035",
+   "holder": "M035",
+   "boss": "HOD D3"
+  },
+  {
+   "post": "Teacher M054",
+   "holder": "M054",
+   "boss": "HOD D3"
+  },
+  {
+   "post": "Teacher M013",
+   "holder": "M013",
+   "boss": "HOD D3"
+  },
+  {
+   "post": "Teacher M038",
+   "holder": "M038",
+   "boss": "HOD D3"
+  },
+  {
+   "post": "Teacher M055",
+   "holder": "M055",
+   "boss": "HOD D3"
+  },
+  {
+   "post": "Teacher M043",
+   "holder": "M043",
+   "boss": "HOD D3"
+  },
+  {
+   "post": "HOD D4",
+   "holder": "M028",
+   "boss": "Director"
+  },
+  {
+   "post": "Deputy HOD D4",
+   "holder": "T6",
+   "boss": "HOD D4"
+  },
+  {
+   "post": "Teacher M006",
+   "holder": "M006",
+   "boss": "HOD D4"
+  },
+  {
+   "post": "Teacher M045",
+   "holder": "M045",
+   "boss": "HOD D4"
+  },
+  {
+   "post": "Teacher M034",
+   "holder": "M034",
+   "boss": "HOD D4"
+  },
+  {
+   "post": "Teacher M023",
+   "holder": "M023",
+   "boss": "HOD D4"
+  },
+  {
+   "post": "Teacher M037",
+   "holder": "M037",
+   "boss": "HOD D4"
+  },
+  {
+   "post": "Teacher M046",
+   "holder": "M046",
+   "boss": "HOD D4"
+  },
+  {
+   "post": "Teacher M018",
+   "holder": "M018",
+   "boss": "HOD D4"
+  },
+  {
+   "post": "Teacher M026",
+   "holder": "M026",
+   "boss": "HOD D4"
+  },
+  {
+   "post": "Teacher M022",
+   "holder": "M022",
+   "boss": "HOD D4"
+  },
+  {
+   "post": "HOD D5",
+   "holder": "T3",
+   "boss": "Director"
+  },
+  {
+   "post": "Deputy HOD D5",
+   "holder": "M030",
+   "boss": "HOD D5"
+  },
+  {
+   "post": "Teacher M057",
+   "holder": "M057",
+   "boss": "HOD D5"
+  },
+  {
+   "post": "Teacher M033",
+   "holder": "M033",
+   "boss": "HOD D5"
+  },
+  {
+   "post": "Teacher M052",
+   "holder": "M052",
+   "boss": "HOD D5"
+  },
+  {
+   "post": "Teacher M011",
+   "holder": "M011",
+   "boss": "HOD D5"
+  },
+  {
+   "post": "Teacher M027",
+   "holder": "M027",
+   "boss": "HOD D5"
+  },
+  {
+   "post": "Teacher M058",
+   "holder": "M058",
+   "boss": "HOD D5"
+  },
+  {
+   "post": "Teacher M025",
+   "holder": "M025",
+   "boss": "HOD D5"
+  },
+  {
+   "post": "Teacher M014",
+   "holder": "M014",
+   "boss": "HOD D5"
+  },
+  {
+   "post": "Teacher M007",
+   "holder": "M007",
+   "boss": "HOD D5"
+  },
+  {
+   "post": "HOD D6",
+   "holder": "M016",
+   "boss": "Director"
+  },
+  {
+   "post": "Deputy HOD D6",
+   "holder": null,
+   "boss": "HOD D6"
+  },
+  {
+   "post": "Teacher M005",
+   "holder": "M005",
+   "boss": "HOD D6"
+  },
+  {
+   "post": "Teacher M050",
+   "holder": "M050",
+   "boss": "HOD D6"
+  },
+  {
+   "post": "Teacher M053",
+   "holder": "M053",
+   "boss": "HOD D6"
+  },
+  {
+   "post": "Teacher M031",
+   "holder": "M031",
+   "boss": "HOD D6"
+  },
+  {
+   "post": "Teacher M039",
+   "holder": "M039",
+   "boss": "HOD D6"
+  },
+  {
+   "post": "Teacher M060",
+   "holder": "M060",
+   "boss": "HOD D6"
+  },
+  {
+   "post": "Teacher M017",
+   "holder": "M017",
+   "boss": "HOD D6"
+  },
+  {
+   "post": "Teacher M004",
+   "holder": "M004",
+   "boss": "HOD D6"
+  },
+  {
+   "post": "Teacher M008",
+   "holder": "M008",
+   "boss": "HOD D6"
+  }
+ ],
+ "names": {
+  "T1": "Dr Étienne Robichaud",
+  "T2": "Dre Aurélie Sansregret",
+  "T3": "Dr Tristan Lafrenière",
+  "T4": "Dre Ophélie Bastarache",
+  "T5": "Dre Rosalie Lachance",
+  "T6": "Dr Joaquim Pelletier",
+  "M001": "Adèle Allard",
+  "M002": "Bastien Boisvert",
+  "M003": "Clara Cloutier",
+  "M004": "Damien Dufresne",
+  "M005": "Élodie Émond",
+  "M006": "Fabien Gendreau",
+  "M007": "Gisèle Hamelin",
+  "M008": "Hugo Jobin",
+  "M009": "Inès Lessard",
+  "M010": "Jérôme Nadeau",
+  "M011": "Karine Paradis",
+  "M012": "Loïc Rivard",
+  "M013": "Manon Allard",
+  "M014": "Nathan Boisvert",
+  "M015": "Océane Cloutier",
+  "M016": "Pascal Dufresne",
+  "M017": "Quentin Émond",
+  "M018": "Rosalie Gendreau",
+  "M019": "Simon Hamelin",
+  "M020": "Tania Jobin",
+  "M021": "Adèle Nadeau",
+  "M022": "Bastien Paradis",
+  "M023": "Clara Rivard",
+  "M024": "Damien Allard",
+  "M025": "Élodie Boisvert",
+  "M026": "Fabien Cloutier",
+  "M027": "Gisèle Dufresne",
+  "M028": "Hugo Émond",
+  "M029": "Inès Gendreau",
+  "M030": "Jérôme Hamelin",
+  "M031": "Karine Jobin",
+  "M032": "Loïc Lessard",
+  "M033": "Manon Nadeau",
+  "M034": "Nathan Paradis",
+  "M035": "Océane Rivard",
+  "M036": "Pascal Allard",
+  "M037": "Quentin Boisvert",
+  "M038": "Rosalie Cloutier",
+  "M039": "Simon Dufresne",
+  "M040": "Tania Émond",
+  "M041": "Adèle Hamelin",
+  "M042": "Bastien Jobin",
+  "M043": "Clara Lessard",
+  "M044": "Damien Nadeau",
+  "M045": "Élodie Paradis",
+  "M046": "Fabien Rivard",
+  "M047": "Gisèle Allard",
+  "M048": "Hugo Boisvert",
+  "M049": "Inès Cloutier",
+  "M050": "Jérôme Dufresne",
+  "M051": "Karine Émond",
+  "M052": "Loïc Gendreau",
+  "M053": "Manon Hamelin",
+  "M054": "Nathan Jobin",
+  "M055": "Océane Lessard",
+  "M056": "Pascal Nadeau",
+  "M057": "Quentin Paradis",
+  "M058": "Rosalie Rivard",
+  "M059": "Simon Allard",
+  "M060": "Tania Boisvert"
+ },
+ "departments": [
+  {
+   "id": "D1",
+   "name": "Beginners (A1-A2)",
+   "topics": "sons, présent, passé composé et imparfait, futur, pronoms, vie quotidienne, santé, logement"
+  },
+  {
+   "id": "D2",
+   "name": "Intermediate and advanced (B1-B2)",
+   "topics": "subjonctif, conditionnel et si, discours rapporté, connecteurs, relatifs composés, débats"
+  },
+  {
+   "id": "D3",
+   "name": "Reading and listening",
+   "topics": "stratégies de lecture et d'écoute, implicite, position de l'auteur, textes et enregistrements authentiques"
+  },
+  {
+   "id": "D4",
+   "name": "Writing and grammar",
+   "topics": "accords du participe passé, ponctuation, cohérence, lettres, essais, correction des erreurs"
+  },
+  {
+   "id": "D5",
+   "name": "Speaking and Quebec French",
+   "topics": "prononciation, registres, tu et vous, interaction, usages québécois et norme"
+  },
+  {
+   "id": "D6",
+   "name": "TEF and TCF preparation",
+   "topics": "formats TEF Canada et TCF Canada, grilles, fidélité et validité, rétroaction, examens blancs"
+  }
+ ]
+}
