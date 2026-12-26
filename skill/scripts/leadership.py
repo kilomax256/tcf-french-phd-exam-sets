@@ -6,6 +6,7 @@
     leadership.py sit       --out DIR --state FILE --models M1..M6 --masters-model NAME
     leadership.py cases     --out DIR --state FILE --models M1..M6 --masters-model NAME
     leadership.py appoint   --out DIR --state FILE --judges A B
+    leadership.py retake    --out DIR --state FILE --models M1..M6 --masters-model NAME --model NAME --judges A B --round 2
 
 Before 'director', all six PhD seats sit a new TEF-format exam (director.py) and an unused TCF set (tcf.py).
 Models that write or judge never sit. Finished work is kept, so any step can be run again.
@@ -69,6 +70,17 @@ Set before anyone sat an exam.
 2. With each marking, the examiner also gives the level of the French itself, judged against the C2 description of the European framework. When in doubt, they give the lower level.
 3. A candidate shows C2 when at least three quarters of these verdicts say C2. Without it, they cannot hold a leadership post, whatever their marks.
 4. If a post stays empty, that is reported, not hidden.
+
+## Retakes for empty posts
+
+Added after the first HOD result, before any retake.
+
+1. There are at most two retakes (rounds 2 and 3). The C2 rule and the pass marks do not change.
+2. Open to everyone shortlisted for a department that still has an empty post, if they hold no post.
+3. The Director first coaches each candidate from their own marked case. The Director does not see the next case.
+4. Each round uses a new case. Marking is as before. The first paper still counts for 40%.
+5. The Deputy Director post is filled first, by the best-placed candidate from the Director contest who passes the retake. HOD posts come next, then deputies.
+6. A post still empty after round 3 stays empty.
 """
 
 
@@ -144,6 +156,43 @@ def staff(scores: dict, posts: dict, taken: set) -> dict:
                 free.remove(best)
                 teams[dept].append(best)
     return teams
+
+
+def build_org(top: dict, posts: dict, teams: dict) -> list:
+    org = [{"post": "Owner", "holder": "The human owner", "boss": None}] + [{"post": x, "holder": None, "boss": "Owner"} for x in ("Exam Office", "Chief Invigilator", "Auditor")]
+    org += [{"post": "Director", "holder": top["director"], "boss": "Owner"}, {"post": "Deputy Director", "holder": top["deputy"], "boss": "Director"}]
+    for x in DEPTS:
+        org += [{"post": f"HOD {x[0]}", "holder": posts[x[0]]["hod"], "boss": "Director"}, {"post": f"Deputy HOD {x[0]}", "holder": posts[x[0]]["deputy"], "boss": f"HOD {x[0]}"}]
+        org += [{"post": f"Teacher {c}", "holder": c, "boss": f"HOD {x[0]}"} for c in teams[x[0]]]
+    return org
+
+
+def refill(top: dict, posts: dict, passed: dict, places: list) -> list:
+    """Fill empty posts from one retake. passed = {department: [candidates who passed, best first]}. Changes top and posts."""
+    news, used = [], set()
+    if not top["deputy"]:
+        everyone = {c for who in passed.values() for c in who}
+        top["deputy"] = next((c for c in places if c in everyone), None)
+        if top["deputy"]:
+            used.add(top["deputy"])
+            news.append(("Deputy Director", top["deputy"]))
+    for dept, who in passed.items():
+        free = [c for c in who if c not in used]
+        for post in ("hod", "deputy"):
+            if not posts[dept][post] and free:
+                posts[dept][post] = free.pop(0)
+                news.append((f"{'HOD' if post == 'hod' else 'Deputy HOD'} {dept}", posts[dept][post]))
+    return news
+
+
+def coach(name: str, dept: str, case: str, script: str, faults: list, ask, model: str) -> str:
+    said = ask(art("Directeur ou directrice de l'académie, spécialiste du français au niveau C2.", "Accompagne un collègue qui n'a pas encore montré un français de niveau C2.", [
+        "Appuie-toi sur sa copie et sur les remarques du jury.", "Corrige chaque faute et chaque tournure plate ou imprécise, avec la règle et une meilleure formulation.",
+        "Enseigne cinq moyens précis d'atteindre C2: nuance, concession, collocations, cohésion, registre.", "Ne rédige pas de texte à recopier: le prochain cas sera différent."]),
+        f"Département: {dept}\n\nCas:\n{case}\n\nCopie:\n{script}\n\nRemarques du jury:\n- " + "\n- ".join(faults) + "\n\nÉcris une leçon personnelle de 500 à 800 mots.", model)
+    if d.words(said) < 250:
+        raise AcademyError("the lesson was too short")
+    return said
 
 
 def org_problems(org: list) -> list[str]:
@@ -244,9 +293,73 @@ def room_report(room: dict, log: list, papers: dict, picked: dict) -> tuple[str,
     return "\n".join(out + ([f"- {b}" for b in bad] or ["None."]) + ["", "## Similar wording to review (10% or more)", ""] + ([f"- {a}" for a in alike] or ["None."])) + "\n", bad
 
 
+def retake(a, load, people, names, first_papers, first_room, picked, scores, top) -> int:
+    n = a.round
+    before = load(f"posts-{n - 1}.json")[0]
+    leaders, posts = before["top"], before["posts"]
+    held = set(leaders.values()) | {p[k] for p in posts.values() for k in p}
+    who = {dept: [c for c in picked[dept] if c not in held] for dept in posts if None in posts[dept].values()}
+    vault, keep = load(f"EXAM_OFFICE_ONLY_round{n}.json")
+    lessons, keep_lessons = load(f"coaching-{n}.json")
+    (room, keep_room), (log, keep_log), (marks, keep_marks) = load(f"answers-{n}.json"), load(f"invigilator-log-{n}.json"), load(f"case-marks-{n}.json")
+    # The latest marked case of each candidate is what the Director coaches from.
+    old_papers, old_room, old_marks = first_papers, first_room, load("case-marks.json")[0]
+    if n == 3:
+        old_papers, old_room, old_marks = load("EXAM_OFFICE_ONLY_round2.json")[0], load("answers-2.json")[0], load("case-marks-2.json")[0]
+    jobs = {dept: (lambda dept=dept: write_case([x[0] for x in DEPTS].index(dept), ac.chat, a.model)) for dept in who}
+    if d.run_jobs(jobs, vault, lambda: keep(vault), a.workers):
+        return 1
+    jobs = {f"{c}-{dept}": (lambda c=c, dept=dept: coach(names[c], dept, old_papers[dept], old_room[f"{c}-{dept}"]["texts"][0],
+                                                       [old_marks[f"{dept}-{i}-{o}"][c]["weakness"] for i in (0, 1) for o in (1, 2)], ac.chat, a.models[int(leaders["director"][1]) - 1]))
+            for dept, cs in who.items() for c in cs}
+    if d.run_jobs(jobs, lessons, lambda: keep_lessons(lessons), a.workers):
+        return 1
+    guard = inv.Invigilator({n: vault}, log or [])
+
+    def one(c, dept):
+        ready = {**people[c], "study": people[c]["study"] + "\n\nLa leçon que tu as reçue sur ta copie précédente:\n\n" + lessons[f"{c}-{dept}"]}
+        got = sit(ready, vault[dept], dept, guard.room(c, n, dept, vault[dept]))
+        return {**got, "seal": inv.seal(got)}
+
+    def save():
+        keep_room(room)
+        with guard.lock:
+            keep_log(guard.log)
+    if d.run_jobs({f"{c}-{dept}": (lambda c=c, dept=dept: one(c, dept)) for dept, cs in who.items() for c in cs}, room, save, a.workers):
+        return 1
+    jobs = {f"{dept}-{i}-{o}": (lambda dept=dept, cs=cs, m=m, o=o: many(lambda: d.judge(vault[dept], {c: room[f"{c}-{dept}"]["texts"] for c in cs}, ac.chat, m, CASE_CRITERIA, CASE_SCALE, o, True)))
+            for dept, cs in who.items() for i, m in enumerate(a.judges) for o in (1, 2)}
+    if d.run_jobs(jobs, marks, lambda: keep_marks(marks), a.workers):
+        return 1
+    passed, out = {}, [f"# Retake, round {n}", "", "Same pass marks and C2 rule as round 1.", "", "| Department | Candidate | Case | Final | C2 verdicts | Passed |", "|---" * 6 + "|"]
+    for dept, cs in who.items():
+        rows = []
+        for c in cs:
+            four = [marks[f"{dept}-{i}-{o}"][c] for i in (0, 1) for o in (1, 2)]
+            case, levels = average(r["percent"] for r in four), [r["level"] for r in four]
+            rows.append((final_mark(scores[c], dept, case), case, c, levels))
+        rows.sort(reverse=True)
+        passed[dept] = [c for f, _, c, lv in rows if f >= FLOOR and shows_c2(lv)]
+        out += [f"| {dept} | {c} {names[c]} | {case:.1f} | {f:.1f} | {lv.count('C2')} of 4 | {'yes' if c in passed[dept] else 'no'} |" for f, case, c, lv in rows]
+    news = refill(leaders, posts, passed, [r["id"] for r in top["rows"]])
+    out += ["", "## Posts filled in this round", ""] + ([f"- {post}: {c} {names[c]}" for post, c in news] or ["None."])
+    empty = (["Deputy Director"] if not leaders["deputy"] else []) + [f"{'HOD' if k == 'hod' else 'Deputy HOD'} {x}" for x, p in posts.items() for k in ("hod", "deputy") if not p[k]]
+    out += ["", "## Posts still empty", ""] + ([f"- {e}" for e in empty] or ["None."])
+    text, bad = room_report(room, guard.log, vault, who)
+    org = build_org(leaders, posts, staff(scores, posts, set(leaders.values()) - {None}))
+    bad += org_problems(org)
+    load(f"posts-{n}.json")[1]({"top": leaders, "posts": posts})
+    load("structure.json")[1]({"org": org, "names": names, "departments": [{"id": x[0], "name": x[1], "topics": x[3]} for x in DEPTS]})
+    (a.out / f"INVIGILATOR_REPORT_{n}.md").write_text(text, encoding="utf-8")
+    (a.out / f"RETAKE_{n}.md").write_text("\n".join(out) + "\n", encoding="utf-8")
+    print("\n".join(out), "\nProblems:", bad or "none")
+    return 1 if bad else 0
+
+
 def main() -> int:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("action", choices=["rules", "director", "build", "sit", "cases", "appoint"])
+    p.add_argument("action", choices=["rules", "director", "build", "sit", "cases", "appoint", "retake"])
+    p.add_argument("--round", type=int, choices=[2, 3], default=2)
     for name in ("--out", "--state", "--tef", "--tcf", "--papers"):
         p.add_argument(name, type=Path, required=name == "--out")
     p.add_argument("--model")
@@ -343,6 +456,8 @@ def main() -> int:
             (a.out / "HOD_cases.md").write_text("\n\n".join(papers[x[0]] for x in DEPTS), encoding="utf-8")
             jobs = {f"{c}-{dept}": (lambda c=c, dept=dept: one(c, dept)) for dept, who in picked.items() for c in who}
         return 1 if d.run_jobs(jobs, room, save, a.workers) else 0
+    if a.action == "retake":
+        return retake(a, load, people, names, papers, room, picked, score_all(), top)
     marks, keep_marks = load("case-marks.json")
     jobs = {f"{dept}-{i}-{o}": (lambda dept=dept, who=who, m=m, o=o: many(lambda: d.judge(papers[dept], {c: room[f"{c}-{dept}"]["texts"] for c in who}, ac.chat, m, CASE_CRITERIA, CASE_SCALE, o, True)))
             for dept, who in picked.items() for i, m in enumerate(a.judges) for o in (1, 2)}
@@ -355,12 +470,9 @@ def main() -> int:
     text, bad = room_report(room, log, papers, picked)
     (a.out / "INVIGILATOR_REPORT.md").write_text(text, encoding="utf-8")
     teams = staff(scores, posts, leaders)
-    org = [{"post": "Owner", "holder": "The human owner", "boss": None}] + [{"post": x, "holder": None, "boss": "Owner"} for x in ("Exam Office", "Chief Invigilator", "Auditor")]
-    org += [{"post": "Director", "holder": top["director"], "boss": "Owner"}, {"post": "Deputy Director", "holder": top["deputy"], "boss": "Director"}]
-    for x in DEPTS:
-        org += [{"post": f"HOD {x[0]}", "holder": posts[x[0]]["hod"], "boss": "Director"}, {"post": f"Deputy HOD {x[0]}", "holder": posts[x[0]]["deputy"], "boss": f"HOD {x[0]}"}]
-        org += [{"post": f"Teacher {c}", "holder": c, "boss": f"HOD {x[0]}"} for c in teams[x[0]]]
+    org = build_org(top, posts, teams)
     bad += org_problems(org)
+    load("posts-1.json")[1]({"top": {k: top[k] for k in ("director", "deputy")}, "posts": {x: {k: p[k] for k in ("hod", "deputy")} for x, p in posts.items()}})
     load("structure.json")[1]({"org": org, "names": names, "departments": [{"id": x[0], "name": x[1], "topics": x[3]} for x in DEPTS]})
     out = ["# HOD contest", "", "Department is out of 10, whole paper out of 60, case and final out of 100.", ""]
     for x in DEPTS:

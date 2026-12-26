@@ -29,3 +29,14 @@ Set before anyone sat an exam.
 2. With each marking, the examiner also gives the level of the French itself, judged against the C2 description of the European framework. When in doubt, they give the lower level.
 3. A candidate shows C2 when at least three quarters of these verdicts say C2. Without it, they cannot hold a leadership post, whatever their marks.
 4. If a post stays empty, that is reported, not hidden.
+
+## Retakes for empty posts
+
+Added after the first HOD result, before any retake.
+
+1. There are at most two retakes (rounds 2 and 3). The C2 rule and the pass marks do not change.
+2. Open to everyone shortlisted for a department that still has an empty post, if they hold no post.
+3. The Director first coaches each candidate from their own marked case. The Director does not see the next case.
+4. Each round uses a new case. Marking is as before. The first paper still counts for 40%.
+5. The Deputy Director post is filled first, by the best-placed candidate from the Director contest who passes the retake. HOD posts come next, then deputies.
+6. A post still empty after round 3 stays empty.

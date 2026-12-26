@@ -462,6 +462,15 @@ class Leadership(unittest.TestCase):
         self.assertIsNone(le.fill(picked, scores, {c: 0 for c in chosen}, {c: True for c in chosen})["D1"]["hod"])
         self.assertIsNone(le.fill(picked, scores, {c: 95 for c in chosen}, {c: False for c in chosen})["D1"]["hod"])
 
+    def test_refill_after_retake(self):
+        import leadership as le
+        top = {"director": "T1", "deputy": None}
+        posts = {"D1": {"hod": None, "deputy": None}, "D6": {"hod": "M1", "deputy": None}}
+        news = le.refill(top, posts, {"D1": ["T5", "M2", "M3"], "D6": []}, ["T1", "T2", "T5"])
+        self.assertEqual(top["deputy"], "T5")
+        self.assertEqual(posts, {"D1": {"hod": "M2", "deputy": "M3"}, "D6": {"hod": "M1", "deputy": None}})
+        self.assertEqual(len(news), 3)
+
     def test_org_rules(self):
         import leadership as le
         org = [{"post": "Owner", "holder": "me", "boss": None}] + [{"post": p, "holder": None, "boss": "Owner"} for p in ("Exam Office", "Chief Invigilator", "Auditor")]
