@@ -1,0 +1,659 @@
+[
+ {
+  "candidate": "T1",
+  "set": 1,
+  "part": "lecture",
+  "start": "2026-12-26 06:15:41",
+  "end": "2026-12-26 06:15:44",
+  "session": "eac3d3cc-c53e-4a9e-b342-45aff3a6f7d0",
+  "breaches": []
+ },
+ {
+  "candidate": "T1",
+  "set": 1,
+  "part": "oral",
+  "start": "2026-12-26 06:15:41",
+  "end": "2026-12-26 06:15:45",
+  "session": "ae16cf9c-9752-4071-bccd-df1a11ef3eee",
+  "breaches": []
+ },
+ {
+  "candidate": "T2",
+  "set": 1,
+  "part": "lecture",
+  "start": "2026-12-26 06:15:41",
+  "end": "2026-12-26 06:15:46",
+  "session": "7a5ed52a-b030-48ad-b479-857a8a4e037b",
+  "breaches": []
+ },
+ {
+  "candidate": "T2",
+  "set": 1,
+  "part": "oral",
+  "start": "2026-12-26 06:15:41",
+  "end": "2026-12-26 06:15:47",
+  "session": "26a7c789-db01-4eb0-a6c9-80afc8bdcfd2",
+  "breaches": []
+ },
+ {
+  "candidate": "T3",
+  "set": 1,
+  "part": "oral",
+  "start": "2026-12-26 06:15:44",
+  "end": "2026-12-26 06:15:51",
+  "session": "b2acf26d-25de-4110-8414-7946f52b9cc7",
+  "breaches": []
+ },
+ {
+  "candidate": "T3",
+  "set": 1,
+  "part": "lecture",
+  "start": "2026-12-26 06:15:45",
+  "end": "2026-12-26 06:15:52",
+  "session": "1449889b-78dd-47f0-bc21-596d2682d805",
+  "breaches": []
+ },
+ {
+  "candidate": "T4",
+  "set": 1,
+  "part": "oral",
+  "start": "2026-12-26 06:15:51",
+  "end": "2026-12-26 06:15:56",
+  "session": "f8499249-98fe-43b1-8c9d-51e78ea01d5f",
+  "breaches": []
+ },
+ {
+  "candidate": "T4",
+  "set": 1,
+  "part": "lecture",
+  "start": "2026-12-26 06:15:52",
+  "end": "2026-12-26 06:15:56",
+  "session": "af8e0e22-defc-4c20-8415-6d9f052f23cf",
+  "breaches": []
+ },
+ {
+  "candidate": "T1",
+  "set": 1,
+  "part": "ecrit",
+  "start": "2026-12-26 06:15:41",
+  "end": "2026-12-26 06:15:57",
+  "session": "9540c0b8-c90a-4031-b2c9-4bf3fac38889",
+  "breaches": []
+ },
+ {
+  "candidate": "T3",
+  "set": 1,
+  "part": "ecrit",
+  "start": "2026-12-26 06:15:46",
+  "end": "2026-12-26 06:16:01",
+  "session": "aa470155-566e-4a5e-9c12-d1230beae090",
+  "breaches": []
+ },
+ {
+  "candidate": "T5",
+  "set": 1,
+  "part": "oral",
+  "start": "2026-12-26 06:15:57",
+  "end": "2026-12-26 06:16:01",
+  "session": "fb7413b0-fd13-4ff9-93ab-b5cade36e540",
+  "breaches": []
+ },
+ {
+  "candidate": "T5",
+  "set": 1,
+  "part": "lecture",
+  "start": "2026-12-26 06:16:01",
+  "end": "2026-12-26 06:16:03",
+  "session": "3dbbab7c-176f-4c08-9961-a762c6eb40a0",
+  "breaches": []
+ },
+ {
+  "candidate": "T2",
+  "set": 1,
+  "part": "ecrit",
+  "start": "2026-12-26 06:15:41",
+  "end": "2026-12-26 06:16:22",
+  "session": "49b222cc-5a83-48ff-8ff6-b37246a58fa1",
+  "breaches": []
+ },
+ {
+  "candidate": "T2",
+  "set": 1,
+  "part": "parole",
+  "start": "2026-12-26 06:15:41",
+  "end": "2026-12-26 06:16:23",
+  "session": "00aef982-4a83-4867-9fe9-d14148a0496c",
+  "breaches": []
+ },
+ {
+  "candidate": "T1",
+  "set": 1,
+  "part": "parole",
+  "start": "2026-12-26 06:15:41",
+  "end": "2026-12-26 06:16:23",
+  "session": "c830f4d7-405c-4423-850a-3098bdcaa509",
+  "breaches": []
+ },
+ {
+  "candidate": "T6",
+  "set": 1,
+  "part": "lecture",
+  "start": "2026-12-26 06:16:23",
+  "end": "2026-12-26 06:16:27",
+  "session": "3a15da7c-5d88-4a93-b2f8-9bb08325ed86",
+  "breaches": []
+ },
+ {
+  "candidate": "T6",
+  "set": 1,
+  "part": "oral",
+  "start": "2026-12-26 06:16:22",
+  "end": "2026-12-26 06:16:28",
+  "session": "e4433346-2040-4e52-97c2-fdb3979e1224",
+  "breaches": []
+ },
+ {
+  "candidate": "T1",
+  "set": 2,
+  "part": "oral",
+  "start": "2026-12-26 06:16:28",
+  "end": "2026-12-26 06:16:33",
+  "session": "593f71af-c42a-45bb-98b8-da64de581d37",
+  "breaches": []
+ },
+ {
+  "candidate": "T3",
+  "set": 1,
+  "part": "parole",
+  "start": "2026-12-26 06:15:47",
+  "end": "2026-12-26 06:16:34",
+  "session": "619d39a9-2070-400f-8bd0-4abd6529f8c2",
+  "breaches": []
+ },
+ {
+  "candidate": "T4",
+  "set": 1,
+  "part": "parole",
+  "start": "2026-12-26 06:15:56",
+  "end": "2026-12-26 06:16:37",
+  "session": "3eae8959-0933-45bf-aa42-6fe8a1ae47a3",
+  "breaches": []
+ },
+ {
+  "candidate": "T1",
+  "set": 2,
+  "part": "lecture",
+  "start": "2026-12-26 06:16:33",
+  "end": "2026-12-26 06:16:38",
+  "session": "d61515b0-5dae-473b-904f-42d3b1c16718",
+  "breaches": []
+ },
+ {
+  "candidate": "T4",
+  "set": 1,
+  "part": "ecrit",
+  "start": "2026-12-26 06:15:56",
+  "end": "2026-12-26 06:16:38",
+  "session": "4d4c7e34-50fb-442f-b10d-aea4fa271f54",
+  "breaches": []
+ },
+ {
+  "candidate": "T5",
+  "set": 1,
+  "part": "parole",
+  "start": "2026-12-26 06:16:03",
+  "end": "2026-12-26 06:16:41",
+  "session": "0a21843b-1259-4da4-bb86-4e463476645e",
+  "breaches": []
+ },
+ {
+  "candidate": "T5",
+  "set": 1,
+  "part": "ecrit",
+  "start": "2026-12-26 06:16:01",
+  "end": "2026-12-26 06:16:42",
+  "session": "848bcb36-1d2e-446f-8912-fe97a9c70172",
+  "breaches": []
+ },
+ {
+  "candidate": "T2",
+  "set": 2,
+  "part": "lecture",
+  "start": "2026-12-26 06:16:38",
+  "end": "2026-12-26 06:16:43",
+  "session": "7121144d-8669-465c-9ff6-d5d489b2e7e5",
+  "breaches": []
+ },
+ {
+  "candidate": "T2",
+  "set": 2,
+  "part": "oral",
+  "start": "2026-12-26 06:16:38",
+  "end": "2026-12-26 06:16:44",
+  "session": "82db71dc-b3cc-41b7-a850-bb09cb6b6d31",
+  "breaches": []
+ },
+ {
+  "candidate": "T3",
+  "set": 2,
+  "part": "oral",
+  "start": "2026-12-26 06:16:43",
+  "end": "2026-12-26 06:16:49",
+  "session": "e3fe487d-f135-4e04-b610-4b9fcf8a3b6f",
+  "breaches": []
+ },
+ {
+  "candidate": "T3",
+  "set": 2,
+  "part": "lecture",
+  "start": "2026-12-26 06:16:44",
+  "end": "2026-12-26 06:16:51",
+  "session": "33cd90f8-6e95-4cde-b96b-653482427b35",
+  "breaches": []
+ },
+ {
+  "candidate": "T6",
+  "set": 1,
+  "part": "ecrit",
+  "start": "2026-12-26 06:16:23",
+  "end": "2026-12-26 06:17:02",
+  "session": "35146106-33f3-4b29-8664-ddde370803f5",
+  "breaches": []
+ },
+ {
+  "candidate": "T4",
+  "set": 2,
+  "part": "oral",
+  "start": "2026-12-26 06:17:02",
+  "end": "2026-12-26 06:17:04",
+  "session": "d800ecd9-dd73-4672-9890-a99d3ca7b7b4",
+  "breaches": []
+ },
+ {
+  "candidate": "T4",
+  "set": 2,
+  "part": "lecture",
+  "start": "2026-12-26 06:17:04",
+  "end": "2026-12-26 06:17:10",
+  "session": "8c3de408-c7a4-43f2-b5c1-d63f03b04740",
+  "breaches": []
+ },
+ {
+  "candidate": "T6",
+  "set": 1,
+  "part": "parole",
+  "start": "2026-12-26 06:16:27",
+  "end": "2026-12-26 06:17:10",
+  "session": "f45c5d67-e8bb-41a9-ab70-58c11b2f363e",
+  "breaches": []
+ },
+ {
+  "candidate": "T1",
+  "set": 2,
+  "part": "ecrit",
+  "start": "2026-12-26 06:16:34",
+  "end": "2026-12-26 06:17:17",
+  "session": "f8d83a7f-3b03-4a86-af11-26daca7f37f4",
+  "breaches": []
+ },
+ {
+  "candidate": "T2",
+  "set": 2,
+  "part": "parole",
+  "start": "2026-12-26 06:16:42",
+  "end": "2026-12-26 06:17:20",
+  "session": "63a08f7a-3832-4241-972a-283d9e9955c0",
+  "breaches": []
+ },
+ {
+  "candidate": "T1",
+  "set": 2,
+  "part": "parole",
+  "start": "2026-12-26 06:16:37",
+  "end": "2026-12-26 06:17:20",
+  "session": "4d8f26c9-a9cf-4f9c-acc1-ebc1ecb74c94",
+  "breaches": []
+ },
+ {
+  "candidate": "T2",
+  "set": 2,
+  "part": "ecrit",
+  "start": "2026-12-26 06:16:41",
+  "end": "2026-12-26 06:17:21",
+  "session": "e7a09d1d-bab0-44d1-a204-5a36b06d8725",
+  "breaches": []
+ },
+ {
+  "candidate": "T5",
+  "set": 2,
+  "part": "oral",
+  "start": "2026-12-26 06:17:17",
+  "end": "2026-12-26 06:17:23",
+  "session": "cf8ebd80-e4a2-4f03-a6d9-49f715e9b135",
+  "breaches": []
+ },
+ {
+  "candidate": "T4",
+  "set": 2,
+  "part": "ecrit",
+  "start": "2026-12-26 06:17:10",
+  "end": "2026-12-26 06:17:25",
+  "session": "217a4189-9582-4a5a-8f93-b16cbc9f8016",
+  "breaches": []
+ },
+ {
+  "candidate": "T5",
+  "set": 2,
+  "part": "lecture",
+  "start": "2026-12-26 06:17:20",
+  "end": "2026-12-26 06:17:25",
+  "session": "8bc52add-59ca-4b70-bbf6-9aa46846bf8c",
+  "breaches": []
+ },
+ {
+  "candidate": "T6",
+  "set": 2,
+  "part": "oral",
+  "start": "2026-12-26 06:17:23",
+  "end": "2026-12-26 06:17:29",
+  "session": "b4a59aa2-cc33-4ad4-8abf-e0a11552f50b",
+  "breaches": []
+ },
+ {
+  "candidate": "T3",
+  "set": 2,
+  "part": "parole",
+  "start": "2026-12-26 06:16:51",
+  "end": "2026-12-26 06:17:30",
+  "session": "2de642b7-6cac-4dcb-b02c-7b5f26b0495e",
+  "breaches": []
+ },
+ {
+  "candidate": "T6",
+  "set": 2,
+  "part": "lecture",
+  "start": "2026-12-26 06:17:25",
+  "end": "2026-12-26 06:17:35",
+  "session": "3b47434e-db90-4b46-9606-3fe9e58ee288",
+  "breaches": []
+ },
+ {
+  "candidate": "T1",
+  "set": 3,
+  "part": "oral",
+  "start": "2026-12-26 06:17:30",
+  "end": "2026-12-26 06:17:37",
+  "session": "a2e1a47f-471b-4f4c-9b49-18a1f09a1b56",
+  "breaches": []
+ },
+ {
+  "candidate": "T1",
+  "set": 3,
+  "part": "lecture",
+  "start": "2026-12-26 06:17:35",
+  "end": "2026-12-26 06:17:39",
+  "session": "e59dce78-87eb-4b62-9b10-62a7d79103f6",
+  "breaches": []
+ },
+ {
+  "candidate": "T3",
+  "set": 2,
+  "part": "ecrit",
+  "start": "2026-12-26 06:16:49",
+  "end": "2026-12-26 06:17:44",
+  "session": "71311192-f804-476a-afe0-cced69bd566b",
+  "breaches": []
+ },
+ {
+  "candidate": "T2",
+  "set": 3,
+  "part": "oral",
+  "start": "2026-12-26 06:17:44",
+  "end": "2026-12-26 06:17:47",
+  "session": "d9482119-dfb8-46f7-84ba-c4dcfd01fff2",
+  "breaches": []
+ },
+ {
+  "candidate": "T4",
+  "set": 2,
+  "part": "parole",
+  "start": "2026-12-26 06:17:10",
+  "end": "2026-12-26 06:17:49",
+  "session": "bf661498-6fd6-439f-b72c-91f61570e14b",
+  "breaches": []
+ },
+ {
+  "candidate": "T2",
+  "set": 3,
+  "part": "lecture",
+  "start": "2026-12-26 06:17:47",
+  "end": "2026-12-26 06:17:52",
+  "session": "7c74ec81-2cc4-4eaf-8038-b03e47e56348",
+  "breaches": []
+ },
+ {
+  "candidate": "T5",
+  "set": 2,
+  "part": "parole",
+  "start": "2026-12-26 06:17:21",
+  "end": "2026-12-26 06:17:59",
+  "session": "32b7c79c-154b-48ff-825f-0e3dee788ef8",
+  "breaches": []
+ },
+ {
+  "candidate": "T1",
+  "set": 3,
+  "part": "ecrit",
+  "start": "2026-12-26 06:17:37",
+  "end": "2026-12-26 06:18:00",
+  "session": "07990577-5594-4813-a3ad-70b2a1c1a3a3",
+  "breaches": []
+ },
+ {
+  "candidate": "T6",
+  "set": 2,
+  "part": "ecrit",
+  "start": "2026-12-26 06:17:25",
+  "end": "2026-12-26 06:18:00",
+  "session": "ece47ae5-caa5-478b-a21b-0691fa9aeb5a",
+  "breaches": []
+ },
+ {
+  "candidate": "T5",
+  "set": 2,
+  "part": "ecrit",
+  "start": "2026-12-26 06:17:20",
+  "end": "2026-12-26 06:18:04",
+  "session": "a4b86e52-5b3c-4ab1-8058-56a0855cf9ae",
+  "breaches": []
+ },
+ {
+  "candidate": "T2",
+  "set": 3,
+  "part": "ecrit",
+  "start": "2026-12-26 06:17:49",
+  "end": "2026-12-26 06:18:04",
+  "session": "ef0401e9-37de-4aad-be51-6049361f4cce",
+  "breaches": []
+ },
+ {
+  "candidate": "T3",
+  "set": 3,
+  "part": "oral",
+  "start": "2026-12-26 06:17:59",
+  "end": "2026-12-26 06:18:05",
+  "session": "fb86f0e1-6a99-4020-b81f-e1c2a245a475",
+  "breaches": []
+ },
+ {
+  "candidate": "T3",
+  "set": 3,
+  "part": "lecture",
+  "start": "2026-12-26 06:18:00",
+  "end": "2026-12-26 06:18:06",
+  "session": "5fbaf57b-63d8-4648-b829-add8dfc62a87",
+  "breaches": []
+ },
+ {
+  "candidate": "T4",
+  "set": 3,
+  "part": "oral",
+  "start": "2026-12-26 06:18:05",
+  "end": "2026-12-26 06:18:08",
+  "session": "ac3361b5-62c0-4a95-8f6f-de94c87a11e6",
+  "breaches": []
+ },
+ {
+  "candidate": "T6",
+  "set": 2,
+  "part": "parole",
+  "start": "2026-12-26 06:17:29",
+  "end": "2026-12-26 06:18:09",
+  "session": "48a1cf26-07da-475e-af36-8501d6fc806e",
+  "breaches": []
+ },
+ {
+  "candidate": "T4",
+  "set": 3,
+  "part": "lecture",
+  "start": "2026-12-26 06:18:06",
+  "end": "2026-12-26 06:18:10",
+  "session": "5c470bb7-bd81-493a-bdb6-c6d12017b443",
+  "breaches": []
+ },
+ {
+  "candidate": "T5",
+  "set": 3,
+  "part": "oral",
+  "start": "2026-12-26 06:18:10",
+  "end": "2026-12-26 06:18:12",
+  "session": "407f7901-31b8-48ba-a702-6481434e72a3",
+  "breaches": []
+ },
+ {
+  "candidate": "T1",
+  "set": 3,
+  "part": "parole",
+  "start": "2026-12-26 06:17:39",
+  "end": "2026-12-26 06:18:12",
+  "session": "15715e63-8ecf-49eb-9cd3-5350c431ef0b",
+  "breaches": []
+ },
+ {
+  "candidate": "T3",
+  "set": 3,
+  "part": "ecrit",
+  "start": "2026-12-26 06:18:00",
+  "end": "2026-12-26 06:18:16",
+  "session": "e5eb7836-46ca-481f-8cec-36f3b1a656b0",
+  "breaches": []
+ },
+ {
+  "candidate": "T5",
+  "set": 3,
+  "part": "lecture",
+  "start": "2026-12-26 06:18:12",
+  "end": "2026-12-26 06:18:18",
+  "session": "a86a2944-d7ab-4322-ba82-c7a552769171",
+  "breaches": []
+ },
+ {
+  "candidate": "T2",
+  "set": 3,
+  "part": "ecrit",
+  "start": "2026-12-26 06:18:04",
+  "end": "2026-12-26 06:18:18",
+  "session": "9f67f397-15de-446c-8001-72459144fe46",
+  "breaches": []
+ },
+ {
+  "candidate": "T4",
+  "set": 3,
+  "part": "ecrit",
+  "start": "2026-12-26 06:18:08",
+  "end": "2026-12-26 06:18:23",
+  "session": "026f2897-067f-4381-ab5d-179b27226a01",
+  "breaches": []
+ },
+ {
+  "candidate": "T6",
+  "set": 3,
+  "part": "lecture",
+  "start": "2026-12-26 06:18:18",
+  "end": "2026-12-26 06:18:23",
+  "session": "c063c7d7-a818-4e02-b2a2-df08c29f1175",
+  "breaches": []
+ },
+ {
+  "candidate": "T6",
+  "set": 3,
+  "part": "oral",
+  "start": "2026-12-26 06:18:18",
+  "end": "2026-12-26 06:18:23",
+  "session": "f23b71a4-9a12-40ee-9321-7b7619c6d946",
+  "breaches": []
+ },
+ {
+  "candidate": "T2",
+  "set": 3,
+  "part": "parole",
+  "start": "2026-12-26 06:17:52",
+  "end": "2026-12-26 06:18:25",
+  "session": "901fb807-4069-41ed-87de-a311732720b1",
+  "breaches": []
+ },
+ {
+  "candidate": "T5",
+  "set": 3,
+  "part": "ecrit",
+  "start": "2026-12-26 06:18:12",
+  "end": "2026-12-26 06:18:28",
+  "session": "51e886d0-7198-458a-a1ce-eda162827223",
+  "breaches": []
+ },
+ {
+  "candidate": "T3",
+  "set": 3,
+  "part": "parole",
+  "start": "2026-12-26 06:18:04",
+  "end": "2026-12-26 06:18:40",
+  "session": "4e2fa0da-3e1f-4101-9ebc-22b0d621b03c",
+  "breaches": []
+ },
+ {
+  "candidate": "T4",
+  "set": 3,
+  "part": "parole",
+  "start": "2026-12-26 06:18:09",
+  "end": "2026-12-26 06:18:42",
+  "session": "604c5864-bcc1-4a05-8063-d3534679dd95",
+  "breaches": []
+ },
+ {
+  "candidate": "T6",
+  "set": 3,
+  "part": "ecrit",
+  "start": "2026-12-26 06:18:23",
+  "end": "2026-12-26 06:18:43",
+  "session": "2077f4b5-a605-4ef7-95e1-5411a4b48a41",
+  "breaches": []
+ },
+ {
+  "candidate": "T5",
+  "set": 3,
+  "part": "parole",
+  "start": "2026-12-26 06:18:16",
+  "end": "2026-12-26 06:18:51",
+  "session": "cdb4c621-e515-4a19-944a-f8e429995797",
+  "breaches": []
+ },
+ {
+  "candidate": "T6",
+  "set": 3,
+  "part": "parole",
+  "start": "2026-12-26 06:18:23",
+  "end": "2026-12-26 06:18:59",
+  "session": "1864e085-a3c5-4dad-9777-c9f3878dde82",
+  "breaches": []
+ }
+]

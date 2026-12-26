@@ -1,0 +1,611 @@
+{
+ "pass_above_percent": 90,
+ "success_percent": 80,
+ "cases": {
+  "pass_above_percent": 90,
+  "sections": [
+   {
+    "name": "Situations réelles",
+    "note": "Pour chaque phrase, dans sa situation, choisis: A) rien à corriger; B) erreur de grammaire ou d'orthographe; C) anglicisme déconseillé par l'OQLF; D) français correct à l'oral familier, mais registre inapproprié ici.",
+    "questions": [
+     {
+      "id": 1,
+      "q": "Texto à un ami: « Tu viens-tu au hockey à soir? »",
+      "a": [
+       "A"
+      ],
+      "letter": true
+     },
+     {
+      "id": 2,
+      "q": "Courriel à un client: « Votre rendez-vous a été cancellé. »",
+      "a": [
+       "C"
+      ],
+      "letter": true
+     },
+     {
+      "id": 3,
+      "q": "Lettre à un propriétaire: « Si j'aurais su, j'aurais payé avant. »",
+      "a": [
+       "B"
+      ],
+      "letter": true
+     },
+     {
+      "id": 4,
+      "q": "Compte rendu: « Elles se sont lavé les mains avant l'opération. »",
+      "a": [
+       "A"
+      ],
+      "letter": true
+     },
+     {
+      "id": 5,
+      "q": "Note de service: « Voici le dossier que j'ai besoin. »",
+      "a": [
+       "B"
+      ],
+      "letter": true
+     },
+     {
+      "id": 6,
+      "q": "Déclaration écrite à l'assureur: « Mon char a été endommagé le 3 mai. »",
+      "a": [
+       "D"
+      ],
+      "letter": true
+     },
+     {
+      "id": 7,
+      "q": "Message à une collègue: « Je vais magasiner en fin de semaine. »",
+      "a": [
+       "A"
+      ],
+      "letter": true
+     },
+     {
+      "id": 8,
+      "q": "Rapport annuel: « Trois directeurs se sont succédés en un an. »",
+      "a": [
+       "B"
+      ],
+      "letter": true
+     },
+     {
+      "id": 9,
+      "q": "Présentation officielle: « Il faut mettre l'emphase sur la sécurité. »",
+      "a": [
+       "C"
+      ],
+      "letter": true
+     },
+     {
+      "id": 10,
+      "q": "Récit: « Elle était tout étonnée de te voir. »",
+      "a": [
+       "A"
+      ],
+      "letter": true
+     },
+     {
+      "id": 11,
+      "q": "Horaire: « Le cours dure une heure et demi. »",
+      "a": [
+       "B"
+      ],
+      "letter": true
+     },
+     {
+      "id": 12,
+      "q": "À la réception, on répond à « Merci »: « Bienvenue! »",
+      "a": [
+       "C"
+      ],
+      "letter": true
+     },
+     {
+      "id": 13,
+      "q": "Avis: « L'autobus part à minuit et demi. »",
+      "a": [
+       "A"
+      ],
+      "letter": true
+     },
+     {
+      "id": 14,
+      "q": "Lettre officielle: « Je vous serais gré de me répondre rapidement. »",
+      "a": [
+       "B"
+      ],
+      "letter": true
+     },
+     {
+      "id": 15,
+      "q": "Courriel à la direction de l'école: « Chu pas capable de venir demain. »",
+      "a": [
+       "D"
+      ],
+      "letter": true
+     },
+     {
+      "id": 16,
+      "q": "Article: « La candidate s'est vu refuser un permis. »",
+      "a": [
+       "A"
+      ],
+      "letter": true
+     },
+     {
+      "id": 17,
+      "q": "Courriel professionnel à toute l'équipe: « Bon matin à tous! »",
+      "a": [
+       "C"
+      ],
+      "letter": true
+     },
+     {
+      "id": 18,
+      "q": "Exposé: « La plupart des élèves est arrivée en retard. »",
+      "a": [
+       "B"
+      ],
+      "letter": true
+     },
+     {
+      "id": 19,
+      "q": "Conversation: « On a soupé à 18 h chez ma mère. »",
+      "a": [
+       "A"
+      ],
+      "letter": true
+     },
+     {
+      "id": 20,
+      "q": "Réunion: « C'est moi qui a rédigé le rapport. »",
+      "a": [
+       "B"
+      ],
+      "letter": true
+     },
+     {
+      "id": 21,
+      "q": "Rapport de projet: « À date, nous avons reçu dix demandes. »",
+      "a": [
+       "C"
+      ],
+      "letter": true
+     },
+     {
+      "id": 22,
+      "q": "Chronique: « Des pommes, j'en ai mangé beaucoup cet automne. »",
+      "a": [
+       "A"
+      ],
+      "letter": true
+     },
+     {
+      "id": 23,
+      "q": "Chèque: « quatre-vingts-cinq dollars »",
+      "a": [
+       "B"
+      ],
+      "letter": true
+     },
+     {
+      "id": 24,
+      "q": "Lettre de présentation pour un emploi: « J'ai travaillé fort pis j'ai aimé ça. »",
+      "a": [
+       "D"
+      ],
+      "letter": true
+     },
+     {
+      "id": 25,
+      "q": "Facture: « quatre-vingts dollars »",
+      "a": [
+       "A"
+      ],
+      "letter": true
+     },
+     {
+      "id": 26,
+      "q": "Mémoire: « Elle s'est permise de contester la décision. »",
+      "a": [
+       "B"
+      ],
+      "letter": true
+     },
+     {
+      "id": 27,
+      "q": "Courriel à un fournisseur: « Pouvons-nous céduler une rencontre? »",
+      "a": [
+       "C"
+      ],
+      "letter": true
+     },
+     {
+      "id": 28,
+      "q": "Roman: « Les enfants que j'ai vus jouer dehors sont rentrés. »",
+      "a": [
+       "A"
+      ],
+      "letter": true
+     },
+     {
+      "id": 29,
+      "q": "Bilan: « Les efforts que ce projet m'a coûté étaient immenses. »",
+      "a": [
+       "B"
+      ],
+      "letter": true
+     },
+     {
+      "id": 30,
+      "q": "Conversation avec une amie: « Mon chum travaille au dépanneur. »",
+      "a": [
+       "A"
+      ],
+      "letter": true
+     }
+    ]
+   }
+  ]
+ },
+ "adult_topics": [
+  "meals in Quebec",
+  "apartments and renting",
+  "shopping",
+  "winter and weather",
+  "health and phone numbers for help",
+  "telling time and big numbers",
+  "avoir vs être, passé composé, depuis",
+  "tu/vous, politeness, greetings and replies",
+  "everyday Quebec words for home, car and people",
+  "false friends between English and French"
+ ],
+ "forms": [
+  {
+   "pass_above_percent": 90,
+   "sections": [
+    {
+     "name": "Form 1",
+     "note": "Choose one letter for each question.",
+     "questions": [
+      {
+       "id": 1,
+       "q": "In Quebec, \"le dîner\" is: A) breakfast B) the noon meal C) the evening meal D) dessert",
+       "a": [
+        "B"
+       ],
+       "letter": true
+      },
+      {
+       "id": 2,
+       "q": "In Quebec, \"le déjeuner\" is: A) the noon meal B) a late snack C) the evening meal D) breakfast",
+       "a": [
+        "D"
+       ],
+       "letter": true
+      },
+      {
+       "id": 3,
+       "q": "In a Quebec apartment ad, the \"1/2\" in \"4 1/2\" is: A) a small bedroom B) the balcony C) the bathroom D) the kitchen",
+       "a": [
+        "C"
+       ],
+       "letter": true
+      },
+      {
+       "id": 4,
+       "q": "\"Le bail\" is: A) the lease B) the heating bill C) the deposit D) the landlord",
+       "a": [
+        "A"
+       ],
+       "letter": true
+      },
+      {
+       "id": 5,
+       "q": "\"Magasiner\" means: A) to read magazines B) to store things C) to shop D) to sell",
+       "a": [
+        "C"
+       ],
+       "letter": true
+      },
+      {
+       "id": 6,
+       "q": "\"C'est combien?\" means: A) How much is it? B) How many are you? C) Is it open? D) When is it?",
+       "a": [
+        "A"
+       ],
+       "letter": true
+      },
+      {
+       "id": 7,
+       "q": "\"Une tuque\" is: A) a truck B) a winter hat C) a boot D) a snow shovel",
+       "a": [
+        "B"
+       ],
+       "letter": true
+      },
+      {
+       "id": 8,
+       "q": "\"Il fait frette\" means: A) it is raining B) it is windy C) it is mild D) it is very cold",
+       "a": [
+        "D"
+       ],
+       "letter": true
+      },
+      {
+       "id": 9,
+       "q": "\"J'ai mal au coeur\" means: A) I have chest pain B) I am sad C) I feel nauseous D) I am in love",
+       "a": [
+        "C"
+       ],
+       "letter": true
+      },
+      {
+       "id": 10,
+       "q": "In Quebec, for a health question that is not an emergency, you phone: A) 811 B) 911 C) 411 D) 311",
+       "a": [
+        "A"
+       ],
+       "letter": true
+      },
+      {
+       "id": 11,
+       "q": "\"Trois heures moins quart\" is: A) 3:15 B) 3:45 C) 2:15 D) 2:45",
+       "a": [
+        "D"
+       ],
+       "letter": true
+      },
+      {
+       "id": 12,
+       "q": "\"Une heure et demie\" is: A) 12:30 B) 1:30 C) 1:15 D) 2:30",
+       "a": [
+        "B"
+       ],
+       "letter": true
+      },
+      {
+       "id": 13,
+       "q": "\"I am hungry\" is: A) Je suis faim B) Je fais faim C) J'ai faim D) Je suis femme",
+       "a": [
+        "C"
+       ],
+       "letter": true
+      },
+      {
+       "id": 14,
+       "q": "\"I have lived here for two years (and still do)\" is: A) J'habite ici depuis deux ans B) J'ai habité ici pour deux ans C) J'habitais ici il y a deux ans D) Je suis habité ici deux ans",
+       "a": [
+        "A"
+       ],
+       "letter": true
+      },
+      {
+       "id": 15,
+       "q": "To a job interviewer you have just met, you say: A) Comment vas-tu? B) Ça va, toi? C) T'es qui? D) Comment allez-vous?",
+       "a": [
+        "D"
+       ],
+       "letter": true
+      },
+      {
+       "id": 16,
+       "q": "The recommended standard reply to \"Merci\" is: A) Bienvenue B) De rien C) Bon matin D) S'il vous plaît",
+       "a": [
+        "B"
+       ],
+       "letter": true
+      },
+      {
+       "id": 17,
+       "q": "\"Barrer la porte\" means: A) to paint the door B) to knock on the door C) to lock the door D) to open the door",
+       "a": [
+        "C"
+       ],
+       "letter": true
+      },
+      {
+       "id": 18,
+       "q": "In casual Quebec French, \"mon char\" is: A) my car B) my chair C) my cat D) my coat",
+       "a": [
+        "A"
+       ],
+       "letter": true
+      },
+      {
+       "id": 19,
+       "q": "\"Assister à une réunion\" means: A) to help organize a meeting B) to cancel a meeting C) to lead a meeting D) to attend a meeting",
+       "a": [
+        "D"
+       ],
+       "letter": true
+      },
+      {
+       "id": 20,
+       "q": "\"Une librairie\" is: A) a library B) a bookstore C) an office D) a school",
+       "a": [
+        "B"
+       ],
+       "letter": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pass_above_percent": 90,
+   "sections": [
+    {
+     "name": "Form 2",
+     "note": "Choose one letter for each question.",
+     "questions": [
+      {
+       "id": 1,
+       "q": "In Quebec, \"le souper\" is: A) the noon meal B) soup C) breakfast D) the evening meal",
+       "a": [
+        "D"
+       ],
+       "letter": true
+      },
+      {
+       "id": 2,
+       "q": "In Quebec, a colleague invites you \"à dîner\". You go at about: A) 7 a.m. B) noon C) 3 p.m. D) 7 p.m.",
+       "a": [
+        "B"
+       ],
+       "letter": true
+      },
+      {
+       "id": 3,
+       "q": "A Quebec \"3 1/2\" apartment normally has: A) one bedroom B) three bedrooms C) two bedrooms D) three and a half bedrooms",
+       "a": [
+        "A"
+       ],
+       "letter": true
+      },
+      {
+       "id": 4,
+       "q": "\"Le loyer\" is: A) the lawyer B) the lobby C) the rent D) the lease",
+       "a": [
+        "C"
+       ],
+       "letter": true
+      },
+      {
+       "id": 5,
+       "q": "In Quebec, \"un dépanneur\" (a place) is: A) a repair garage B) a pharmacy C) a bank D) a convenience store",
+       "a": [
+        "D"
+       ],
+       "letter": true
+      },
+      {
+       "id": 6,
+       "q": "In everyday Quebec speech, \"une liqueur\" is: A) strong alcohol B) a soft drink C) a soup D) a syrup",
+       "a": [
+        "B"
+       ],
+       "letter": true
+      },
+      {
+       "id": 7,
+       "q": "In winter, \"la poudrerie\" is: A) blowing snow B) freezing rain C) a ski shop D) thunder",
+       "a": [
+        "A"
+       ],
+       "letter": true
+      },
+      {
+       "id": 8,
+       "q": "\"La sloche\" is: A) black ice B) a snowplow C) slush D) a scarf",
+       "a": [
+        "C"
+       ],
+       "letter": true
+      },
+      {
+       "id": 9,
+       "q": "\"J'ai mal à la gorge\" means: A) my stomach hurts B) my throat hurts C) my back hurts D) my head hurts",
+       "a": [
+        "B"
+       ],
+       "letter": true
+      },
+      {
+       "id": 10,
+       "q": "At the pharmacy, \"une ordonnance\" is: A) an order form B) a receipt C) a bandage D) a prescription",
+       "a": [
+        "D"
+       ],
+       "letter": true
+      },
+      {
+       "id": 11,
+       "q": "\"Midi moins dix\" is: A) 12:10 p.m. B) 10:12 a.m. C) 11:50 a.m. D) 11:10 a.m.",
+       "a": [
+        "C"
+       ],
+       "letter": true
+      },
+      {
+       "id": 12,
+       "q": "\"Quatre-vingt-quinze\" is: A) 95 B) 85 C) 75 D) 415",
+       "a": [
+        "A"
+       ],
+       "letter": true
+      },
+      {
+       "id": 13,
+       "q": "\"I am 30 years old\" is: A) Je suis trente ans B) J'ai trente ans C) Je fais trente ans D) Je suis trente",
+       "a": [
+        "B"
+       ],
+       "letter": true
+      },
+      {
+       "id": 14,
+       "q": "\"I went to the store\" is: A) J'ai allé au magasin B) Je vais au magasin C) J'allé au magasin D) Je suis allé au magasin",
+       "a": [
+        "D"
+       ],
+       "letter": true
+      },
+      {
+       "id": 15,
+       "q": "The most polite way to order: A) Je veux un café B) Donne-moi un café C) Je voudrais un café, s'il vous plaît D) Un café, toi",
+       "a": [
+        "C"
+       ],
+       "letter": true
+      },
+      {
+       "id": 16,
+       "q": "The recommended opening for a work email in the morning is: A) Bonjour B) Bon matin C) Bonne nuit D) Allô toi",
+       "a": [
+        "A"
+       ],
+       "letter": true
+      },
+      {
+       "id": 17,
+       "q": "\"Débarrer la porte\" means: A) to break the door B) to close the door C) to remove the door D) to unlock the door",
+       "a": [
+        "D"
+       ],
+       "letter": true
+      },
+      {
+       "id": 18,
+       "q": "In casual Quebec French, \"ma blonde\" is: A) my beer B) my girlfriend C) my sister D) my hair",
+       "a": [
+        "B"
+       ],
+       "letter": true
+      },
+      {
+       "id": 19,
+       "q": "\"La monnaie\" usually means: A) change (coins) B) money in general C) a bill to pay D) a bank",
+       "a": [
+        "A"
+       ],
+       "letter": true
+      },
+      {
+       "id": 20,
+       "q": "\"Actuellement\" means: A) actually B) finally C) currently D) really",
+       "a": [
+        "C"
+       ],
+       "letter": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

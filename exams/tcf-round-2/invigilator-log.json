@@ -1,0 +1,722 @@
+[
+ {
+  "candidate": "T2",
+  "set": 1,
+  "part": "lecture",
+  "start": "2026-12-26 08:41:24",
+  "end": "2026-12-26 08:41:37",
+  "session": "b54dedc4-360b-4d7b-b03b-8efb7ebfe096",
+  "model": "model-b",
+  "breaches": []
+ },
+ {
+  "candidate": "T2",
+  "set": 1,
+  "part": "oral",
+  "start": "2026-12-26 08:41:24",
+  "end": "2026-12-26 08:41:40",
+  "session": "33fa5483-24b2-4b9f-82eb-3b5d2992ad33",
+  "model": "model-b",
+  "breaches": []
+ },
+ {
+  "candidate": "T1",
+  "set": 1,
+  "part": "lecture",
+  "start": "2026-12-26 08:41:24",
+  "end": "2026-12-26 08:41:41",
+  "session": "cf5dd03d-23a3-47e4-bc02-e7a68d592ab1",
+  "model": "model-a",
+  "breaches": []
+ },
+ {
+  "candidate": "T1",
+  "set": 1,
+  "part": "oral",
+  "start": "2026-12-26 08:41:24",
+  "end": "2026-12-26 08:41:42",
+  "session": "f51883a0-b27f-49e8-9cd9-f4f8d830a795",
+  "model": "model-a",
+  "breaches": []
+ },
+ {
+  "candidate": "T1",
+  "set": 1,
+  "part": "ecrit",
+  "start": "2026-12-26 08:41:24",
+  "end": "2026-12-26 08:41:49",
+  "session": "2f02c2a5-1c2e-474b-a51e-8a312c793553",
+  "model": "model-a",
+  "breaches": []
+ },
+ {
+  "candidate": "T3",
+  "set": 1,
+  "part": "lecture",
+  "start": "2026-12-26 08:41:40",
+  "end": "2026-12-26 08:41:56",
+  "session": "78bbc340-7765-4c3f-be2e-0318e7db05b8",
+  "model": "model-c",
+  "breaches": []
+ },
+ {
+  "candidate": "T3",
+  "set": 1,
+  "part": "oral",
+  "start": "2026-12-26 08:41:37",
+  "end": "2026-12-26 08:41:56",
+  "session": "eee27a8b-ab59-4791-af1a-33cd2bbe1d7a",
+  "model": "model-c",
+  "breaches": []
+ },
+ {
+  "candidate": "T2",
+  "set": 1,
+  "part": "ecrit",
+  "start": "2026-12-26 08:41:24",
+  "end": "2026-12-26 08:42:01",
+  "session": "fe0f2778-a68a-451e-bf06-c9fc11eae797",
+  "model": "model-b",
+  "breaches": []
+ },
+ {
+  "candidate": "T4",
+  "set": 1,
+  "part": "oral",
+  "start": "2026-12-26 08:41:49",
+  "end": "2026-12-26 08:42:01",
+  "session": "0f2dc8ce-338e-422b-821b-38f56f4e4e14",
+  "model": "model-d",
+  "breaches": []
+ },
+ {
+  "candidate": "T4",
+  "set": 1,
+  "part": "lecture",
+  "start": "2026-12-26 08:41:56",
+  "end": "2026-12-26 08:42:07",
+  "session": "2175cf36-af67-4470-a819-4a20ae829919",
+  "model": "model-d",
+  "breaches": []
+ },
+ {
+  "candidate": "T2",
+  "set": 1,
+  "part": "parole",
+  "start": "2026-12-26 08:41:24",
+  "end": "2026-12-26 08:42:08",
+  "session": "bfc361c6-5d87-40d6-b0d7-b69699b1b1e7",
+  "model": "model-b",
+  "breaches": []
+ },
+ {
+  "candidate": "T1",
+  "set": 1,
+  "part": "parole",
+  "start": "2026-12-26 08:41:24",
+  "end": "2026-12-26 08:42:14",
+  "session": "52cbdf66-f773-43ed-aaff-062fa7a6ef30",
+  "model": "model-a",
+  "breaches": []
+ },
+ {
+  "candidate": "T5",
+  "set": 1,
+  "part": "oral",
+  "start": "2026-12-26 08:42:01",
+  "end": "2026-12-26 08:42:38",
+  "session": "5a62b26c-a718-4314-8dd5-24232c4b70a7",
+  "model": "model-e",
+  "breaches": []
+ },
+ {
+  "candidate": "T3",
+  "set": 1,
+  "part": "ecrit",
+  "start": "2026-12-26 08:41:41",
+  "end": "2026-12-26 08:42:41",
+  "session": "c26e05e1-efbd-4cc6-a19d-ab402edff326",
+  "model": "model-c",
+  "breaches": []
+ },
+ {
+  "candidate": "T5",
+  "set": 1,
+  "part": "lecture",
+  "start": "2026-12-26 08:42:07",
+  "end": "2026-12-26 08:42:44",
+  "session": "efe18be8-54c9-4587-8308-b19fd31ec479",
+  "model": "model-e",
+  "breaches": []
+ },
+ {
+  "candidate": "T4",
+  "set": 1,
+  "part": "ecrit",
+  "start": "2026-12-26 08:41:56",
+  "end": "2026-12-26 08:42:44",
+  "session": "a0af3941-f91b-4e34-ba60-3ce4675f22d4",
+  "model": "model-d",
+  "breaches": []
+ },
+ {
+  "candidate": "T3",
+  "set": 1,
+  "part": "parole",
+  "start": "2026-12-26 08:41:42",
+  "end": "2026-12-26 08:43:02",
+  "session": "274a8c2d-8047-4f6a-93c2-5a43a9f5f359",
+  "model": "model-c",
+  "breaches": []
+ },
+ {
+  "candidate": "T5",
+  "set": 1,
+  "part": "ecrit",
+  "start": "2026-12-26 08:42:08",
+  "end": "2026-12-26 08:43:10",
+  "session": "f9bb8680-5a3d-475b-a20e-419443cdeb6b",
+  "model": "model-e",
+  "breaches": []
+ },
+ {
+  "candidate": "T4",
+  "set": 1,
+  "part": "parole",
+  "start": "2026-12-26 08:42:01",
+  "end": "2026-12-26 08:43:17",
+  "session": "44108970-9a75-4296-b59e-c5219915d04a",
+  "model": "model-d",
+  "breaches": []
+ },
+ {
+  "candidate": "T1",
+  "set": 2,
+  "part": "oral",
+  "start": "2026-12-26 08:43:02",
+  "end": "2026-12-26 08:43:20",
+  "session": "6c088c8f-0c37-44b2-8ba2-0da0c3253331",
+  "model": "model-a",
+  "breaches": []
+ },
+ {
+  "candidate": "T1",
+  "set": 2,
+  "part": "lecture",
+  "start": "2026-12-26 08:43:10",
+  "end": "2026-12-26 08:43:26",
+  "session": "b0c4b0f8-67df-495d-aa01-e905870ba00e",
+  "model": "model-a",
+  "breaches": []
+ },
+ {
+  "candidate": "T2",
+  "set": 2,
+  "part": "oral",
+  "start": "2026-12-26 08:43:26",
+  "end": "2026-12-26 08:43:38",
+  "session": "ce4bd551-7e02-4569-bbcf-bf7039387389",
+  "model": "model-b",
+  "breaches": []
+ },
+ {
+  "candidate": "T6",
+  "set": 1,
+  "part": "lecture",
+  "start": "2026-12-26 08:42:41",
+  "end": "2026-12-26 08:43:51",
+  "session": "d65d85e2-74b0-4a54-8ce5-0f2fd2dbea00",
+  "model": "model-f",
+  "breaches": []
+ },
+ {
+  "candidate": "T6",
+  "set": 1,
+  "part": "parole",
+  "start": "2026-12-26 08:42:44",
+  "end": "2026-12-26 08:43:51",
+  "session": "e091313a-d28a-4f4f-a348-bd12809125d6",
+  "model": "model-f",
+  "breaches": []
+ },
+ {
+  "candidate": "T2",
+  "set": 2,
+  "part": "lecture",
+  "start": "2026-12-26 08:43:38",
+  "end": "2026-12-26 08:43:53",
+  "session": "6fcf7a02-624c-4b1f-b297-2f9225696cd1",
+  "model": "model-b",
+  "breaches": []
+ },
+ {
+  "candidate": "T6",
+  "set": 1,
+  "part": "ecrit",
+  "start": "2026-12-26 08:42:44",
+  "end": "2026-12-26 08:43:59",
+  "session": "9eb2f080-a569-47d6-a4d7-fe83475c0fe3",
+  "model": "model-f",
+  "breaches": []
+ },
+ {
+  "candidate": "T1",
+  "set": 2,
+  "part": "ecrit",
+  "start": "2026-12-26 08:43:17",
+  "end": "2026-12-26 08:44:02",
+  "session": "43697975-7109-48e3-8d3b-d95be07df0d6",
+  "model": "model-a",
+  "breaches": []
+ },
+ {
+  "candidate": "T5",
+  "set": 1,
+  "part": "parole",
+  "start": "2026-12-26 08:42:14",
+  "end": "2026-12-26 08:44:11",
+  "session": "1156efd3-8bc6-4206-a99c-ec8279620610",
+  "model": "model-e",
+  "breaches": []
+ },
+ {
+  "candidate": "T3",
+  "set": 2,
+  "part": "oral",
+  "start": "2026-12-26 08:43:53",
+  "end": "2026-12-26 08:44:13",
+  "session": "a13e2cba-15cc-48f7-9516-ebbc1ba808f5",
+  "model": "model-c",
+  "breaches": []
+ },
+ {
+  "candidate": "T1",
+  "set": 2,
+  "part": "parole",
+  "start": "2026-12-26 08:43:20",
+  "end": "2026-12-26 08:44:15",
+  "session": "1f5b3ef6-5fe3-4ed8-acb8-6ab0e2ee5fa6",
+  "model": "model-a",
+  "breaches": []
+ },
+ {
+  "candidate": "T3",
+  "set": 2,
+  "part": "lecture",
+  "start": "2026-12-26 08:43:59",
+  "end": "2026-12-26 08:44:20",
+  "session": "6dd6cd24-3b76-4857-8510-00eef17a9b5a",
+  "model": "model-c",
+  "breaches": []
+ },
+ {
+  "candidate": "T6",
+  "set": 1,
+  "part": "oral",
+  "start": "2026-12-26 08:42:38",
+  "end": "2026-12-26 08:44:22",
+  "session": "10f0d96e-f759-4fab-a922-25b2523ab81b",
+  "model": "model-f",
+  "breaches": []
+ },
+ {
+  "candidate": "T2",
+  "set": 2,
+  "part": "ecrit",
+  "start": "2026-12-26 08:43:51",
+  "end": "2026-12-26 08:44:23",
+  "session": "135e2207-9129-4e7e-9645-72e0a67168ea",
+  "model": "model-b",
+  "breaches": []
+ },
+ {
+  "candidate": "T2",
+  "set": 2,
+  "part": "parole",
+  "start": "2026-12-26 08:43:51",
+  "end": "2026-12-26 08:44:23",
+  "session": "5ab1b7e3-abd5-43ba-98ec-3204c31ab9a9",
+  "model": "model-b",
+  "breaches": []
+ },
+ {
+  "candidate": "T4",
+  "set": 2,
+  "part": "oral",
+  "start": "2026-12-26 08:44:13",
+  "end": "2026-12-26 08:44:25",
+  "session": "20c24ea5-e927-4b1a-940b-ec242e50abf1",
+  "model": "model-d",
+  "breaches": []
+ },
+ {
+  "candidate": "T4",
+  "set": 2,
+  "part": "lecture",
+  "start": "2026-12-26 08:44:15",
+  "end": "2026-12-26 08:44:26",
+  "session": "2b070d07-91e1-4f20-9ec5-49726fbe207e",
+  "model": "model-d",
+  "breaches": []
+ },
+ {
+  "candidate": "T5",
+  "set": 2,
+  "part": "lecture",
+  "start": "2026-12-26 08:44:23",
+  "end": "2026-12-26 08:44:52",
+  "session": "3266f056-c285-4c5b-8a8f-f4eed2496c88",
+  "model": "model-e",
+  "breaches": []
+ },
+ {
+  "candidate": "T5",
+  "set": 2,
+  "part": "oral",
+  "start": "2026-12-26 08:44:23",
+  "end": "2026-12-26 08:44:56",
+  "session": "6fc7b297-b873-4457-9b4b-e5c9da10b393",
+  "model": "model-e",
+  "breaches": []
+ },
+ {
+  "candidate": "T3",
+  "set": 2,
+  "part": "parole",
+  "start": "2026-12-26 08:44:11",
+  "end": "2026-12-26 08:45:00",
+  "session": "0d266590-3a62-444a-9051-db43f0540ad8",
+  "model": "model-c",
+  "breaches": []
+ },
+ {
+  "candidate": "T4",
+  "set": 2,
+  "part": "ecrit",
+  "start": "2026-12-26 08:44:20",
+  "end": "2026-12-26 08:45:04",
+  "session": "cfcba339-cf17-492d-b9b1-3894eb6b19f0",
+  "model": "model-d",
+  "breaches": []
+ },
+ {
+  "candidate": "T3",
+  "set": 2,
+  "part": "ecrit",
+  "start": "2026-12-26 08:44:02",
+  "end": "2026-12-26 08:45:14",
+  "session": "3acccc55-3bf3-4d83-a246-cb4e32021aa1",
+  "model": "model-c",
+  "breaches": []
+ },
+ {
+  "candidate": "T4",
+  "set": 2,
+  "part": "parole",
+  "start": "2026-12-26 08:44:22",
+  "end": "2026-12-26 08:45:23",
+  "session": "4cdaa5da-1021-478f-95f1-324f43e36c8f",
+  "model": "model-d",
+  "breaches": []
+ },
+ {
+  "candidate": "T5",
+  "set": 2,
+  "part": "ecrit",
+  "start": "2026-12-26 08:44:25",
+  "end": "2026-12-26 08:45:25",
+  "session": "a99ba52f-37d1-47d5-a869-5ee93ebf8bb0",
+  "model": "model-e",
+  "breaches": []
+ },
+ {
+  "candidate": "T1",
+  "set": 3,
+  "part": "oral",
+  "start": "2026-12-26 08:45:14",
+  "end": "2026-12-26 08:45:30",
+  "session": "80360e5e-114f-4d50-9fe6-a97500222f9e",
+  "model": "model-a",
+  "breaches": []
+ },
+ {
+  "candidate": "T5",
+  "set": 2,
+  "part": "parole",
+  "start": "2026-12-26 08:44:26",
+  "end": "2026-12-26 08:45:36",
+  "session": "e510966b-2eba-4348-aa24-bf81bb633f30",
+  "model": "model-e",
+  "breaches": []
+ },
+ {
+  "candidate": "T1",
+  "set": 3,
+  "part": "lecture",
+  "start": "2026-12-26 08:45:23",
+  "end": "2026-12-26 08:45:38",
+  "session": "138a40ca-d58a-40de-9615-eba3c1b3a93d",
+  "model": "model-a",
+  "breaches": []
+ },
+ {
+  "candidate": "T1",
+  "set": 3,
+  "part": "ecrit",
+  "start": "2026-12-26 08:45:25",
+  "end": "2026-12-26 08:45:41",
+  "session": "d0bd70a2-bc4b-482c-bbc1-75891fe116b5",
+  "model": "model-a",
+  "breaches": []
+ },
+ {
+  "candidate": "T6",
+  "set": 2,
+  "part": "ecrit",
+  "start": "2026-12-26 08:45:00",
+  "end": "2026-12-26 08:45:45",
+  "session": "343fe249-2599-40cb-8041-88ff67ffac37",
+  "model": "model-f",
+  "breaches": []
+ },
+ {
+  "candidate": "T2",
+  "set": 3,
+  "part": "oral",
+  "start": "2026-12-26 08:45:36",
+  "end": "2026-12-26 08:45:51",
+  "session": "973932e6-52e7-4bd4-860a-3d3da0bdbbb3",
+  "model": "model-b",
+  "breaches": []
+ },
+ {
+  "candidate": "T2",
+  "set": 3,
+  "part": "lecture",
+  "start": "2026-12-26 08:45:38",
+  "end": "2026-12-26 08:45:53",
+  "session": "6233bb94-f58c-45c1-aacc-d7a76c88c2a0",
+  "model": "model-b",
+  "breaches": []
+ },
+ {
+  "candidate": "T6",
+  "set": 2,
+  "part": "oral",
+  "start": "2026-12-26 08:44:52",
+  "end": "2026-12-26 08:46:08",
+  "session": "9cdc0fda-7ec2-468b-ab49-e4351c696d55",
+  "model": "model-f",
+  "breaches": []
+ },
+ {
+  "candidate": "T6",
+  "set": 2,
+  "part": "parole",
+  "start": "2026-12-26 08:45:04",
+  "end": "2026-12-26 08:46:09",
+  "session": "6819e4c5-a87c-430f-8a38-729a3f0f45dc",
+  "model": "model-f",
+  "breaches": []
+ },
+ {
+  "candidate": "T2",
+  "set": 3,
+  "part": "ecrit",
+  "start": "2026-12-26 08:45:41",
+  "end": "2026-12-26 08:46:14",
+  "session": "01bb7c4a-cef0-4d74-a69b-08afbbc7de8e",
+  "model": "model-b",
+  "breaches": []
+ },
+ {
+  "candidate": "T2",
+  "set": 3,
+  "part": "parole",
+  "start": "2026-12-26 08:45:45",
+  "end": "2026-12-26 08:46:15",
+  "session": "bfbecb4c-0671-469b-8444-ce97e1494e15",
+  "model": "model-b",
+  "breaches": []
+ },
+ {
+  "candidate": "T1",
+  "set": 3,
+  "part": "parole",
+  "start": "2026-12-26 08:45:30",
+  "end": "2026-12-26 08:46:18",
+  "session": "ef8deab4-135d-45c6-9433-e592132f3c50",
+  "model": "model-a",
+  "breaches": []
+ },
+ {
+  "candidate": "T6",
+  "set": 2,
+  "part": "lecture",
+  "start": "2026-12-26 08:44:56",
+  "end": "2026-12-26 08:46:31",
+  "session": "8be3624b-b613-4fa3-8b48-757e327eb233",
+  "model": "model-f",
+  "breaches": []
+ },
+ {
+  "candidate": "T4",
+  "set": 3,
+  "part": "lecture",
+  "start": "2026-12-26 15:52:35",
+  "end": "2026-12-26 15:52:46",
+  "session": "de6e491a-03d4-48c5-909c-c943da39742d",
+  "model": "model-d",
+  "breaches": []
+ },
+ {
+  "candidate": "T4",
+  "set": 3,
+  "part": "oral",
+  "start": "2026-12-26 15:52:35",
+  "end": "2026-12-26 15:52:47",
+  "session": "d7fce9cc-e5b4-4c65-be37-9d547a0e58a3",
+  "model": "model-d",
+  "breaches": []
+ },
+ {
+  "candidate": "T3",
+  "set": 3,
+  "part": "lecture",
+  "start": "2026-12-26 15:52:35",
+  "end": "2026-12-26 15:52:54",
+  "session": "0bc72bdc-20a0-410c-b5a6-0a5eda0e74fe",
+  "model": "model-c",
+  "breaches": []
+ },
+ {
+  "candidate": "T3",
+  "set": 3,
+  "part": "oral",
+  "start": "2026-12-26 15:52:35",
+  "end": "2026-12-26 15:52:56",
+  "session": "175d79ac-3b9e-483a-8020-cdac90bab010",
+  "model": "model-c",
+  "breaches": []
+ },
+ {
+  "candidate": "T5",
+  "set": 3,
+  "part": "lecture",
+  "start": "2026-12-26 15:52:56",
+  "end": "2026-12-26 15:53:19",
+  "session": "c3b7cad2-1ffe-434f-9cab-f39906420b5c",
+  "model": "model-e",
+  "breaches": []
+ },
+ {
+  "candidate": "T5",
+  "set": 3,
+  "part": "oral",
+  "start": "2026-12-26 15:52:54",
+  "end": "2026-12-26 15:53:25",
+  "session": "52a38ac3-bb6a-4fbe-8ad1-2843025f00b6",
+  "model": "model-e",
+  "breaches": []
+ },
+ {
+  "candidate": "T3",
+  "set": 3,
+  "part": "ecrit",
+  "start": "2026-12-26 15:52:35",
+  "end": "2026-12-26 15:53:27",
+  "session": "bed75292-bfd0-4dce-a1c0-b17a92e701e9",
+  "model": "model-c",
+  "breaches": []
+ },
+ {
+  "candidate": "T4",
+  "set": 3,
+  "part": "ecrit",
+  "start": "2026-12-26 15:52:46",
+  "end": "2026-12-26 15:53:27",
+  "session": "9182bb84-46b2-4622-81ea-8291894472d0",
+  "model": "model-d",
+  "breaches": []
+ },
+ {
+  "candidate": "T3",
+  "set": 3,
+  "part": "parole",
+  "start": "2026-12-26 15:52:35",
+  "end": "2026-12-26 15:53:30",
+  "session": "caf12a8d-3a4d-464c-9abe-8c9879d00cf3",
+  "model": "model-c",
+  "breaches": []
+ },
+ {
+  "candidate": "T5",
+  "set": 3,
+  "part": "ecrit",
+  "start": "2026-12-26 15:53:19",
+  "end": "2026-12-26 15:53:42",
+  "session": "fadffdf3-492f-4020-a58e-75999b4c3b66",
+  "model": "model-e",
+  "breaches": []
+ },
+ {
+  "candidate": "T4",
+  "set": 3,
+  "part": "parole",
+  "start": "2026-12-26 15:52:47",
+  "end": "2026-12-26 15:53:47",
+  "session": "4c93fff8-bfda-4761-a5dc-15944788c661",
+  "model": "model-d",
+  "breaches": []
+ },
+ {
+  "candidate": "T6",
+  "set": 3,
+  "part": "ecrit",
+  "start": "2026-12-26 15:53:30",
+  "end": "2026-12-26 15:54:07",
+  "session": "4c3311f2-3cd7-4177-9250-d80557f88893",
+  "model": "model-f",
+  "breaches": []
+ },
+ {
+  "candidate": "T5",
+  "set": 3,
+  "part": "parole",
+  "start": "2026-12-26 15:53:25",
+  "end": "2026-12-26 15:54:21",
+  "session": "9bf850a4-0be5-4ba4-ae74-43b331c77480",
+  "model": "model-e",
+  "breaches": []
+ },
+ {
+  "candidate": "T6",
+  "set": 3,
+  "part": "lecture",
+  "start": "2026-12-26 15:53:27",
+  "end": "2026-12-26 15:54:29",
+  "session": "040c51cc-991e-489b-a0e0-426c431890ff",
+  "model": "model-f",
+  "breaches": []
+ },
+ {
+  "candidate": "T6",
+  "set": 3,
+  "part": "parole",
+  "start": "2026-12-26 15:53:42",
+  "end": "2026-12-26 15:54:38",
+  "session": "89a0dd0e-132f-4622-a57b-ee1b69f782c7",
+  "model": "model-f",
+  "breaches": []
+ },
+ {
+  "candidate": "T6",
+  "set": 3,
+  "part": "oral",
+  "start": "2026-12-26 15:53:27",
+  "end": "2026-12-26 15:54:43",
+  "session": "125ed57b-4f87-4b92-bd66-2643cfbb7297",
+  "model": "model-f",
+  "breaches": []
+ }
+]

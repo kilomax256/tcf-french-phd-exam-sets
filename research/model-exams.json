@@ -1,0 +1,156 @@
+[
+ {
+  "name": "G1 Last letter",
+  "skill": "gender",
+  "exam": "exam1",
+  "words": 2667,
+  "practice": 73.75,
+  "score": 72.25,
+  "low": 70.52,
+  "high": 73.92,
+  "passed": false
+ },
+ {
+  "name": "G2 Longest ending",
+  "skill": "gender",
+  "exam": "exam1",
+  "words": 2667,
+  "practice": 90.27,
+  "score": 89.31,
+  "low": 88.08,
+  "high": 90.43,
+  "passed": false
+ },
+ {
+  "name": "G3 Sound weigher",
+  "skill": "gender",
+  "exam": "exam1",
+  "words": 2667,
+  "practice": 86.5,
+  "score": 85.34,
+  "low": 83.95,
+  "high": 86.63,
+  "passed": false
+ },
+ {
+  "name": "G4 Spelling weigher",
+  "skill": "gender",
+  "exam": "exam1",
+  "words": 2667,
+  "practice": 91.11,
+  "score": 90.25,
+  "low": 89.07,
+  "high": 91.32,
+  "passed": true
+ },
+ {
+  "name": "G5 Neural speller",
+  "skill": "gender",
+  "exam": "exam1",
+  "words": 2667,
+  "practice": 89.01,
+  "score": 87.96,
+  "low": 86.67,
+  "high": 89.14,
+  "passed": false
+ },
+ {
+  "name": "G6 Neural listener",
+  "skill": "gender",
+  "exam": "exam1",
+  "words": 2667,
+  "practice": 82.37,
+  "score": 82.0,
+  "low": 80.5,
+  "high": 83.41,
+  "passed": false
+ },
+ {
+  "name": "P1 One letter",
+  "skill": "pronunciation",
+  "exam": "exam1",
+  "words": 12097,
+  "practice": 5.14,
+  "score": 4.92,
+  "low": 4.55,
+  "high": 5.32,
+  "passed": false
+ },
+ {
+  "name": "P2 Neighbour table",
+  "skill": "pronunciation",
+  "exam": "exam1",
+  "words": 12097,
+  "practice": 84.18,
+  "score": 85.15,
+  "low": 84.5,
+  "high": 85.77,
+  "passed": false
+ },
+ {
+  "name": "P3 Short-sighted net",
+  "skill": "pronunciation",
+  "exam": "exam1",
+  "words": 12097,
+  "practice": 56.51,
+  "score": 57.29,
+  "low": 56.4,
+  "high": 58.17,
+  "passed": false
+ },
+ {
+  "name": "P4 Wide net",
+  "skill": "pronunciation",
+  "exam": "exam1",
+  "words": 12097,
+  "practice": 91.13,
+  "score": 90.54,
+  "low": 90.01,
+  "high": 91.05,
+  "passed": true
+ },
+ {
+  "name": "G7 Spelling and sound weigher",
+  "skill": "gender",
+  "exam": "exam2",
+  "words": 2747,
+  "practice": 91.0,
+  "score": 91.04,
+  "low": 89.92,
+  "high": 92.06,
+  "passed": true
+ },
+ {
+  "name": "G8 Neural speller and listener",
+  "skill": "gender",
+  "exam": "exam2",
+  "words": 2747,
+  "practice": 89.31,
+  "score": 90.32,
+  "low": 89.15,
+  "high": 91.37,
+  "passed": true
+ },
+ {
+  "name": "G9 Panel",
+  "skill": "gender",
+  "exam": "exam2",
+  "words": 2747,
+  "practice": 91.15,
+  "score": 91.48,
+  "low": 90.38,
+  "high": 92.47,
+  "passed": true
+ },
+ {
+  "name": "P5 Wider net",
+  "skill": "pronunciation",
+  "exam": "exam2",
+  "words": 12339,
+  "practice": 91.53,
+  "score": 91.3,
+  "low": 90.79,
+  "high": 91.79,
+  "passed": true
+ }
+]

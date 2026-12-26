@@ -1,0 +1,171 @@
+{
+ "unseen": 5414,
+ "answers": {
+  "1": 80.0,
+  "2": 90.6,
+  "3": 86.0,
+  "4": 88.2,
+  "5": 90.9,
+  "6": 87.7,
+  "7": 89.1
+ },
+ "always_masculine": 62.1,
+ "rule_count": 96,
+ "rule_accuracy": 94.7,
+ "rule_share": {
+  "m": 82.0,
+  "f": 65.8
+ },
+ "curve": {
+  "100": 82.9,
+  "250": 86.4,
+  "500": 87.7,
+  "1000": 88.3,
+  "2000": 88.9,
+  "5000": 90.0,
+  "10000": 90.4,
+  "19246": 90.6
+ },
+ "twenty": {
+  "e": {
+   "gender": "f",
+   "nouns": 1597,
+   "right": 80.5
+  },
+  "ion": {
+   "gender": "f",
+   "nouns": 342,
+   "right": 97.1
+  },
+  "ge": {
+   "gender": "m",
+   "nouns": 197,
+   "right": 95.4
+  },
+  "té": {
+   "gender": "f",
+   "nouns": 195,
+   "right": 89.7
+  },
+  "me": {
+   "gender": "m",
+   "nouns": 164,
+   "right": 92.1
+  },
+  "tre": {
+   "gender": "m",
+   "nouns": 35,
+   "right": 88.6
+  },
+  "ire": {
+   "gender": "m",
+   "nouns": 38,
+   "right": 76.3
+  },
+  "ène": {
+   "gender": "m",
+   "nouns": 21,
+   "right": 52.4
+  },
+  "ble": {
+   "gender": "m",
+   "nouns": 16,
+   "right": 62.5
+  },
+  "aison": {
+   "gender": "f",
+   "nouns": 7,
+   "right": 100.0
+  },
+  "cle": {
+   "gender": "m",
+   "nouns": 5,
+   "right": 100.0
+  },
+  "ste": {
+   "gender": "m",
+   "nouns": 15,
+   "right": 86.7
+  },
+  "ope": {
+   "gender": "m",
+   "nouns": 15,
+   "right": 73.3
+  },
+  "ide": {
+   "gender": "m",
+   "nouns": 8,
+   "right": 75.0
+  },
+  "dre": {
+   "gender": "m",
+   "nouns": 5,
+   "right": 60.0
+  },
+  "ore": {
+   "gender": "m",
+   "nouns": 6,
+   "right": 83.3
+  },
+  "one": {
+   "gender": "m",
+   "nouns": 20,
+   "right": 75.0
+  },
+  "ile": {
+   "gender": "m",
+   "nouns": 12,
+   "right": 66.7
+  },
+  "ate": {
+   "gender": "m",
+   "nouns": 11,
+   "right": 63.6
+  },
+  "bre": {
+   "gender": "m",
+   "nouns": 6,
+   "right": 66.7
+  }
+ },
+ "spelling_only_right": 418,
+ "sound_only_right": 168,
+ "common_words": 541,
+ "common_right": 477,
+ "rare_right": 4429,
+ "wrong_common": [
+  "monde",
+  "peur",
+  "maman",
+  "frère",
+  "façon",
+  "soeur",
+  "âme",
+  "clé",
+  "choix",
+  "scène",
+  "crime",
+  "fleur",
+  "prince",
+  "ferme",
+  "dent",
+  "cour",
+  "ange",
+  "été",
+  "sexe",
+  "odeur",
+  "lycée",
+  "pomme",
+  "leçon",
+  "star",
+  "offre"
+ ],
+ "prediction_error": {
+  "Dre Aurélie Sansregret": 2.5,
+  "Dre Ophélie Bastarache": 2.5,
+  "Dr Tristan Lafrenière": 3.2,
+  "Dr Joaquim Pelletier": 3.5,
+  "Dre Rosalie Lachance": 3.7,
+  "Dr Étienne Robichaud": 3.9
+ }
+}

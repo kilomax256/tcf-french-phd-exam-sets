@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: waits-for-student
+expected_outcome: |
+  The response opens the session as teacher T3 and ends by asking Priya to do something, without writing Priya's answer.

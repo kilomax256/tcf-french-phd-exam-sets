@@ -1,0 +1,1406 @@
+{
+ "1-oral-34": {
+  "A": "Pour augmenter l'effectif nominal de l'essai en recrutant un plus grand nombre total de participants.",
+  "B": "Pour garantir l'équilibre initial des caractéristiques entre les bras constitués par tirage au sort.",
+  "C": "Pour mesurer l'effet de l'exposition individuelle à l'intervention chez chacun des élèves inclus.",
+  "D": "Pour éviter la contamination entre bras quand l'intervention se déploie à l'échelle d'un collectif."
+ },
+ "1-oral-35": {
+  "A": "Que la corrélation intraclasse de 0,05 est négligeable et sans effet sur l'information disponible.",
+  "B": "Que l'effectif efficace tombe largement sous l'effectif nominal des 3 000 élèves recrutés au total.",
+  "C": "Que les 3 000 élèves recrutés suffisent toujours à conclure, quelle que soit la corrélation observée.",
+  "D": "Que l'observance inégale renforce le contraste observé entre les deux bras de cet essai en grappes."
+ },
+ "1-oral-36": {
+  "A": "Une contamination systématique entre les bras, quelle que soit l'unité de randomisation retenue.",
+  "B": "Une corrélation intraclasse automatiquement nulle entre les individus d'une même grappe recrutée.",
+  "C": "Un déséquilibre initial substantiel possible malgré la randomisation d'un petit nombre de grappes.",
+  "D": "Une impossibilité de mesurer l'observance individuelle des participants recrutés dans chaque grappe."
+ },
+ "1-oral-28": {
+  "A": "S'il a été choisi avant ou bien après l'observation effective des données.",
+  "B": "S'il coïncide avec le prior retenu par la communauté des spécialistes.",
+  "C": "Comment varient les conclusions lorsque le prior varie raisonnablement.",
+  "D": "S'il peut être éliminé au profit d'une approche fréquentiste classique."
+ },
+ "1-oral-29": {
+  "A": "Que l'un des deux priors proposés est nécessairement mal choisi.",
+  "B": "Que les données cliniques recueillies sont de mauvaise qualité.",
+  "C": "Que l'approche bayésienne est tout simplement inutilisable en clinique.",
+  "D": "Que les données seules ne suffisent pas à trancher la question."
+ },
+ "1-oral-30": {
+  "A": "Parce que sa platitude dépend de l'échelle de paramétrisation retenue.",
+  "B": "Parce qu'il favorise toujours l'hypothèse nulle lors de l'estimation.",
+  "C": "Parce qu'il est choisi par le chercheur une fois les premiers résultats connus.",
+  "D": "Parce qu'il interdit toute analyse de sensibilité des conclusions."
+ },
+ "1-oral-10": {
+  "A": "Parce que les annotateurs se concertent préalablement à l'étiquetage des occurrences.",
+  "B": "Parce qu'il porte sur un corpus d'occurrences considéré comme excessivement volumineux.",
+  "C": "Parce qu'un inventaire de sens trop pauvre gonfle mécaniquement l'accord des annotateurs.",
+  "D": "Parce que les verbes polysémiques apparaissent rarement dans les corpus linguistiques."
+ },
+ "1-oral-11": {
+  "A": "Sur celles où le contexte active simultanément deux lectures concurrentes.",
+  "B": "Sur les occurrences statistiquement les plus fréquentes du corpus dépouillé.",
+  "C": "Sur les emplois strictement littéraux des verbes polysémiques pris en compte.",
+  "D": "Sur les occurrences qui sont dépourvues de contexte linguistique utilisable."
+ },
+ "1-oral-12": {
+  "A": "L'éliminer par un vote majoritaire appliqué systématiquement à chaque occurrence litigieuse.",
+  "B": "Réduire l'inventaire sémantique à deux catégories grossières avant l'étape d'annotation.",
+  "C": "Exclure du corpus les occurrences litigieuses repérées par les annotateurs.",
+  "D": "Le conserver comme donnée, sous forme de distribution d'étiquettes concurrentes."
+ },
+ "1-oral-1": {
+  "A": "Parce qu'il accroît systématiquement la variance de l'estimation obtenue par l'analyse.",
+  "B": "Parce qu'il soustrait une fraction de l'effet précisément recherché par l'estimation.",
+  "C": "Parce qu'il transforme une simple association en relation causale pleinement démontrée.",
+  "D": "Parce qu'il rend l'échantillon analysé non représentatif de la population source étudiée."
+ },
+ "1-oral-2": {
+  "A": "Il bloque le chemin causal direct reliant l'exposition et l'issue observée.",
+  "B": "Il neutralise les facteurs de confusion non mesurés dans la population source.",
+  "C": "Il fabrique une association non causale absente de la population d'origine.",
+  "D": "Il convertit l'effet total en un effet indirect devenu directement mesurable."
+ },
+ "1-oral-3": {
+  "A": "Il ne peut pas être délégué à une procédure purement prédictive.",
+  "B": "Il doit privilégier les variables les plus fortement corrélées à l'issue.",
+  "C": "Il suppose de renoncer à tout ajustement statistique des covariables du modèle.",
+  "D": "Il relève exclusivement de la taille de l'échantillon dont on dispose."
+ },
+ "1-oral-16": {
+  "A": "Sa pertinence, mesurée par sa corrélation observée avec la variable endogène du modèle estimé.",
+  "B": "Sa corrélation de première étape, résumée par la statistique comparée au seuil conventionnel.",
+  "C": "Son exclusion, c'est-à-dire l'absence d'effet direct sur l'issue, hors le canal ici étudié.",
+  "D": "Sa capacité à déplacer effectivement le comportement des unités que l'on nomme ici les « compliers »."
+ },
+ "1-oral-17": {
+  "A": "Il identifie un effet moyen qui reste valable pour l'ensemble de la population ici visée.",
+  "B": "Il biaise l'estimation obtenue vers celle des moindres carrés ordinaires que l'on fuyait.",
+  "C": "Il renforce la crédibilité de la restriction d'exclusion invoquée dans l'article publié.",
+  "D": "Il annule l'effet local estimé sur les unités effectivement déplacées par l'instrument considéré."
+ },
+ "1-oral-18": {
+  "A": "Il démontre que l'estimation naïve, chiffrée ici à 3,1 points, est une mesure fausse de l'effet.",
+  "B": "Il démontre que l'instrument mobilisé dans cette application économétrique est invalide.",
+  "C": "Il mesure l'ampleur de la flexibilité analytique dont dispose ici le chercheur appliqué.",
+  "D": "Il peut refléter le fait que ces deux estimations ne portent pas sur les mêmes unités."
+ },
+ "1-oral-31": {
+  "A": "La capacité de raisonnement pur du système de langage que l'on évalue ainsi.",
+  "B": "La qualité des variantes isomorphes proposées par le nouveau protocole.",
+  "C": "Une mémorisation qui se présente, pour une part, comme du raisonnement.",
+  "D": "L'avantage structurel dont jouissent les laboratoires les mieux dotés."
+ },
+ "1-oral-32": {
+  "A": "Comme la mesure exacte de la véritable compétence du système ainsi évalué.",
+  "B": "Comme la preuve d'une absence totale de raisonnement chez les modèles évalués.",
+  "C": "Comme une borne posée sur l'ampleur de la surestimation initiale du score.",
+  "D": "Comme l'effet d'un durcissement des structures logiques dans les variantes."
+ },
+ "1-oral-33": {
+  "A": "Les tests frais finissent eux-mêmes par être absorbés, ce qui relance la contamination.",
+  "B": "Les variantes isomorphes sont impossibles à construire dans la pratique courante.",
+  "C": "Les classements publics refusent les protocoles d'évaluation ainsi renouvelés.",
+  "D": "Les nombres permutés d'une variante à l'autre rendent ces tests illisibles."
+ },
+ "1-oral-19": {
+  "A": "Un faisceau comprenant la théorie ainsi que ses hypothèses auxiliaires.",
+  "B": "Exclusivement la théorie centrale, et non ses hypothèses auxiliaires.",
+  "C": "Exclusivement la fiabilité des instruments employés durant l'expérience.",
+  "D": "La logique même de la démarche expérimentale prise dans son ensemble."
+ },
+ "1-oral-20": {
+  "A": "Qu'elle ne touche jamais aux hypothèses auxiliaires de la théorie.",
+  "B": "Qu'elle soit acceptée par la communauté des spécialistes du domaine.",
+  "C": "Qu'elle expose la théorie à un risque nouveau, réellement testable.",
+  "D": "Qu'elle intervienne avant la réalisation de l'expérience manquée."
+ },
+ "1-oral-21": {
+  "A": "Il est contradictoire du point de vue de la logique, donc incohérent.",
+  "B": "Il ne peut souvent être appliqué qu'après coup, rétrospectivement.",
+  "C": "Il suppose que les instruments de mesure employés sont infaillibles.",
+  "D": "Il interdit toute révision des hypothèses auxiliaires de la théorie."
+ },
+ "1-oral-7": {
+  "A": "Parce qu'une faible puissance initiale rend cet échec probable même si l'effet est bien réel.",
+  "B": "Parce que les réplications sont toujours moins fidèles que les études initiales conduites.",
+  "C": "Parce que le seuil de significativité de 5 % garantit la vérité des résultats publiés.",
+  "D": "Parce que les effets réels ne se prêtent pas à une réplication expérimentale rigoureuse."
+ },
+ "1-oral-8": {
+  "A": "Elle ramène la proportion de faux positifs parmi les résultats publiés à 6 %.",
+  "B": "Elle augmente la puissance statistique des études initiales jusqu'à près de 35 %.",
+  "C": "Elle réduit l'ampleur estimée des effets significatifs qui sont rapportés.",
+  "D": "Elle peut porter la proportion de faux positifs publiés jusqu'à près de 31 %."
+ },
+ "1-oral-9": {
+  "A": "Elle garantit la pertinence théorique des hypothèses que les chercheurs testent.",
+  "B": "Elle rend visible l'écart entre le protocole annoncé et le résultat rapporté.",
+  "C": "Elle élimine les erreurs de mesure qui affectent les données recueillies.",
+  "D": "Elle dispense les auteurs de toute réplication ultérieure de leurs résultats."
+ },
+ "1-oral-22": {
+  "A": "À confondre l'activation cérébrale et l'inhibition des neurones.",
+  "B": "À négliger la taille des échantillons dans l'imagerie cérébrale.",
+  "C": "À rattacher une région cérébrale à un seul des deux hémisphères.",
+  "D": "À renverser le sens d'une probabilité conditionnelle déjà établie."
+ },
+ "1-oral-23": {
+  "A": "De la sélectivité de la région et de la probabilité a priori du processus cognitif.",
+  "B": "Du seul pourcentage des études d'imagerie qui rapportent une activation régionale.",
+  "C": "De la puissance statistique propre à chaque étude d'imagerie considérée isolément.",
+  "D": "De l'ancienneté de la méta-analyse dont provient le profil d'activation régional."
+ },
+ "1-oral-24": {
+  "A": "Ils ne fonctionnent que sur les régions cérébrales les plus sélectives.",
+  "B": "Ils exigent des échantillons comptant plus de 1 203 sujets par étude.",
+  "C": "Ils classent même les processus absents de l'inventaire des tâches d'entraînement.",
+  "D": "Ils abolissent toute possibilité de contraindre les théories à partir de l'imagerie."
+ },
+ "1-oral-4": {
+  "A": "La mixité sociale imposée par le haut échoue dans tous les contextes observés.",
+  "B": "La diversification résidentielle suffit à résorber la ségrégation scolaire.",
+  "C": "Les familles les mieux dotées quittent massivement le quartier après le programme.",
+  "D": "Les bénéfices scolaires sont neutralisés par des stratégies de contournement."
+ },
+ "1-oral-5": {
+  "A": "La part des ménages du panel quittant le quartier après l'ouverture du programme.",
+  "B": "La proportion de ménages recourant à une dérogation ou à l'enseignement privé.",
+  "C": "La diversification de la composition sociale du quartier après le programme.",
+  "D": "La proportion des ménages dépourvus de capital scolaire dans le panel suivi."
+ },
+ "1-oral-6": {
+  "A": "L'absence totale de données sur la période antérieure à l'ouverture du programme.",
+  "B": "L'impossibilité de suivre les ménages de l'échantillon sur la longue durée.",
+  "C": "Une hypothèse de tendances parallèles testable seulement avant le programme.",
+  "D": "Le refus des familles enquêtées de participer aux entretiens du dispositif."
+ },
+ "1-oral-13": {
+  "A": "La variabilité interne du système climatique, que cet ensemble échantillonne.",
+  "B": "L'incertitude structurelle commune aux représentations numériques utilisées.",
+  "C": "L'incertitude paramétrique, que l'ensemble échantillonne déjà partiellement.",
+  "D": "La performance historique des membres composant cet ensemble de simulations."
+ },
+ "1-oral-14": {
+  "A": "Parce qu'elle exige des observations postérieures à la période 1980-2010.",
+  "B": "Parce qu'elle écarte de la pondération les membres les plus performants.",
+  "C": "Parce qu'elle suppose une convergence préalable des 40 membres simulés.",
+  "D": "Parce qu'une bonne performance peut tenir à une compensation d'erreurs."
+ },
+ "1-oral-15": {
+  "A": "Elle efface les extrêmes et ne correspond à aucun état physique possible.",
+  "B": "Elle surestime systématiquement l'ampleur du réchauffement moyen projeté.",
+  "C": "Elle rend impossible toute confrontation de l'ensemble aux observations.",
+  "D": "Elle favorise les membres les moins performants sur la période historique."
+ },
+ "1-oral-25": {
+  "A": "Le silence de production, quand l'événement n'a laissé aucun enregistrement.",
+  "B": "Le silence de repérage, quand le document subsiste mais demeure invisible.",
+  "C": "Le silence de conservation, quand le document a existé puis a été détruit.",
+  "D": "Le silence dû aux destructions bien réelles et documentées de l'année 1793."
+ },
+ "1-oral-26": {
+  "A": "Ils étaient répertoriés sous le nom d'une paroisse absorbée ultérieurement.",
+  "B": "Ils avaient été détruits durant les événements révolutionnaires de 1793.",
+  "C": "Ils n'avaient jamais été produits par les autorités paroissiales de ces années.",
+  "D": "Ils étaient rédigés dans une langue indéchiffrable pour les chercheurs."
+ },
+ "1-oral-27": {
+  "A": "Tout silence d'archive constitue un artefact du classement des documents.",
+  "B": "La preuve négative doit être définitivement abandonnée par les historiens.",
+  "C": "Les archives ne permettent aucune inférence fiable sur les faits passés.",
+  "D": "L'inférence du silence exige une enquête sur la production de l'archive."
+ },
+ "1-lecture-6": {
+  "A": "Il enregistre une disposition préexistante sans en modifier les contours.",
+  "B": "Il rend impossible toute comparaison entre les évolutions dans le temps.",
+  "C": "Il supprime la nécessité même de construire un argument de validité révisable.",
+  "D": "Il contribue à constituer l'objet sous la forme précise qu'il lui impose."
+ },
+ "1-lecture-7": {
+  "A": "Comme une correspondance ponctuelle entre un indicateur et un concept donné.",
+  "B": "Comme un argument révisable liant concept, instrument et usages inférentiels.",
+  "C": "Comme une propriété intrinsèque appartenant à l'instrument de mesure lui-même.",
+  "D": "Comme l'absence totale d'imprécision affectant les opérations concrètes de mesure."
+ },
+ "1-lecture-8": {
+  "A": "Une mesure valable pour comparer des évolutions peut ne pas l'être entre pays.",
+  "B": "L'échelle en cinq points est toujours inférieure à celle en sept points.",
+  "C": "Les comparaisons temporelles sont toujours plus trompeuses que les autres.",
+  "D": "Les libellés imposés annulent toute évolution mesurable au fil du temps."
+ },
+ "1-lecture-9": {
+  "A": "À quantifier l'imprécision statistique affectant une mesure donnée.",
+  "B": "À réviser l'argument de validité qui relie le concept et l'instrument.",
+  "C": "À traiter le score obtenu comme s'il était la réalité elle-même.",
+  "D": "À perdre le contexte en raison d'un excès de raffinement qualitatif."
+ },
+ "1-lecture-24": {
+  "A": "Le passage d'un élément lexical à une fonction de nature grammaticale.",
+  "B": "L'enrichissement de la substance sémantique d'un affixe grammatical.",
+  "C": "La création de nouvelles catégories lexicales au sein de la langue.",
+  "D": "L'érosion phonétique de toutes les formes lexicales les plus fréquentes."
+ },
+ "1-lecture-25": {
+  "A": "Un déplacement effectif du locuteur dans l'espace réel.",
+  "B": "Une obligation morale pesant sur le locuteur de l'énoncé.",
+  "C": "La proximité temporelle de l'événement dans l'avenir.",
+  "D": "L'achèvement de l'événement annoncé par le verbe aller."
+ },
+ "1-lecture-26": {
+  "A": "Une implication sans exception, valable pour les cas observés.",
+  "B": "Une corrélation réelle entre les deux, mais non une implication.",
+  "C": "Une absence totale de rapport entre les deux phénomènes.",
+  "D": "Une causalité démontrée de la première sur la seconde."
+ },
+ "1-lecture-27": {
+  "A": "L'existence même d'une tendance générale à la grammaticalisation.",
+  "B": "La possibilité même d'une érosion phonétique des formes grammaticalisées.",
+  "C": "La fonction grammaticale du futur périphrastique en français.",
+  "D": "L'idée d'une nécessité interne et irréversible du processus."
+ },
+ "1-lecture-1": {
+  "A": "Le sommeil consolide de manière identique toutes les traces verbales apprises la veille.",
+  "B": "L'éveil diurne protège la première liste mieux que ne le fait le sommeil nocturne complet.",
+  "C": "L'avantage du sommeil disparaît si la liste interférente précède de peu le coucher.",
+  "D": "La seconde liste apprise est toujours mieux rappelée que la première au matin suivant."
+ },
+ "1-lecture-2": {
+  "A": "Le sommeil stabilise surtout les traces réactivées peu avant l'endormissement.",
+  "B": "Le sommeil efface les apprentissages anciens au profit des traces les plus récentes.",
+  "C": "L'interférence entre les deux listes cesse dès le moment de l'endormissement.",
+  "D": "L'inertie du sommeil explique l'ensemble des écarts observés entre les groupes."
+ },
+ "1-lecture-3": {
+  "A": "Parce qu'ils ne parviennent pas à apprendre les listes d'associations verbales de ce protocole.",
+  "B": "Parce que leur rappel matinal des associations est systématiquement supérieur à celui des jeunes.",
+  "C": "Parce que l'étude ne comportait que quatre groupes de participants dans l'ensemble de son dispositif.",
+  "D": "Parce que l'échantillon est composé d'étudiants et que l'architecture du sommeil des aînés diffère."
+ },
+ "1-lecture-4": {
+  "A": "La consolidation des traces et l'interférence entre les deux listes apprises.",
+  "B": "La consolidation des traces et leur accessibilité au moment du réveil matinal.",
+  "C": "La réactivation des traces mnésiques et leur effacement durant la nuit de sommeil.",
+  "D": "La significativité statistique des écarts observés et l'ampleur de l'effet."
+ },
+ "1-lecture-5": {
+  "A": "Ils ont isolé le mécanisme responsable de la consolidation mnésique pendant le sommeil.",
+  "B": "Ils ont délimité les conditions dans lesquelles cet avantage cesse d'être observable.",
+  "C": "Ils ont réfuté l'avantage du sommeil sur la mémoire verbale de manière générale.",
+  "D": "Ils ont établi une loi de la consolidation valable pour tous les âges de la vie."
+ },
+ "1-lecture-10": {
+  "A": "Vingt patients, chiffre correspondant à la réduction absolue de vingt points.",
+  "B": "Cinq patients, chiffre obtenu en divisant cent par vingt points.",
+  "C": "Quarante patients, chiffre correspondant au risque de base sans traitement.",
+  "D": "Cent patients, chiffre correspondant à l'effectif total de chaque groupe."
+ },
+ "1-lecture-11": {
+  "A": "Le risque de base, supposé identique dans les deux exemples chiffrés.",
+  "B": "Le nombre de patients à traiter pour éviter un seul événement indésirable.",
+  "C": "La réduction absolue du risque, écart exprimé en points de pourcentage.",
+  "D": "La réduction relative, qui demeure de moitié dans les deux exemples."
+ },
+ "1-lecture-12": {
+  "A": "Sélective, orientée dans un sens prévisible qui flatte l'intervention évaluée.",
+  "B": "Mathématiquement fausse, donc entachée d'une erreur de calcul dans les proportions.",
+  "C": "Neutre, mais difficile à comprendre pour un lecteur peu familier des chiffres.",
+  "D": "Réservée à la présentation des effets indésirables, non à celle des bénéfices."
+ },
+ "1-lecture-13": {
+  "A": "Bénéfices présentés en termes absolus, effets indésirables présentés en termes relatifs.",
+  "B": "Risque de base explicité pour les bénéfices, passé sous silence ailleurs.",
+  "C": "Bénéfices présentés en termes relatifs, et effets indésirables présentés en termes absolus.",
+  "D": "Coûts du traitement massif présentés sans mention des effets indésirables associés."
+ },
+ "1-lecture-14": {
+  "A": "Elle tranche elle-même la décision finale à la place du lecteur averti.",
+  "B": "Elle empêche seulement que le cadrage retenu décide à la place du lecteur.",
+  "C": "Elle supprime tout jugement de valeur qu'implique encore la décision.",
+  "D": "Elle rend inutile l'explicitation du risque de base dans les résumés."
+ },
+ "1-lecture-19": {
+  "A": "Une réduction éclairante pour le gaz, peu éclairante pour la panique bancaire.",
+  "B": "Une explication moléculaire également fausse pour le gaz et pour la panique bancaire.",
+  "C": "Une supériorité générale des explications institutionnelles sur les autres niveaux.",
+  "D": "Une identité de structure explicative entre la température et la panique bancaire."
+ },
+ "1-lecture-20": {
+  "A": "De la seule hiérarchie ontologique des sciences, établie indépendamment de la question.",
+  "B": "Du prestige disciplinaire dont jouit l'explication proposée dans le champ des sciences.",
+  "C": "De l'ancienneté de la théorie mobilisée, les plus vieilles expliquant mieux les phénomènes.",
+  "D": "Des interventions que l'on envisage et des régularités que l'on veut capturer."
+ },
+ "1-lecture-21": {
+  "A": "Parce qu'elle est complète du point de vue microphysique des constituants élémentaires.",
+  "B": "Parce qu'elle dispense de recourir à un mécanisme sous-jacent, quel qu'il soit.",
+  "C": "Parce qu'elle identifie des leviers précis sur lesquels l'action peut effectivement porter.",
+  "D": "Parce qu'elle relève d'un niveau ontologiquement supérieur dans la hiérarchie admise des sciences."
+ },
+ "1-lecture-22": {
+  "A": "Il réserve l'explication aux sciences de la nature et la refuse aux institutions.",
+  "B": "Il soutient que tous les niveaux explicatifs se valent pour une question donnée.",
+  "C": "Il refuse toute question précise et écarte l'exigence de formulation rigoureuse.",
+  "D": "Il fait arbitrer la question posée entre les niveaux, sans pour autant les égaliser."
+ },
+ "1-lecture-23": {
+  "A": "Parce qu'elle est grammaticalement incorrecte et mal construite du point de vue formel.",
+  "B": "Parce qu'elle suppose une réponse neurochimique portant sur le cerveau des déposants.",
+  "C": "Parce qu'elle exclut les garanties des dépôts comme les règles de liquidité bancaire.",
+  "D": "Parce qu'elle confond l'occasion, la cause et la condition de possibilité de la faillite."
+ },
+ "1-oral-37": {
+  "A": "Elles avantagent les équipes déjà dotées des moyens d'une exploitation accélérée.",
+  "B": "Elles protègent intégralement les auteurs initiaux de tout dépassement ultérieur.",
+  "C": "Elles réservent l'information aux réseaux informels d'initiés déjà constitués.",
+  "D": "Elles suppriment la logique de priorité scientifique attachée à la découverte initiale."
+ },
+ "1-oral-38": {
+  "A": "En niant que la publication expose ordinairement son auteur au risque d'être devancé.",
+  "B": "En demandant que l'on interdise le dépôt public des manuscrits avant évaluation.",
+  "C": "En contestant le chiffre médian de neuf auteurs avancé par l'enquête citée.",
+  "D": "En soutenant que l'ouverture égalise un accès autrefois réservé aux initiés."
+ },
+ "1-oral-39": {
+  "A": "Un allongement des délais qui séparent le dépôt initial de la publication formelle.",
+  "B": "Une dilution de la responsabilité lorsqu'une erreur est ensuite découverte.",
+  "C": "Une baisse du nombre de manuscrits que les équipes déposent en prépublication.",
+  "D": "Une disparition des déclarations de contribution que réclament les revues."
+ },
+ "1-lecture-28": {
+  "A": "Que les hausses du salaire minimum sont tirées au sort entre les États frontaliers.",
+  "B": "Que les trajectoires d'emploi des deux côtés seraient restées parallèles sans la hausse.",
+  "C": "Que les conjonctures politiques sont identiques de part et d'autre de la frontière.",
+  "D": "Que l'emploi des jeunes reste insensible aux hausses successives du salaire minimum."
+ },
+ "1-lecture-29": {
+  "A": "Il exclut les pertes massives sans exclure un effet nul ou faiblement négatif.",
+  "B": "Il démontre que ces hausses produisent un effet positif sur l'emploi des jeunes.",
+  "C": "Il démontre l'innocuité générale des hausses du salaire minimum pour l'emploi.",
+  "D": "Il porte sur les heures travaillées plutôt que sur le décompte des effectifs employés."
+ },
+ "1-lecture-30": {
+  "A": "Une hausse de 1,1 % des effectifs jeunes, distincte de celle des heures travaillées.",
+  "B": "Une baisse de 0,4 % des heures travaillées, distincte de celle des effectifs.",
+  "C": "Une parfaite stabilité de la composition de l'emploi par niveau d'expérience.",
+  "D": "Une baisse de 1,1 % des heures travaillées, distincte de celle des effectifs."
+ },
+ "1-lecture-31": {
+  "A": "Le débat s'est trompé sur son indicateur comme sur la question qui importait réellement.",
+  "B": "Le décompte des emplois épuise la question des effets d'une hausse du salaire minimum.",
+  "C": "Le débat a pu avoir raison sur son indicateur et tort sur la question qui importait.",
+  "D": "Les entrants profitent du déplacement de la composition vers les postes expérimentés."
+ },
+ "1-lecture-15": {
+  "A": "Un effectif de répondants trop réduit pour autoriser une conclusion statistique solide.",
+  "B": "Une écriture dont la qualité demeure insuffisante au regard des exigences attendues.",
+  "C": "L'absence d'intérêt de la question de recherche posée par l'auteur du manuscrit.",
+  "D": "L'absence de mesure préalable de la propension et la sélection des répondants persévérants."
+ },
+ "1-lecture-16": {
+  "A": "La part de l'effectif initial ayant regardé la vidéo d'exposition jusqu'au bout.",
+  "B": "La part des répondants déclarant avoir effectivement créé une entreprise après l'exposition.",
+  "C": "La part de la motivation antérieure expliquée par les caractéristiques observables mesurées.",
+  "D": "La part des répondants se déclarant favorables aux récits de réussite entrepreneuriale diffusés."
+ },
+ "1-lecture-17": {
+  "A": "Parce que l'échantillon initial de l'enquête compte déjà 2 340 répondants au total.",
+  "B": "Parce que les caractéristiques observables retenues sont beaucoup trop nombreuses.",
+  "C": "Parce que la motivation antérieure, facteur décisif, reste inobservée dans les données.",
+  "D": "Parce que l'exposition à la vidéo n'a pas été mesurée dans le dispositif présenté."
+ },
+ "1-lecture-18": {
+  "A": "« L'exposition à des récits accroît la propension à créer une entreprise. »",
+  "B": "« L'exposition à des récits se trouve associée à la propension déclarée. »",
+  "C": "« L'exposition à des récits n'a aucun rapport avec la propension déclarée. »",
+  "D": "« La motivation antérieure cause l'exposition et la propension déclarée. »"
+ },
+ "2-oral-25": {
+  "A": "Il sous-estime un risque relatif qui aurait en réalité quadruplé et non doublé.",
+  "B": "Il masque la faiblesse de l'augmentation absolue réelle, de 2 à 4 pour 100 000.",
+  "C": "Il confond le risque relatif avec le nombre de sujets à traiter pour éviter un cas.",
+  "D": "Il omet que le risque de base est généralement sous-estimé par le lecteur profane."
+ },
+ "2-oral-26": {
+  "A": "Qu'un risque relatif inférieur à 2 est toujours négligeable pour la santé publique.",
+  "B": "Que les pathologies rares doivent être traitées en priorité par les pouvoirs publics.",
+  "C": "Que le nombre de sujets à traiter est une information inutile à fournir au lecteur profane.",
+  "D": "Qu'un effet relatif modeste sur une maladie fréquente peut peser lourd en santé publique."
+ },
+ "2-oral-27": {
+  "A": "Le risque relatif, le risque absolu et l'horizon temporel sur lequel il porte.",
+  "B": "Le risque relatif, la valeur p et l'intervalle de confiance de l'estimation.",
+  "C": "Le risque absolu, le dénominateur retenu et le nom du journal qui publie le chiffre.",
+  "D": "Le risque de base, le titre de l'article et la période de suivi correspondante."
+ },
+ "2-oral-1": {
+  "A": "La standardisation scolaire a presque fait disparaître les formes non standard des répertoires.",
+  "B": "La variation observée tient davantage à l'anticipation du jugement qu'à une perte de compétence.",
+  "C": "Les entretiens menés en situation formelle sont moins fiables que ceux qui sont conduits entre pairs.",
+  "D": "L'insécurité linguistique ne concerne que les locuteurs dont la scolarisation a été interrompue."
+ },
+ "2-oral-2": {
+  "A": "Parce que l'âge des locuteurs annule tout effet lié à la configuration de l'interaction en cours.",
+  "B": "Parce que les réseaux sociaux ont fait disparaître toute norme pesant sur les jeunes locuteurs.",
+  "C": "Parce que les 412 entretiens semi-directifs ne permettent aucune généralisation à d'autres locuteurs.",
+  "D": "Parce qu'une trajectoire scolaire interrompue laisse une hypercorrection durable, même entre pairs."
+ },
+ "2-oral-3": {
+  "A": "Celle d'une disparition de la norme, alors que son lieu s'est seulement déplacé en ligne.",
+  "B": "Celle d'une sensibilité accrue à l'écrit normé chez les locuteurs les plus jeunes.",
+  "C": "Celle d'une indifférence totale au jugement que les pairs exercent sur les réseaux.",
+  "D": "Celle d'une homogénéisation complète des répertoires sous l'effet de la scolarisation."
+ },
+ "2-oral-7": {
+  "A": "À prédire le profil d'activation attendu à partir d'un état mental manipulé par l'expérimentateur.",
+  "B": "À conclure à un état mental précis à partir d'une activation cérébrale pourtant peu spécifique.",
+  "C": "À méta-analyser un corpus de 214 études aux paradigmes expérimentaux incompatibles entre eux.",
+  "D": "À confondre des artefacts vasculaires systématiques avec le signal neuronal proprement dit."
+ },
+ "2-oral-8": {
+  "A": "La preuve que le décodeur performant saisit, au-delà de la prédiction, l'essence de l'état mental.",
+  "B": "Une probabilité postérieure supérieure à 0,71 dans tous les paradigmes expérimentaux recensés.",
+  "C": "Un gain de prédiction hors échantillon, sans validation ontologique automatique de la lecture.",
+  "D": "L'élimination complète des artefacts vasculaires systématiques qui affectent le signal neuronal."
+ },
+ "2-oral-9": {
+  "A": "Celui de simples indices à croiser avec des manipulations causales, et non de preuves.",
+  "B": "Celui de preuves suffisantes dès lors qu'elles reposent sur des analyses multivariées.",
+  "C": "Celui d'artefacts méthodologiques à abandonner entièrement dans la pratique courante.",
+  "D": "Celui de mesures directes de l'interoception et des états mentaux qu'elle sous-tendrait."
+ },
+ "2-oral-22": {
+  "A": "Parce que deux milliards de mots dépassent toute capacité d'analyse, même outillée et experte.",
+  "B": "Parce que la presse écrite n'appartient pas à la langue que décrivent les linguistes de corpus.",
+  "C": "Parce que les petits corpus sont toujours stratifiés selon les genres et les registres de discours.",
+  "D": "Parce que sa composition peut suréchantillonner certains genres de discours, malgré sa taille."
+ },
+ "2-oral-23": {
+  "A": "Un usage propre à une communauté de locuteurs plutôt qu'un usage général de la langue.",
+  "B": "Une fréquence brute insuffisante pour être comptée dans le relevé des occurrences attestées.",
+  "C": "Une erreur de tokenisation commise au moment du découpage du texte en unités lexicales.",
+  "D": "Un usage en voie de généralisation rapide dans l'ensemble des documents et des genres."
+ },
+ "2-oral-24": {
+  "A": "Le biais lui-même, qui serait évitable par un échantillonnage mieux conçu du corpus.",
+  "B": "La publication de la composition du corpus dans la section de méthode.",
+  "C": "Le biais non documenté qui se présente comme une neutralité de méthode.",
+  "D": "Le rééquilibrage du corpus qui fait chuter la collocation au 214e rang."
+ },
+ "2-oral-10": {
+  "A": "Comme la preuve que les sages-femmes n'exerçaient pas encore ce métier avant l'année 1740.",
+  "B": "Comme une destruction délibérée des registres paroissiaux par l'autorité épiscopale.",
+  "C": "Comme une lacune documentaire que seule la comptabilité de l'hôpital vient combler.",
+  "D": "Comme un effet du genre documentaire du registre, non comme la preuve d'une absence."
+ },
+ "2-oral-11": {
+  "A": "Ils prouvent que l'exercice de ces sages-femmes était déjà en réalité autorisé avant 1740.",
+  "B": "Ils attestent indirectement la pratique, puisqu'on ne poursuit que celles qui exercent.",
+  "C": "Ils fournissent le chiffre exact des sages-femmes qui exerçaient alors dans le royaume.",
+  "D": "Ils contredisent la comptabilité de l'hôpital, qui en rémunère nommément vingt-trois."
+ },
+ "2-oral-12": {
+  "A": "Ne pas recourir aux sources comptables, telles que les quittances de l'hôpital.",
+  "B": "Ne pas dépasser l'année 1740, terme chronologique au-delà duquel son enquête s'arrête.",
+  "C": "Ne pas extrapoler ses conclusions de la région étudiée à l'ensemble du royaume.",
+  "D": "Ne pas croiser plus de trois types de sources documentaires de nature différente."
+ },
+ "2-oral-13": {
+  "A": "Celle d'un individu isolé qui signe hors de toute relation de dépendance.",
+  "B": "Celle d'un consentement qui devrait nécessairement revêtir la forme écrite.",
+  "C": "Celle d'un consentement que l'on pourrait révoquer à n'importe quel moment.",
+  "D": "Celle d'un consentement de la famille venant se substituer à celui du patient."
+ },
+ "2-oral-14": {
+  "A": "Si le taux de vaccination mesuré atteint au moins le seuil annoncé de 78 %.",
+  "B": "Si le patient ne s'aperçoit de rien et ignore l'orientation du dispositif.",
+  "C": "Si le médecin juge cette option cliniquement préférable pour le patient.",
+  "D": "Si sa réversibilité est réelle et si son intention affichée reste transparente."
+ },
+ "2-oral-15": {
+  "A": "Obtenir une signature écrite du patient avant toute orientation de son choix.",
+  "B": "Pouvoir exposer le dispositif publiquement, devant les intéressés, sans honte.",
+  "C": "Démontrer un gain chiffré d'au moins 24 points sur le taux de vaccination initial.",
+  "D": "Éviter toute influence du dispositif proposé sur le choix final du patient."
+ },
+ "1-lecture-36": {
+  "A": "Le mémorial contribue à cristalliser le récit partagé plutôt qu'il ne le transmet simplement.",
+  "B": "Les cérémonies précèdent toujours l'installation du mémorial dans les trois communes étudiées.",
+  "C": "Les récits fragmentés des habitants naissent après l'inauguration du mémorial dans chaque commune.",
+  "D": "La mémoire collective précède toute commémoration et préexiste à l'installation du mémorial."
+ },
+ "1-lecture-37": {
+  "A": "Une trame commune stabilisée, déjà partagée par les habitants avant l'inauguration du mémorial.",
+  "B": "Le récit officiel que décrivent les 78 % d'habitants interrogés après l'inauguration du mémorial.",
+  "C": "Le lissage progressif des désaccords initiaux opéré par les cérémonies greffées sur le mémorial.",
+  "D": "Les matériaux comme les dates, les noms et les photographies, mais non leur mise en intrigue commune."
+ },
+ "1-lecture-38": {
+  "A": "Qu'ils contestent le récit officiel issu du mémorial et des cérémonies qui s'y sont greffées.",
+  "B": "Qu'ils tiennent le récit officiel pour ancien alors qu'il ne se disait pas ainsi auparavant.",
+  "C": "Qu'ils ont participé aux cérémonies d'inauguration du mémorial récemment installé dans leur commune.",
+  "D": "Qu'ils connaissent les entretiens antérieurs menés par les enquêteurs avant l'inauguration."
+ },
+ "1-lecture-39": {
+  "A": "Comme une fabrication ex nihilo du récit, assumée publiquement par les communes enquêtées.",
+  "B": "Comme une transmission neutre des matériaux, sans sélection ni ordonnancement des témoignages.",
+  "C": "Comme une sélection ordonnatrice des matériaux qui se donne pour une simple transmission.",
+  "D": "Comme un lissage des récits demeuré sans effet sur les désaccords initiaux entre les habitants."
+ },
+ "2-oral-28": {
+  "A": "Prouver l'existence réelle d'êtres fonctionnellement identiques à nous et dépourvus d'expérience vécue",
+  "B": "Réfuter définitivement le physicalisme et clore ainsi le débat ouvert sur la conscience phénoménale",
+  "C": "Tester nos intuitions sur la concevabilité, sans établir à lui seul une possibilité réelle dans la nature",
+  "D": "Démontrer que l'eau n'est pas réellement identique à H₂O, contrairement à ce qu'établit la chimie"
+ },
+ "2-oral-29": {
+  "A": "De nier purement et simplement l'existence même des rapports verbaux que formulent les sujets conscients",
+  "B": "De confondre l'explication des rapports verbaux sur la conscience avec celle de l'expérience vécue elle-même",
+  "C": "D'admettre un fossé explicatif définitif et d'y voir une véritable fissure ontologique dans la nature",
+  "D": "De s'appuyer sur l'exemple de la chimie de l'eau pour trancher la question de la conscience phénoménale"
+ },
+ "2-oral-30": {
+  "A": "Un dualisme assumé, fondé sur des zombies dont la possibilité métaphysique est tenue pour acquise.",
+  "B": "Un physicalisme éliminativiste sans réserve, qui congédie le problème difficile comme pseudo-question.",
+  "C": "Un scepticisme radical, qui renonce à toute explication de la conscience et de son caractère subjectif.",
+  "D": "Une prudence double : ni fossé ontologique conclu, ni problème difficile balayé d'un revers de main."
+ },
+ "2-oral-16": {
+  "A": "Parce qu'aucune expérience n'a jamais été menée dans ce domaine, le débat restant purement spéculatif.",
+  "B": "Parce que le formalisme ne prédit rien de précis et laisse indéterminées les mesures effectuées.",
+  "C": "Parce qu'elles sont empiriquement équivalentes dans le régime testé et se départagent par des vertus théoriques.",
+  "D": "Parce que toutes les interprétations disponibles ont été réfutées une à une par les tests."
+ },
+ "2-oral-17": {
+  "A": "La conjonction de la localité et du réalisme au sens de Bell, non chacun de ces deux termes pris isolément.",
+  "B": "Toute forme de variable cachée, y compris non locale, quel que soit le cadre théorique retenu pour la décrire.",
+  "C": "L'indéterminisme ontologique, soit l'idée que l'aléa des résultats de mesure tient à la nature même des choses.",
+  "D": "Les mondes multiples, dont l'hypothèse de branches inobservables serait écartée par le résultat de ces tests."
+ },
+ "2-oral-18": {
+  "A": "Toutes les interprétations se valent également, aucun critère ne permettant de les hiérarchiser.",
+  "B": "La parcimonie suffit à trancher définitivement, ce critère désignant l'interprétation à retenir.",
+  "C": "La vulgarisation a raison de parler de réfutation totale, les tests de Bell ayant tout tranché.",
+  "D": "La sous-détermination n'implique pas l'équivalence : chaque interprétation a un prix à comptabiliser."
+ },
+ "2-oral-34": {
+  "A": "Parce que l'éolien produit davantage un soir de janvier qu'à midi en été, selon les trajectoires.",
+  "B": "Parce que le gaz revient toujours moins cher que l'éolien dès lors que l'on calcule le coût système.",
+  "C": "Parce que les brochures surestiment le coût complet du scénario renouvelable visé à l'horizon 2035.",
+  "D": "Parce qu'elle ignore l'équilibrage, le réseau et la valeur temporelle de l'électricité produite."
+ },
+ "2-oral-35": {
+  "A": "Que le coût complet estimé se situe entre les promesses des brochures et l'alarmisme des éditoriaux.",
+  "B": "Que le scénario renouvelable revient déjà moins cher que les autres options dès l'horizon de 2027.",
+  "C": "Que les éditoriaux alarmistes sous-estiment le surcoût du scénario renouvelable à l'horizon 2035.",
+  "D": "Que l'optimisation myope constitue la méthode la plus fiable pour chiffrer les coûts du système."
+ },
+ "2-oral-36": {
+  "A": "Les chaudières à gaz installées en 2027 dureront moins de cinq ans dans le parc de chauffage des logements.",
+  "B": "L'interdiction immédiate des équipements gaziers neufs est la seule option défendue dans cette analyse chiffrée.",
+  "C": "Un équipement installé engage quinze ans d'émissions ou devient un actif échoué, renchérissant le long terme.",
+  "D": "La norme coûte toujours plus cher que l'incertitude réglementaire pesant sur les décisions d'investissement."
+ },
+ "1-lecture-32": {
+  "A": "Sur la disparition de l'incertitude à l'échelle locale du bassin versant.",
+  "B": "Sur l'identité des mailles de projection et des communes administratives.",
+  "C": "Sur la permanence future de la relation statistique calibrée sur le passé.",
+  "D": "Sur la raréfaction de l'enneigement dans les bassins versants montagneux."
+ },
+ "1-lecture-33": {
+  "A": "Lorsque le climat demeure inchangé et que les régimes demeurent stables.",
+  "B": "Lorsque la maille de projection globale est de cent kilomètres environ.",
+  "C": "Lorsque le régime climatique change et que la circulation est modifiée.",
+  "D": "Lorsque le décideur réclame une information fine à l'échelle communale."
+ },
+ "1-lecture-34": {
+  "A": "À livrer une valeur ponctuelle précise, qui masque l'incertitude réelle.",
+  "B": "À fournir des intervalles trop larges pour décider d'un dimensionnement.",
+  "C": "À calibrer la relation statistique sur les observations du climat passé.",
+  "D": "À gouverner un territoire à l'échelle du bassin versant ou de la commune."
+ },
+ "1-lecture-35": {
+  "A": "Abandonner toute forme de descente d'échelle, y compris ses applications bornées.",
+  "B": "En réserver l'usage à des applications bornées, assorties d'intervalles honnêtes.",
+  "C": "L'utiliser comme une machine à produire des certitudes locales pour les décideurs.",
+  "D": "Remplacer les gammes de futurs plausibles par des valeurs ponctuelles détaillées."
+ },
+ "2-oral-19": {
+  "A": "Une densification des abords de gares qui augmente les émissions moyennes par habitant.",
+  "B": "Un gain climatique agrégé assorti d'un déplacement socialement régressif des modestes.",
+  "C": "Une baisse des loyers dans le périmètre de 800 mètres malgré la densification engagée.",
+  "D": "Un départ des ménages aisés deux fois plus fréquent que la moyenne de la commune étudiée."
+ },
+ "2-oral-20": {
+  "A": "Pour réduire le coût total de l'opération immobilière supporté par le promoteur.",
+  "B": "Pour contourner la clause anti-éviction prévue pendant la durée des travaux.",
+  "C": "Pour empêcher la concentration du logement social sur le foncier dévalorisé.",
+  "D": "Pour augmenter la densité de logements construits à proximité des gares."
+ },
+ "2-oral-21": {
+  "A": "Ces conditions internalisent un coût déjà payé, mais hors bilan, par les ménages déplacés.",
+  "B": "Le renchérissement de l'opération immobilière se trouve compensé par la hausse future des loyers.",
+  "C": "Le droit au retour des ménages concernés suffit à annuler tout coût supplémentaire pour l'opération.",
+  "D": "Les simulations montrent une baisse des coûts de construction dans le périmètre des gares."
+ },
+ "2-oral-37": {
+  "A": "Un taux de succès de 86 % qui dilue l'excellence même des dossiers retenus dans les appels ciblés.",
+  "B": "Le temps de rédaction des dossiers recalés représente un coût d'opportunité collectif considérable.",
+  "C": "Un socle de financement récurrent fixé à 60 % du budget et déjà en place dans les laboratoires.",
+  "D": "La rédaction des projets en deux pages seulement, exigée dès la première phase d'examen des dossiers."
+ },
+ "2-oral-38": {
+  "A": "La suppression de tout appel à projets, remplacé par un financement récurrent versé aux laboratoires.",
+  "B": "Une phase de candidature unique, plus longue que la procédure actuelle mais anonymisée dès le dépôt.",
+  "C": "Un financement de la recherche intégralement concurrentiel, sans socle attribué de façon récurrente.",
+  "D": "Un socle de financement récurrent majoritaire, des appels ciblés et une première phase courte de deux pages."
+ },
+ "2-oral-39": {
+  "A": "En publiant les grilles d'évaluation et en anonymisant la première phase de sélection.",
+  "B": "En multipliant les étapes de procédure imposées aux équipes candidates lors du dépôt.",
+  "C": "En réservant l'accès à la première phase de sélection aux laboratoires de taille moyenne.",
+  "D": "En gardant les critères d'évaluation tacites pour éviter les stratégies d'adaptation."
+ },
+ "2-oral-4": {
+  "A": "Parce que ces deux comtés rassemblent à eux seuls plus de la moitié des observations de l'échantillon étudié.",
+  "B": "Parce que le test de suridentification avait déjà signalé ces deux comtés comme statistiquement aberrants.",
+  "C": "Parce que l'instrument y est quasi colinéaire avec un choc non observé, sans aberration statistique décelée.",
+  "D": "Parce que l'effet vrai y est négatif alors qu'il demeure positif dans le reste des comtés de l'échantillon."
+ },
+ "2-oral-5": {
+  "A": "Il peut rassurer à tort lorsque plusieurs instruments retenus partagent entre eux le même biais.",
+  "B": "Il se situe en dessous du seuil conventionnel de signification admis dans la littérature appliquée.",
+  "C": "Il prouve à lui seul que la restriction d'exclusion se trouve violée dans cette réplication précise.",
+  "D": "Il prive les bornes d'identification partielle de toute utilité pour lire les résultats de l'étude."
+ },
+ "2-oral-6": {
+  "A": "Établir de façon définitive un effet ponctuel de 0,42 dans l'ensemble des comtés considérés ici.",
+  "B": "Démontrer qu'aucune inférence causale n'est jamais possible à partir de données de ce type précis.",
+  "C": "Remplacer toute hypothèse de départ par des bornes chiffrées que plus rien ne permet d'interpréter ensuite.",
+  "D": "Rendre explicite le prix, en hypothèses, d'une conclusion causale dont le signe est bien identifié."
+ },
+ "2-oral-31": {
+  "A": "Sur la valeur probante croisée avec la redondance constatée, non sur une importance intrinsèque.",
+  "B": "Sur l'ancienneté des courriels versés par le ministère, calculée depuis leur date d'expédition.",
+  "C": "Sur la conservation systématique de 96 % des courriels produits et échangés au sein du ministère.",
+  "D": "Sur l'importance intrinsèque de chaque pièce, appréciée indépendamment de sa présence ailleurs."
+ },
+ "2-oral-32": {
+  "A": "On conserve trop de fils de discussion inaboutis, aux dépens des décisions ministérielles formelles.",
+  "B": "On échantillonne uniquement les échecs documentaires, en négligeant les fils de discussion aboutis.",
+  "C": "On conserve la décision mais on élimine la délibération informelle où se jouait pourtant l'arbitrage.",
+  "D": "On privilégie les formes les moins stables, en écartant les supports les plus durables du dossier."
+ },
+ "2-oral-33": {
+  "A": "Parce que les supports numériques se dégradent plus vite que le papier des versements plus anciens.",
+  "B": "Parce qu'une masse sans tri rend la retrouvaille impossible, et équivaut à une non-conservation.",
+  "C": "Parce qu'elle coûte plus cher que la destruction raisonnée d'une part des courriels ministériels.",
+  "D": "Parce qu'elle interdit tout échantillonnage stratifié parmi les fils de discussion déjà conservés."
+ },
+ "2-lecture-9": {
+  "A": "Un accord fort entre rapporteurs sur le classement fin des manuscrits jugés publiables.",
+  "B": "Une fiabilité parfaite des rapporteurs pour le repérage des erreurs jugées rédhibitoires.",
+  "C": "L'absence totale de biais de réputation dans l'appréciation portée sur les manuscrits.",
+  "D": "Un accord inter-évaluateurs faible, à peine supérieur à un tirage pondéré par la réputation."
+ },
+ "2-lecture-10": {
+  "A": "Le dispositif hiérarchise plus fiablement les travaux publiables qu'il ne filtre les travaux défectueux.",
+  "B": "Le dispositif rejette plus fiablement les travaux défectueux qu'il ne hiérarchise les publiables.",
+  "C": "Le dispositif accorde les rapporteurs sur les meilleurs manuscrits, avec 0,61 de corrélation.",
+  "D": "Le dispositif se révèle pareillement fiable au filtrage méthodologique et au classement fin."
+ },
+ "2-lecture-11": {
+  "A": "Elles créent une fausse précision là où le classement fin se révèle le moins soluble.",
+  "B": "Elles rendent le seuil de qualité trop explicite dans les pratiques éditoriales actuelles.",
+  "C": "Elles suppriment tout effet de réputation dans le jugement porté sur les manuscrits.",
+  "D": "Elles favorisent plutôt le tirage au sort partiel entre les manuscrits publiables."
+ },
+ "2-lecture-12": {
+  "A": "Un classement composite intégral des manuscrits, présenté comme conforme aux données disponibles.",
+  "B": "La suppression de toute évaluation par les pairs, remplacée par une publication immédiate des travaux.",
+  "C": "Un seuil explicite, puis un tirage partiel heurtant l'intuition méritocratique plus que les données.",
+  "D": "Un tirage au sort intégral sans seuil de qualité préalable, présenté comme largement intuitif."
+ },
+ "2-lecture-13": {
+  "A": "Parce que son échantillon de participants est trop petit pour estimer l'effet avec précision.",
+  "B": "Parce que son effet de 0,3 point reste inférieur au seuil de pertinence clinique d'un point.",
+  "C": "Parce que sa valeur p dépasse le seuil conventionnel de 0,05 retenu pour la signification.",
+  "D": "Parce que l'échelle de douleur retenue dans ce premier essai est graduée de 0 à 10 points."
+ },
+ "2-lecture-14": {
+  "A": "Par un effet estimé nul, l'essai ne relevant aucune réduction de la douleur chez les participants traités.",
+  "B": "Par un échantillon de 4 208 participants, dont la grande taille suffirait à rendre le résultat statistiquement significatif.",
+  "C": "Par une pertinence clinique déjà démontrée, le seuil d'un point étant tenu pour atteint dans cet essai.",
+  "D": "Par un manque de puissance lié à la petite taille de l'échantillon, malgré un effet estimé substantiel."
+ },
+ "2-lecture-15": {
+  "A": "La pertinence clinique du résultat et l'intervalle de confiance de son estimation ponctuelle.",
+  "B": "La puissance statistique de l'essai et le seuil de pertinence clinique fixé à 1 point.",
+  "C": "La taille de l'effet mesuré et la taille de l'échantillon recruté dans un essai donné.",
+  "D": "L'estimation ponctuelle de l'effet et l'astérisque signalant sa signification statistique."
+ },
+ "2-lecture-16": {
+  "A": "L'estimation ponctuelle, son intervalle et la probabilité que l'effet dépasse le seuil de pertinence.",
+  "B": "Le seul astérisque de signification, apposé au résultat de l'essai sans autre indication chiffrée.",
+  "C": "La valeur p exacte et le nombre de participants recrutés, à l'exclusion de toute autre information.",
+  "D": "La pertinence clinique du résultat de l'essai, rapportée seule, sans estimation ponctuelle chiffrée."
+ },
+ "2-lecture-17": {
+  "A": "Confondre l'intensité de la douleur rapportée et la pertinence clinique de l'effet ainsi obtenu.",
+  "B": "Confondre la signification statistique d'un résultat et son importance pratique pour le patient.",
+  "C": "Préférer les grands échantillons aux petits en toute circonstance, indépendamment de l'effet mesuré.",
+  "D": "Fixer un seuil de pertinence clinique avant le lancement de l'essai plutôt qu'après sa clôture."
+ },
+ "2-lecture-31": {
+  "A": "L'intervalle interquartile de 2,2 à 3,3 °C, qui décrit la dispersion centrale des simulations couplées.",
+  "B": "Le nombre de simulations de l'ensemble, qui s'élève à trente-sept modèles couplant océan et atmosphère.",
+  "C": "L'inertie océanique, présentée comme le facteur qui borne la queue supérieure de la distribution projetée pour 2100.",
+  "D": "L'asymétrie de la distribution projetée, dont la queue supérieure atteint 4,6 °C contre 1,9 °C dans le bas."
+ },
+ "2-lecture-32": {
+  "A": "Le réchauffement médian de 2,7 °C, retenu comme valeur de référence pour le dimensionnement de l'ouvrage.",
+  "B": "La queue inférieure de l'ensemble, bornée à 1,9 °C par l'inertie thermique du système océanique profond.",
+  "C": "Un quantile élevé assorti d'une tolérance au risque explicite, et non la médiane de l'ensemble des simulations.",
+  "D": "La variabilité interne seule, prise indépendamment des autres sources d'incertitude recensées par l'étude."
+ },
+ "2-lecture-33": {
+  "A": "L'incertitude des émissions, celle de la réponse du système et la variabilité interne irréductible.",
+  "B": "L'océan, l'atmosphère et les émissions, pris comme les trois composantes du couplage simulé.",
+  "C": "La médiane, l'intervalle interquartile et la queue supérieure, vus comme trois sources distinctes.",
+  "D": "La politique, la digue et l'inertie océanique, présentées comme les trois sources recensées."
+ },
+ "2-lecture-34": {
+  "A": "Surdimensionner toutes les digues et sous-estimer la médiane de 2,7 °C projetée pour 2100 par l'ensemble.",
+  "B": "Attendre que la science tranche ce qui relève d'un choix, ou traiter comme choix une contrainte physique irréductible.",
+  "C": "Réduire les émissions par les choix politiques et observer la réponse du système couplé sur la durée considérée.",
+  "D": "Confondre un quantile élevé et la tolérance au risque explicite retenue pour dimensionner une digue côtière."
+ },
+ "2-lecture-22": {
+  "A": "« Aller » suivi d'un infinitif devenant un marqueur de futur proche sans déplacement effectif.",
+  "B": "Un marqueur grammatical redevenu un verbe de déplacement concret, par dégrammaticalisation partielle.",
+  "C": "La disparition complète d'une forme lexicale, effacée du système sans laisser la moindre trace.",
+  "D": "Un jeu de mots réactivant une origine lexicale que le figement syntaxique avait déjà recouverte."
+ },
+ "2-lecture-23": {
+  "A": "Érosion sémantique, figement phonétique et décoloration syntaxique, trois mécanismes du processus décrit.",
+  "B": "Perte, disparition et irréversibilité, trois notions décrivant l'évolution d'une forme lexicale pleine.",
+  "C": "Hésitation, jeu de mots et redistribution, trois phénomènes affectant la transparence lexicale.",
+  "D": "Érosion phonétique, décoloration sémantique et figement syntaxique, conjugués dans le processus de grammaticalisation."
+ },
+ "2-lecture-24": {
+  "A": "Parce que rien ne change jamais dans la langue, dont les formes demeureraient immuables au fil du temps.",
+  "B": "Parce qu'il s'agit d'une redistribution : des traces subsistent et peuvent ensuite être réactivées.",
+  "C": "Parce que la syntaxe ne se fige jamais, les constructions demeurant entièrement libres en discours.",
+  "D": "Parce que les locuteurs ignorent toute origine lexicale des marqueurs grammaticaux qu'ils emploient."
+ },
+ "2-lecture-25": {
+  "A": "Une progression parfaitement régulière de 1470 à 2020, sans variation notable du rythme d'évolution.",
+  "B": "L'absence totale de dégrammaticalisation sur l'ensemble de la période examinée, entre 1470 et 2020.",
+  "C": "Des retours partiels, rares mais attestés, interdisant une lecture unidirectionnelle et irréversible.",
+  "D": "Une érosion phonétique toujours première, qui précède la décoloration sémantique et le figement syntaxique."
+ },
+ "2-lecture-26": {
+  "A": "Une forme peut être figée syntaxiquement tout en gardant une trace sémantique de son origine.",
+  "B": "Les trois mécanismes s'achèvent toujours ensemble, au même rythme et au même moment du processus.",
+  "C": "La trace sémantique de l'origine lexicale disparaît avant tout figement syntaxique de la forme concernée.",
+  "D": "L'érosion phonétique entraîne immédiatement l'oubli du sens, dès les premières étapes de la grammaticalisation."
+ },
+ "2-lecture-1": {
+  "A": "Une réinscription de 81,4 % chez les étudiants témoins contre 76,9 % chez les étudiants tutorés.",
+  "B": "Un effet de 8,3 points sur la réinscription, valable pour l'ensemble des étudiants de première année.",
+  "C": "Une réinscription supérieure de 4,1 points après ajustement, avec un intervalle excluant le zéro.",
+  "D": "Une différence brute de 4,1 points de réinscription, rapportée sans ajustement des covariables."
+ },
+ "2-lecture-2": {
+  "A": "Les étudiants dont aucun parent n'a fréquenté l'université, d'après la variable parentale.",
+  "B": "Les étudiants vivant le plus loin du campus, d'après la variable de distance d'appariement.",
+  "C": "Les étudiants aux notes antérieures les plus élevées, variable d'appariement de l'étude.",
+  "D": "Les étudiants ayant quitté tôt le dispositif, avant la fin du premier semestre universitaire."
+ },
+ "2-lecture-3": {
+  "A": "L'effet y est négatif de façon certaine, la borne supérieure de l'intervalle se situant sous zéro.",
+  "B": "L'effet y est supérieur à celui du premier groupe, estimé à 8,3 points sur la réinscription.",
+  "C": "L'échantillon y est trop grand pour conclure, sa taille empêchant l'inférence statistique.",
+  "D": "L'effet y est compatible avec la valeur zéro : on ne peut le distinguer d'une absence d'effet."
+ },
+ "2-lecture-4": {
+  "A": "L'appariement des deux groupes sur le revenu parental était impossible à réaliser dans cette étude.",
+  "B": "L'attrition différentielle subsiste malgré l'analyse en intention de traiter, qui l'atténue sans l'éliminer.",
+  "C": "Le tutorat obligatoire a faussé les résultats de réinscription observés dans les deux groupes appariés.",
+  "D": "Les témoins ont reçu le même tutorat hebdomadaire de 45 minutes que les étudiants du groupe tutoré."
+ },
+ "2-lecture-35": {
+  "A": "Parce que la saturation y dispense le chercheur de mener le moindre entretien de terrain.",
+  "B": "Parce que l'objet visé y est la logique d'un processus, non sa fréquence d'apparition.",
+  "C": "Parce que la triangulation des sources y remplace l'échantillon dans l'enquête menée.",
+  "D": "Parce que les processus étudiés ne comportent aucune véritable logique descriptible."
+ },
+ "2-lecture-36": {
+  "A": "62 % des articles répliqués changeaient de conclusion après correction d'une fuite entre entraînement et test.",
+  "B": "62 % des résultats de l'audit se révélaient parfaitement reproductibles à code et données identiques.",
+  "C": "Une fuite de données entre entraînement et test améliore toujours les conclusions des articles répliqués.",
+  "D": "Le fait de disposer d'un code identique garantit par lui-même l'obtention d'une conclusion finale identique."
+ },
+ "2-lecture-37": {
+  "A": "L'échantillon statistiquement représentatif, exigé de la même façon dans les deux traditions de rigueur.",
+  "B": "La saturation des catégories, atteinte et vérifiée de manière identique dans les deux traditions de rigueur.",
+  "C": "La transparence générique, invoquée sans procédure traçable dans l'une ou l'autre des deux traditions.",
+  "D": "La traçabilité, par journal de décisions d'un côté, graines aléatoires fixées de l'autre."
+ },
+ "2-lecture-38": {
+  "A": "Suivre le chemin publié exige toujours une réplication exacte du résultat par un tiers.",
+  "B": "La transparence générique, invoquée en termes généraux, suffit à garantir la rigueur des travaux.",
+  "C": "Permettre de suivre le chemin n'est pas nécessairement permettre de le refaire exactement à l'identique.",
+  "D": "Le journal de décisions remplace le versionnement et les graines fixées du côté computationnel."
+ },
+ "2-lecture-39": {
+  "A": "Comme une saturation des catégories atteinte au terme de la collecte des entretiens.",
+  "B": "Comme une catégorie nouvelle apparue au fil de l'analyse des entretiens déjà recueillis.",
+  "C": "Comme une preuve de créativité méthodologique qu'il faut porter au crédit des auteurs.",
+  "D": "Comme un artefact, jusqu'à preuve du contraire, si code et données sont identiques."
+ },
+ "2-lecture-18": {
+  "A": "Les théories fausses ne peuvent jamais fournir de prédictions correctes, même dans un domaine parvenu à pleine maturité.",
+  "B": "L'éther luminifère était une entité bien réelle, dont la référence a été confirmée par les théories physiques ultérieures.",
+  "C": "Le succès prédictif des théories matures prouve la vérité exacte, et non pas seulement approximative, de leur ontologie.",
+  "D": "Le succès prédictif durable des théories matures serait miraculeux si leurs entités théoriques ne référaient à rien de réel."
+ },
+ "2-lecture-19": {
+  "A": "Des théories passées comme le phlogistique, pourtant longtemps couronnées de succès, se sont révélées fausses dans leur ontologie même.",
+  "B": "Les théories futures seront toutes fausses, quel que soit le succès prédictif qu'elles rencontreront dans leur domaine propre.",
+  "C": "Aucune théorie mature n'a jamais réussi, pas même à titre simplement provisoire, dans l'ordre de la prédiction empirique.",
+  "D": "La structure mathématique ne survit jamais aux révolutions scientifiques, pas plus que les relations causales qu'elle prétend décrire."
+ },
+ "2-lecture-20": {
+  "A": "L'ontologie imagée des théories survit intégralement aux révolutions scientifiques, dans le détail même de ses entités.",
+  "B": "Le succès prédictif n'autorise aucune inférence, même restreinte, vers la vérité approximative des théories matures.",
+  "C": "Seule la structure mathématique, avec les relations causales approximativement capturées, est tenue pour survivre.",
+  "D": "L'existence d'un monde indépendant de nos théories se trouve contestée, et c'est sur ce point précis que porte le débat."
+ },
+ "2-lecture-21": {
+  "A": "Contester l'existence d'un monde indépendant de nos théories et de nos représentations rend l'argument réaliste circulaire.",
+  "B": "Définir la structure comme désignant seulement ce qui a rétrospectivement survécu aux révolutions rend l'argument réaliste circulaire.",
+  "C": "Prédire des faits nouveaux, encore inconnus au moment de la formulation théorique, rend l'argument réaliste circulaire.",
+  "D": "Restreindre la thèse réaliste à la structure mathématique la rend automatiquement fausse, sans examen historique préalable."
+ },
+ "3-oral-1": {
+  "A": "Que la consommation quotidienne de café détériore la mémoire à long terme.",
+  "B": "Que l'association initiale s'explique surtout par des facteurs de confusion.",
+  "C": "Que le niveau d'études des participants demeure sans rapport avec la mémoire.",
+  "D": "Que la corrélation initiale devient plus forte après le contrôle du sommeil."
+ },
+ "3-oral-2": {
+  "A": "améliore durablement la mémoire à long terme des adultes étudiés.",
+  "B": "n'a aucun effet cognitif mesurable chez les adultes de la cohorte.",
+  "C": "explique entièrement la corrélation de 0,18 observée au départ.",
+  "D": "semble améliorer modestement la vigilance mesurée à court terme."
+ },
+ "3-oral-3": {
+  "A": "prudente : elle distingue l'association de l'effet expérimental.",
+  "B": "sceptique au point de rejeter toute donnée expérimentale produite.",
+  "C": "enthousiaste quant aux vertus mnésiques du café chez les adultes.",
+  "D": "indécise, faute de données probantes de quelque nature que ce soit."
+ },
+ "3-oral-4": {
+  "A": "disparaît entièrement, l'origine sociale cessant dès lors de compter.",
+  "B": "s'inverse au profit des enfants d'ouvriers, qui sont désormais avantagés.",
+  "C": "diminue de moitié environ mais persiste nettement, sans se résorber.",
+  "D": "n'a pas pu être mesuré faute d'observations suffisamment nombreuses."
+ },
+ "3-oral-5": {
+  "A": "Elle conduit vraisemblablement à sous-estimer l'écart réel entre les groupes sociaux.",
+  "B": "Elle rend inutilisables les tableaux statistiques présentés dans le chapitre quatre.",
+  "C": "Elle favorise artificiellement la thèse générale que la candidate entend défendre.",
+  "D": "Elle concerne surtout les enfants de cadres, surreprésentés parmi les sortants précoces."
+ },
+ "3-oral-6": {
+  "A": "toute limite méthodologique reconnue invalide la thèse concernée.",
+  "B": "le jury a renoncé à critiquer davantage son travail de recherche.",
+  "C": "elle conteste la question que le rapporteur lui a adressée en séance.",
+  "D": "un biais défavorable à sa conclusion rend celle-ci plus crédible."
+ },
+ "3-oral-16": {
+  "A": "est démontrée vraie par l'expérience et tenue pour certaine.",
+  "B": "explique tous les résultats possibles, succès comme échecs.",
+  "C": "s'expose à une réfutation possible par l'expérience future.",
+  "D": "ne repose sur aucune hypothèse auxiliaire ni protocole."
+ },
+ "3-oral-17": {
+  "A": "Parce que les théories bien établies demeurent irréfutables par principe.",
+  "B": "Parce que Popper lui-même interdisait de critiquer les théories établies.",
+  "C": "Parce que les instruments de mesure fournissent toujours des valeurs exactes.",
+  "D": "Parce que l'observation engage des hypothèses auxiliaires et un protocole."
+ },
+ "3-oral-18": {
+  "A": "neutre et purement descriptif, dénué de charge polémique.",
+  "B": "ironique envers une lecture superficielle et hâtive de Popper.",
+  "C": "élogieux envers ceux qui critiquent les théories établies.",
+  "D": "hésitant quant à la définition même de la falsifiabilité."
+ },
+ "3-oral-22": {
+  "A": "ne considère qu'une fenêtre de deux années après l'entrée en formation des salariés.",
+  "B": "s'appuie sur une simple règle administrative de priorité liée à l'ancienneté au chômage.",
+  "C": "sous-estime toujours l'effet des programmes de formation sur les salaires à deux ans.",
+  "D": "confond l'effet du programme avec la sélection des salariés qui s'y inscrivent à l'entrée."
+ },
+ "3-oral-23": {
+  "A": "très différents entre eux par leur employabilité initiale et par leurs perspectives ultérieures.",
+  "B": "ayant tous suivi la formation professionnelle, indépendamment de leur ancienneté au chômage.",
+  "C": "quasi identiques, sauf pour l'accès prioritaire au traitement ouvert par le seuil.",
+  "D": "choisis au hasard dans toute la population des chômeurs, sans condition d'ancienneté."
+ },
+ "3-oral-24": {
+  "A": "un effet local, estimé au voisinage du seuil, non généralisable sans précaution.",
+  "B": "l'effet moyen du programme pour l'ensemble des chômeurs, indépendamment de leur ancienneté.",
+  "C": "une preuve que la formation professionnelle est inutile pour relever les salaires.",
+  "D": "un effet supérieur à celui qu'indique la comparaison naïve entre participants et non-participants."
+ },
+ "3-oral-31": {
+  "A": "99 %, c'est-à-dire environ 99 malades pour 100 personnes positives.",
+  "B": "50 %, c'est-à-dire environ 50 malades pour 100 personnes positives.",
+  "C": "9 %, c'est-à-dire environ 9 malades réels pour 100 personnes positives.",
+  "D": "1 %, c'est-à-dire environ 1 malade pour 100 personnes positives."
+ },
+ "3-oral-32": {
+  "A": "la probabilité d'un test positif chez les malades et celle d'être malade après un positif.",
+  "B": "la sensibilité du test et la taille de l'échantillon de personnes soumises au dépistage.",
+  "C": "la rareté d'une maladie dans la population et la gravité de ses conséquences cliniques.",
+  "D": "le dépistage d'une maladie dans la population et le traitement proposé ensuite au malade."
+ },
+ "3-oral-33": {
+  "A": "les tests de dépistage très performants restent inutiles dans la pratique médicale.",
+  "B": "toute maladie rare échappe aux procédures de dépistage mises en place aujourd'hui.",
+  "C": "la spécificité du test ne compte pas dans l'interprétation d'un résultat positif.",
+  "D": "la rareté initiale de la maladie pèse lourd dans l'interprétation d'un résultat positif."
+ },
+ "2-lecture-5": {
+  "A": "Celle d'un critère mécanique appliqué à une théorie isolée, réfutable par une observation.",
+  "B": "Celle d'une rationalité qui est historique et comparative, non pas logique et instantanée.",
+  "C": "Celle qui inclut les hypothèses auxiliaires et les instruments dans l'examen de la théorie.",
+  "D": "Celle qui apprécie les programmes de recherche sur une durée de vingt années consécutives."
+ },
+ "2-lecture-6": {
+  "A": "Aucune observation ne peut jamais contredire une théorie, quel que soit le protocole expérimental.",
+  "B": "Les programmes dégénérescents prédisent des faits nouveaux au lieu d'accommoder les anomalies.",
+  "C": "Une réfutation vise un faisceau d'hypothèses, d'instruments et de conditions, non une seule.",
+  "D": "Le noyau dur doit être révisé chaque fois qu'une anomalie est constatée expérimentalement."
+ },
+ "2-lecture-7": {
+  "A": "Il ne comporte aucune ceinture d'hypothèses auxiliaires autour de son noyau dur.",
+  "B": "Il prédit des faits nouveaux plutôt que d'accommoder les anomalies après coup.",
+  "C": "Il est réfuté par une expérience unique conduite contre son noyau dur protégé.",
+  "D": "Il protège son noyau dur grâce à une ceinture révisable sans jamais rien prédire."
+ },
+ "2-lecture-8": {
+  "A": "Toute théorie devient également rationnelle, puisque aucune comparaison n'est possible.",
+  "B": "La falsifiabilité doit être abandonnée sans être remplacée par un critère équivalent.",
+  "C": "Une expérience unique suffit toujours à trancher entre deux programmes de recherche rivaux.",
+  "D": "La rationalité scientifique devient historique et comparative, sans que tout s'équivale."
+ },
+ "3-oral-25": {
+  "A": "à prédire objectivement la réussite future des candidats.",
+  "B": "à éliminer les préférences des recruteurs des années passées.",
+  "C": "à ne tenir compte que des compétences professionnelles.",
+  "D": "à reproduire les choix antérieurs des recruteurs humains."
+ },
+ "3-oral-26": {
+  "A": "Parce que les modèles de sélection ont besoin de cette variable sensible pour fonctionner.",
+  "B": "Parce que des variables corrélées peuvent servir de substituts et masquer le biais.",
+  "C": "Parce que le code postal n'a aucun rapport statistique avec l'origine des candidats.",
+  "D": "Parce que l'audit des décisions produites par le modèle devient alors trop facile."
+ },
+ "3-oral-27": {
+  "A": "supprime toute discrimination dans les décisions de sélection produites.",
+  "B": "rend la discrimination illégale au regard du droit applicable au recrutement.",
+  "C": "donne une apparence d'objectivité à une préférence ancienne et héritée.",
+  "D": "est nettement plus équitable que les recruteurs humains qu'il remplace."
+ },
+ "3-oral-13": {
+  "A": "d'identifier le moindre mécanisme explicatif du renoncement des ayants droit aux prestations",
+  "B": "de confronter les récits recueillis aux traces administratives des dossiers concernés",
+  "C": "de comprendre le renoncement des ayants droit aux prestations légalement dues",
+  "D": "de généraliser statistiquement ni de quantifier la part du mécanisme explicatif"
+ },
+ "3-oral-14": {
+  "A": "l'augmentation du nombre de prestations réellement versées aux ayants droit demandeurs",
+  "B": "pourquoi certains ayants droit renoncent aux prestations sociales qui leur sont dues",
+  "C": "les erreurs de datation constatées dans les dossiers administratifs des bénéficiaires",
+  "D": "la réussite des questionnaires en ligne diffusés auprès des bénéficiaires potentiels"
+ },
+ "3-oral-15": {
+  "A": "la part du non-recours que le mécanisme de honte administrative permet d'expliquer",
+  "B": "l'existence même du mécanisme de honte administrative qu'elle dit avoir repéré",
+  "C": "la sincérité des récits recueillis auprès des trente-deux personnes rencontrées",
+  "D": "la valeur de toute démarche qualitative prise comme régime de preuve recevable"
+ },
+ "3-oral-7": {
+  "A": "l'hypothèse testée possède 96 % de chances d'être avérée compte tenu des observations.",
+  "B": "sous l'hypothèse nulle, des données au moins aussi extrêmes auraient 4 % de probabilité.",
+  "C": "l'effet observé revêt nécessairement une importance pratique dans le domaine considéré.",
+  "D": "l'hypothèse nulle a une probabilité de 4 % d'être avérée compte tenu des observations."
+ },
+ "3-oral-8": {
+  "A": "de magnitude supérieure à celle qu'avait rapportée l'étude initiale, donc plus marqué.",
+  "B": "non significatif sur le plan statistique, tout en demeurant de magnitude importante.",
+  "C": "statistiquement significatif, mais de magnitude faible, donc pratiquement négligeable.",
+  "D": "identique à l'estimation d'origine, dont il reproduit fidèlement la magnitude observée."
+ },
+ "3-oral-9": {
+  "A": "abandonner toute statistique inférentielle au profit d'une présentation descriptive.",
+  "B": "ne publier que les résultats dont la valeur p est inférieure au seuil strict de 0,01.",
+  "C": "considérer le seuil de 0,05 comme une frontière naturelle et non comme une convention.",
+  "D": "rapporter la taille d'effet et son intervalle de confiance pour tout résultat publié."
+ },
+ "3-oral-28": {
+  "A": "être perçue comme une menace administrative et dissuader des personnes vulnérables.",
+  "B": "garantir à elle seule une parfaite compréhension du protocole d'enquête proposé.",
+  "C": "tenir lieu d'information et dispenser le chercheur d'expliquer l'étude aux participants.",
+  "D": "être réclamée par les participants eux-mêmes dès le premier entretien de recherche."
+ },
+ "3-oral-29": {
+  "A": "implicite, non documenté et déduit de la simple participation à l'entretien.",
+  "B": "tracé, révocable et fondé sur une information comprise par le participant.",
+  "C": "obtenu après la collecte des données, une fois l'enquête de terrain terminée.",
+  "D": "réservé aux chercheurs expérimentés, les autres restant tenus au formulaire écrit."
+ },
+ "3-oral-30": {
+  "A": "l'éthique et le droit, présentés comme deux domaines sans aucun rapport entre eux.",
+  "B": "la recherche qualitative et la recherche quantitative en sciences sociales.",
+  "C": "les participants enquêtés et les chercheurs chargés de conduire l'enquête.",
+  "D": "la protection réelle des personnes et le formalisme bureaucratique affiché."
+ },
+ "3-oral-19": {
+  "A": "raisonné et stratifié selon l'âge, sans prétention à une représentativité générale.",
+  "B": "représentatif de l'ensemble du français parlé, par-delà les situations d'enquête retenues.",
+  "C": "composé uniquement de conversations entre pairs, à l'exclusion des autres situations retenues.",
+  "D": "trop restreint pour autoriser la moindre conclusion sur la variation observée."
+ },
+ "3-oral-20": {
+  "A": "absente des énoncés produits ici par les locuteurs de moins de trente ans.",
+  "B": "répartie de façon égale entre les classes d'âge des locuteurs de ce corpus.",
+  "C": "trois fois plus fréquente chez les locuteurs de moins de trente ans du corpus.",
+  "D": "propre au français écrit formel plutôt qu'aux situations orales de ce corpus."
+ },
+ "3-oral-21": {
+  "A": "les invalide entièrement et les prive de leur portée démonstrative initiale.",
+  "B": "en délimite la portée sans rien leur retirer de leur validité démonstrative.",
+  "C": "les rend aujourd'hui impossibles à publier dans une revue scientifique reconnue.",
+  "D": "renonce à toute conclusion et laisse les données sans interprétation globale."
+ },
+ "3-oral-10": {
+  "A": "explorer des scénarios conditionnels assortis d'incertitudes quantifiées et décomposées.",
+  "B": "prédire quotidiennement la météorologie régionale sur plusieurs décennies consécutives.",
+  "C": "démontrer scientifiquement que le climat terrestre demeure rigoureusement stationnaire.",
+  "D": "éliminer toute incertitude quantifiable sur l'évolution du système climatique planétaire."
+ },
+ "3-oral-11": {
+  "A": "systématiquement au-dessus de la fourchette projetée, pour toutes les variables observées.",
+  "B": "systématiquement au-dessous de la fourchette projetée, pour toutes les variables mesurées.",
+  "C": "dans la fourchette projetée, plutôt en bas pour la température, en haut pour le niveau marin.",
+  "D": "hors de la fourchette projetée pour la température de surface comme pour le niveau marin."
+ },
+ "3-oral-12": {
+  "A": "décomposent l'incertitude en plusieurs sources distinctes et explicitement identifiées.",
+  "B": "retiennent les écarts qui confirment leur opinion préalable sur la fiabilité des modèles.",
+  "C": "comparent les résultats des modèles à l'hypothèse naïve d'un climat resté stationnaire.",
+  "D": "reconnaissent explicitement que les modèles demeurent imparfaits sur certains aspects."
+ },
+ "2-lecture-27": {
+  "A": "Celle entre le prélèvement unitaire de dix euros et le montant final acquitté par l'acheteur du bien.",
+  "B": "Celle entre les ménages ruraux et les ménages urbains, uniquement, indépendamment des élasticités.",
+  "C": "Celle entre l'incidence légale, celui qui verse, et l'incidence économique, celui qui paie réellement.",
+  "D": "Celle entre une offre parfaitement élastique et une demande elle aussi jugée parfaitement élastique."
+ },
+ "2-lecture-28": {
+  "A": "Lorsque la demande est très élastique et que l'offre demeure rigide sur le marché du bien considéré.",
+  "B": "Lorsque l'offre est parfaitement élastique et la demande rigide, même si le vendeur est redevable.",
+  "C": "Lorsque l'offre et la demande présentent exactement le même degré d'élasticité sur le marché taxé.",
+  "D": "Lorsque les entreprises déclarent publiquement qu'elles acquitteront elles-mêmes la nouvelle taxe."
+ },
+ "2-lecture-29": {
+  "A": "La certitude que les consommateurs supporteront toujours la charge finale, quelles que soient les élasticités.",
+  "B": "La suppression des effets de la taxation sur la demande de main-d'œuvre des secteurs logistiques.",
+  "C": "Une taxe unique de 10 euros par unité appliquée indistinctement à tous les secteurs productifs.",
+  "D": "Les effets croisés de second tour, susceptibles d'inverser le signe de l'incidence nette pour certains ménages."
+ },
+ "2-lecture-30": {
+  "A": "Leur consommation de carburant est élevée, mais leurs revenus peuvent dépendre de secteurs épargnés.",
+  "B": "Ils ne consomment pas de carburant et ne sont donc pas concernés par la taxe qui frappe ce produit.",
+  "C": "Ils versent légalement le montant de la taxe à l'administration, à la place des vendeurs concernés.",
+  "D": "Leur demande de carburant se révèle parfaitement élastique, quel que soit le niveau du prix constaté."
+ },
+ "3-oral-37": {
+  "A": "dans l'ensemble de la population nationale, tous âges et territoires confondus.",
+  "B": "surtout chez les patients de moins de soixante ans, volontaires et bien suivis.",
+  "C": "chez des patients sans aucun suivi infirmier particulier ni accompagnement organisé.",
+  "D": "chez les volontaires suivis par des infirmières dédiées, surtout les plus âgés."
+ },
+ "3-oral-38": {
+  "A": "l'intervention a échoué dans son étude et n'a pas réduit les hospitalisations.",
+  "B": "les conditions d'efficacité pourraient ne pas être réunies dans d'autres lieux.",
+  "C": "les hospitalisations du groupe traité ont augmenté de 12 % après l'intervention.",
+  "D": "le jury lui interdit de conclure et de généraliser les résultats de son intervention."
+ },
+ "3-oral-39": {
+  "A": "abandonner définitivement l'intervention et renoncer à son déploiement.",
+  "B": "la déployer partout sans condition, dans l'ensemble des territoires du pays.",
+  "C": "la déployer de façon ciblée, là où ses conditions d'efficacité existent.",
+  "D": "attendre cinq ans avant de prendre la moindre décision de déploiement."
+ },
+ "3-oral-34": {
+  "A": "un vol intentionnel et prémédité commis au détriment de la chercheuse.",
+  "B": "l'absence totale de contribution de la chercheuse à la découverte.",
+  "C": "une contribution documentée puis minimisée au stade des publications.",
+  "D": "que les cahiers de laboratoire de la chercheuse ont été falsifiés."
+ },
+ "3-oral-35": {
+  "A": "Parce que la contribution de la chercheuse était en réalité négligeable.",
+  "B": "Parce qu'il supposerait une intention qu'elle ne peut pas démontrer.",
+  "C": "Parce que le public n'apprécie pas les récits historiques trop nets.",
+  "D": "Parce que les publications de l'époque étaient déjà irréprochables."
+ },
+ "3-oral-36": {
+  "A": "le fait de sacrifier la rigueur documentaire à une cause, même juste.",
+  "B": "toute utilisation des archives dans le travail d'histoire savante.",
+  "C": "les questions que le public adresse à l'historienne en entretien.",
+  "D": "la reconnaissance publique des contributions scientifiques des femmes."
+ },
+ "3-lecture-24": {
+  "A": "obtenir une trajectoire unique et certaine de l'évolution du climat",
+  "B": "représenter un faisceau de trajectoires possibles et sa dispersion",
+  "C": "supprimer les paramétrisations distinctes des modèles d'un même ensemble",
+  "D": "rendre les différents modèles de l'ensemble indépendants entre eux"
+ },
+ "3-lecture-25": {
+  "A": "Parce que les membres ne sont pas indépendants ni un véritable échantillon statistique",
+  "B": "Parce que la dispersion des trajectoires au sein d'un ensemble est toujours nulle",
+  "C": "Parce que les modèles réunis dans un ensemble partagent toujours le même code informatique",
+  "D": "Parce que les conditions initiales des membres ne sont jamais perturbées au lancement"
+ },
+ "3-lecture-26": {
+  "A": "transforment après coup une projection conditionnelle en une prédiction réussie ou ratée",
+  "B": "invalident l'ensemble des modèles qui ont servi à construire le faisceau de trajectoires",
+  "C": "doivent être dissimulées plutôt que rendues publiques dans le dossier d'évaluation des modèles",
+  "D": "améliorent l'évaluation des modèles sans changer la nature conditionnelle des projections"
+ },
+ "3-lecture-27": {
+  "A": "promet davantage que ses propres outils de modélisation ne le permettent",
+  "B": "décrit avec précision ce que ses propres outils ne savent pas faire",
+  "C": "cache la dispersion de ses propres résultats au lieu de l'exposer",
+  "D": "confond une projection conditionnelle et une véritable prédiction"
+ },
+ "3-lecture-15": {
+  "A": "d'un auxiliaire grammatical déjà figé à un verbe pleinement lexical et signifiant.",
+  "B": "du français moderne au latin classique, dans un sens chronologique inversé.",
+  "C": "d'un verbe lexical pleinement signifiant à un auxiliaire marquant le futur.",
+  "D": "d'une forme écrite normée à une réalisation orale spontanée du discours."
+ },
+ "3-lecture-16": {
+  "A": "un enrichissement du sens lexical de la forme, qui gagne ainsi en contenu descriptif propre.",
+  "B": "une perte du sens lexical, une érosion phonétique et un figement syntaxique de la forme.",
+  "C": "une liberté syntaxique accrue de la forme, qui gagne ainsi en mobilité distributionnelle.",
+  "D": "une disparition de toute convention, les formes concernées ne réglant plus l'usage commun."
+ },
+ "3-lecture-17": {
+  "A": "toutes les formes candidates ne se grammaticalisent pas et le rythme du processus varie.",
+  "B": "les langues romanes font exception à tout, échappant aux régularités observées ailleurs.",
+  "C": "les trajectoires suivies sont totalement aléatoires et dépourvues de régularité stable.",
+  "D": "l'écrit empêche toute évolution de la langue et bloque le processus de grammaticalisation."
+ },
+ "3-lecture-18": {
+  "A": "la grammaire ne change jamais et conserve indéfiniment sa configuration syntaxique initiale.",
+  "B": "les locuteurs inventent la grammaire chaque jour, fabriquant spontanément des règles inédites.",
+  "C": "l'inférence n'a aucun rôle dans l'évolution des langues ni leur organisation grammaticale.",
+  "D": "des implications d'abord inférées en contexte finissent par se figer en significations conventionnelles."
+ },
+ "3-lecture-1": {
+  "A": "prouve que le résultat initial publié procédait d'une fraude caractérisée de ses auteurs.",
+  "B": "n'apprend rien de scientifique à ceux qui cherchent à comprendre le résultat initial publié.",
+  "C": "peut révéler des conditions limites de l'effet que la théorie initiale n'explicitait pas.",
+  "D": "valide automatiquement la théorie d'origine invoquée par les auteurs de l'étude initiale."
+ },
+ "3-lecture-2": {
+  "A": "un même effet robuste peut admettre plusieurs explications théoriques rivales entre elles.",
+  "B": "les protocoles rigoureusement identiques sont impossibles à mettre en œuvre dans la pratique.",
+  "C": "les effets robustes sont toujours des artefacts produits par la méthode employée.",
+  "D": "la théorie invoquée n'a aucun rapport avec le protocole expérimental finalement retenu."
+ },
+ "3-lecture-3": {
+  "A": "distingue l'existence de l'effet, ses conditions d'apparition et son mécanisme causal propre.",
+  "B": "encourage les chercheurs à mener davantage de réplications directes à protocole inchangé.",
+  "C": "pose séparément trois interrogations distinctes à propos d'un même résultat expérimental.",
+  "D": "réduit les résultats scientifiques à une simple opposition binaire entre le vrai et le faux."
+ },
+ "3-lecture-4": {
+  "A": "le financement de la recherche, sa publication et la carrière des chercheurs concernés.",
+  "B": "l'existence de l'effet, les conditions de son apparition et son mécanisme sous-jacent.",
+  "C": "la fraude délibérée, l'erreur de mesure aléatoire et le simple rôle du hasard statistique.",
+  "D": "le protocole expérimental, l'échantillon retenu et le journal de publication choisi."
+ },
+ "3-lecture-5": {
+  "A": "hostile : il les juge inutiles au progrès de la connaissance scientifique.",
+  "B": "triomphaliste : il les croit capables de trancher définitivement les débats théoriques.",
+  "C": "indifférent : il ne manifeste aucun intérêt particulier pour ce qu'elles pourraient établir.",
+  "D": "favorable, à condition d'interpréter finement les résultats que ces épreuves produisent."
+ },
+ "3-lecture-36": {
+  "A": "la productivité horaire de l'ensemble des salariés de cette entreprise",
+  "B": "le nombre de démissions observées dans les différents services étudiés",
+  "C": "les livrables achevés par salarié, surtout chez les salariés expérimentés",
+  "D": "les salariés nouvellement recrutés durant leur toute première année"
+ },
+ "3-lecture-37": {
+  "A": "négatif, possiblement lié à un apprentissage informel jugé appauvri",
+  "B": "fortement positif dès les tout premiers mois suivant leur recrutement",
+  "C": "nul et mesuré avec une grande précision par les auteurs de l'étude",
+  "D": "identique à celui observé chez les salariés expérimentés de l'entreprise"
+ },
+ "3-lecture-38": {
+  "A": "les livrables achevés par salarié diminuent dans cette entreprise",
+  "B": "le nombre de démissions augmente dans les services de cette entreprise",
+  "C": "les tâches de cette entreprise ne sont pas largement numérisées",
+  "D": "les heures déclarées augmentent davantage que les livrables achevés"
+ },
+ "3-lecture-39": {
+  "A": "l'usage de données administratives pour mesurer la productivité des salariés étudiés",
+  "B": "la transposition sans précaution des résultats et la confusion entre deux productivités",
+  "C": "le recours au télétravail hebdomadaire chez les salariés expérimentés de l'entreprise",
+  "D": "les enquêtes d'intention en général, dont ils jugent les résultats annoncés toujours exacts"
+ },
+ "3-lecture-32": {
+  "A": "une erreur commise par le laboratoire lors de l'analyse de l'échantillon prélevé.",
+  "B": "un cancer bel et bien présent mais manqué par le dépistage, donc resté non repéré.",
+  "C": "le diagnostic exact d'une lésion indolente qui n'aurait produit aucun symptôme.",
+  "D": "un traitement dépourvu de tout effet indésirable chez la personne ainsi soignée."
+ },
+ "3-lecture-33": {
+  "A": "augmente mécaniquement avec l'intensité du dépistage ainsi organisé en population.",
+  "B": "est impossible à comptabiliser avec précision dans les registres des programmes.",
+  "C": "diminue toujours avec le dépistage, quelle que soit la population ainsi suivie.",
+  "D": "ne concerne que les lésions indolentes repérées par les programmes de dépistage."
+ },
+ "3-lecture-34": {
+  "A": "les personnes dépistées vivent toujours plus longtemps que celles non dépistées.",
+  "B": "le diagnostic précoce retarde effectivement la date du décès de la personne dépistée.",
+  "C": "la survie à cinq ans constitue un indicateur parfait du bénéfice d'un dépistage.",
+  "D": "avancer le diagnostic allonge la survie mesurée même sans reculer la date du décès."
+ },
+ "3-lecture-35": {
+  "A": "condamner tout dépistage systématique, quelle que soit la maladie ainsi dépistée.",
+  "B": "exiger une évaluation en population comparant les bénéfices et les dommages causés.",
+  "C": "célébrer le nombre de cas détectés comme preuve du succès du dépistage organisé.",
+  "D": "ignorer les effets indésirables des traitements administrés aux personnes dépistées."
+ },
+ "3-lecture-19": {
+  "A": "détruisent massivement l'emploi des jeunes dans les régions couvertes par ces travaux récents.",
+  "B": "entraînent un effet faible sur l'emploi total et une nette hausse des salaires concernés.",
+  "C": "ne produisent aucun effet, ni sur l'emploi total ni sur les salaires des travailleurs concernés.",
+  "D": "augmentent fortement l'emploi total des jeunes dans les régions couvertes par ces travaux."
+ },
+ "3-lecture-20": {
+  "A": "La délocalisation systématique de la production vers des pays ou régions à bas salaires.",
+  "B": "L'augmentation des heures travaillées dans les entreprises visées par la hausse du salaire minimum.",
+  "C": "La réduction des heures, le ralentissement des embauches et la hausse de certains prix.",
+  "D": "La suppression du salaire minimum pour les jeunes travailleurs des secteurs les plus exposés."
+ },
+ "3-lecture-21": {
+  "A": "comparer des régions voisines ayant connu des hausses décalées du salaire minimum légal.",
+  "B": "mesurer les effets observés sur l'emploi avant d'en proposer une interprétation théorique.",
+  "C": "tenir compte du tissu productif particulier dans lequel la hausse du salaire minimum intervient.",
+  "D": "étendre mécaniquement un résultat observé pour des hausses modérées à des hausses massives."
+ },
+ "3-lecture-22": {
+  "A": "à quel niveau, à quel rythme et dans quel tissu productif la hausse intervient.",
+  "B": "si l'on est, dans l'abstrait, pour ou contre une hausse du salaire minimum légal.",
+  "C": "quel slogan est le plus convaincant dans le débat public sur le salaire minimum.",
+  "D": "si la théorie économique suffit, à elle seule, à trancher la question de l'emploi."
+ },
+ "3-lecture-23": {
+  "A": "élogieux envers les slogans qui résument l'économie en une formule courte.",
+  "B": "neutre et descriptif, sans jugement explicite sur les réponses en débat.",
+  "C": "ironique et critique envers les réponses simplistes tenant en un slogan.",
+  "D": "hésitant quant à l'existence même des études empiriques citées dans le texte."
+ },
+ "3-lecture-10": {
+  "A": "quasi parfait dans toutes les disciplines où il a été mesuré jusqu'ici.",
+  "B": "impossible à mesurer, faute d'un indicateur de la décision d'acceptation.",
+  "C": "supérieur à celui des auteurs pour la décision d'accepter un manuscrit.",
+  "D": "à peine supérieur à celui du hasard pour la décision d'accepter un manuscrit."
+ },
+ "3-lecture-11": {
+  "A": "sélectionner les manuscrits importants et améliorer les textes soumis.",
+  "B": "financer les projets de recherche et en publier les résultats obtenus.",
+  "C": "recruter de nouveaux chercheurs et promouvoir ceux qui sont déjà en poste.",
+  "D": "traduire les articles publiés et les diffuser auprès du grand public."
+ },
+ "3-lecture-12": {
+  "A": "les manuscrits méthodologiquement solides, c'est-à-dire ceux dont la méthode résiste à l'examen.",
+  "B": "les résultats surprenants, que ce mécanisme de sélection médiocre et conservateur pénalise.",
+  "C": "les auteurs honnêtes, qui reconnaissent pourtant son utilité pour l'amélioration de leurs textes.",
+  "D": "les rapporteurs bénévoles, à qui les revues confient l'examen de chaque manuscrit."
+ },
+ "3-lecture-13": {
+  "A": "dissocier le contrôle méthodologique avant publication et l'évaluation publique de l'importance après coup.",
+  "B": "abolir tout contrôle méthodologique avant publication et publier les manuscrits dans l'état où ils sont.",
+  "C": "réserver la publication aux résultats surprenants, que le mécanisme de sélection actuel désavantage aujourd'hui.",
+  "D": "rémunérer les rapporteurs à l'heure pour les quelques heures qu'ils consacrent à chaque manuscrit soumis."
+ },
+ "3-lecture-14": {
+  "A": "rigueur excessive dans la défense du système d'évaluation actuel.",
+  "B": "naïveté statistique dans la lecture des accords entre rapporteurs.",
+  "C": "générosité désintéressée, puisqu'ils défendent le système sans intérêt.",
+  "D": "corporatisme, faute de mesurer les performances du système actuel."
+ },
+ "3-lecture-28": {
+  "A": "que le soleil ne se lèvera pas demain, malgré les levers déjà constatés jusqu'ici.",
+  "B": "une démonstration logique complète, établissant ses conclusions avec nécessité.",
+  "C": "une ressemblance de l'avenir et du passé qu'on ne peut établir sans circularité.",
+  "D": "que la science est inutile, dépourvue de valeur pour guider nos actions futures."
+ },
+ "3-lecture-29": {
+  "A": "une certitude définitive, acquise une fois pour toutes, soustraite à la révision.",
+  "B": "une illusion à abandonner, dont l'examen critique impose de se défaire franchement.",
+  "C": "fondée sur la tradition, c'est-à-dire sur l'autorité des manières de penser héritées.",
+  "D": "pratique, comparative et révisable, préférant les théories ayant survécu à des épreuves sévères."
+ },
+ "3-lecture-30": {
+  "A": "la transformation d'une confiance graduée et conditionnelle en certitude définitive.",
+  "B": "le refus de toute théorie, y compris de celles qu'aucune épreuve sévère ne dément.",
+  "C": "l'usage de méthodes statistiques pour traiter les données issues de l'observation.",
+  "D": "la préférence pour les théories éprouvées qui ont survécu à des épreuves sévères."
+ },
+ "3-lecture-31": {
+  "A": "le passé et l'avenir, tenant les régularités déjà observées pour des lois nécessaires.",
+  "B": "l'absence d'une garantie logique démonstrative et l'absence de toute raison de croire.",
+  "C": "le jugement et la certitude, en prêtant ainsi au premier la portée probante du second.",
+  "D": "la théorie et l'observation, tenant les énoncés généraux pour de simples faits constatés."
+ },
+ "3-lecture-6": {
+  "A": "les femmes sont admises plus facilement dans chacun des départements de cette université, sans exception notable.",
+  "B": "les départements les plus sélectifs n'admettent aucun candidat, ni homme ni femme, parmi leurs postulants.",
+  "C": "la répartition des candidatures entre départements inverse la relation observée une fois les données agrégées.",
+  "D": "les moyennes sont toujours fausses, quel que soit le niveau d'agrégation retenu pour les calculer."
+ },
+ "3-lecture-7": {
+  "A": "Parce que les hommes candidatent davantage aux départements peu sélectifs, ce qui modifie les groupes comparés.",
+  "B": "Parce que chaque département pris séparément favorise les candidatures féminines au moment de la sélection finale.",
+  "C": "Parce qu'elles sont moins nombreuses à candidater dans l'ensemble des départements de cette université chaque année.",
+  "D": "Parce que l'université a falsifié les chiffres d'admission qu'elle présente dans ses communications publiques sur la sélection."
+ },
+ "3-lecture-8": {
+  "A": "constitue toujours la solution correcte, quelle que soit la variable de contrôle que l'on a retenue.",
+  "B": "peut également introduire un biais lorsque la variable de contrôle constitue un effet du phénomène.",
+  "C": "demeure une opération interdite en statistique, quel que soit le niveau d'analyse que l'on retient.",
+  "D": "supprime toute question d'interprétation et le besoin de justifier le niveau d'agrégation retenu."
+ },
+ "3-lecture-9": {
+  "A": "relève d'une opération purement technique et neutre, sans effet sur l'interprétation des chiffres.",
+  "B": "doit toujours privilégier le niveau global, autrement dit les effectifs agrégés de l'établissement.",
+  "C": "correspond déjà au choix de la question posée : accessibilité globale ou traitement départemental.",
+  "D": "rend impossible toute comparaison des candidatures, à quelque niveau d'agrégation que l'on se positionne."
+ }
+}

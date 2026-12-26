@@ -1,0 +1,99 @@
+{
+ "locked_at": "2026-12-26T05:23:26+00:00",
+ "questions": {
+  "1": "Share (%) of all nouns whose spelling ending (1 to 6 letters) predicts their gender at least 90% of the time, when rules are learned on 70% of the nouns and checked on nouns never seen.",
+  "2": "Accuracy (%) on unseen nouns of a model that sees only the spelling.",
+  "3": "Accuracy (%) on unseen nouns of the same kind of model that hears only the sound.",
+  "4": "Accuracy (%) of the spelling model on the 10% most frequent unseen nouns (film subtitles).",
+  "5": "Accuracy (%) of the spelling model on the other 90% of unseen nouns.",
+  "6": "Accuracy (%) on unseen nouns when the spelling model has studied only 500 nouns.",
+  "7": "Accuracy (%) on unseen nouns if a learner knows only the 20 best endings and says 'masculine' for every other noun."
+ },
+ "rows": [
+  {
+   "id": "T1",
+   "name": "Dr Étienne Robichaud",
+   "hypothesis": "**Main hypothesis:** The gender of French nouns is largely predictable from word endings, with spelling (about 91%) beating sound (about 88%) because written endings such as final -e, -ée/-é and silent consonants preserve cues that are lost in speech. Accuracy should be clearly lower for the most frequent nouns, which are short, old and often irregular (*main, mer, eau, dent*), than for rarer nouns, which are mostly built with regular suffixes (-tion, -ité, -age, -ment), so a few hundred nouns or a small set of endings should already give a learner most of the benefit.\n\nThese figures are my own predictions; I have not run anything on the data.",
+   "predictions": {
+    "1": 73.0,
+    "2": 91.0,
+    "3": 88.0,
+    "4": 84.0,
+    "5": 92.0,
+    "6": 81.0,
+    "7": 83.0
+   }
+  },
+  {
+   "id": "T2",
+   "name": "Dre Aurélie Sansregret",
+   "hypothesis": "**Main hypothesis:** French noun gender is largely predictable from word endings, and spelling beats sound by a few points because written endings, such as final mute -e and -ée vs. -é, keep gender cues that pronunciation erases. This regularity is carried by the many rare, suffixed nouns (-tion, -té, -ment, -age, -ette), so the model should do clearly worse on the most frequent nouns, which are often short and idiosyncratic, while a few hundred nouns or about 20 endings should already capture most of the achievable gain over the 63% \"always masculine\" baseline.",
+   "predictions": {
+    "1": 80.0,
+    "2": 91.0,
+    "3": 88.0,
+    "4": 84.0,
+    "5": 92.0,
+    "6": 82.0,
+    "7": 85.0
+   }
+  },
+  {
+   "id": "T3",
+   "name": "Dr Tristan Lafrenière",
+   "hypothesis": "**Main hypothesis:** French noun gender is largely predictable from word endings, so a spelling-only model should classify about nine in ten unseen nouns correctly and beat a sound-only model by a few points, because spelling keeps cues such as final mute -e that speech often loses. This regularity should be concentrated in the large set of rarer, suffix-derived nouns (-tion, -ment, -age, -ité), so accuracy should be clearly lower on the most frequent nouns, which are often short and irregular, while a few hundred nouns or about twenty endings should already capture most of the achievable gain over the 63% masculine baseline.",
+   "predictions": {
+    "1": 78.0,
+    "2": 91.0,
+    "3": 88.0,
+    "4": 83.0,
+    "5": 92.0,
+    "6": 81.0,
+    "7": 84.0
+   }
+  },
+  {
+   "id": "T4",
+   "name": "Dre Ophélie Bastarache",
+   "hypothesis": "**Main hypothesis:** French noun gender is largely predictable from word endings, so a spelling-only model should reach about 92% accuracy on unseen nouns, slightly ahead of a sound-only model because silent letters such as final -e carry extra gender information. Accuracy should be clearly lower on the most frequent nouns, which are often short, old and irregular, while a small set of mostly feminine endings plus a \"masculine\" default should capture most of the achievable gain.\n\nThese figures are predictions from prior knowledge of French morphology; I have not run any analysis on Lexique.",
+   "predictions": {
+    "1": 80.0,
+    "2": 92.0,
+    "3": 89.5,
+    "4": 86.0,
+    "5": 92.7,
+    "6": 83.0,
+    "7": 85.0
+   }
+  },
+  {
+   "id": "T5",
+   "name": "Dre Rosalie Lachance",
+   "hypothesis": "**Main hypothesis:** The gender of French nouns is largely predictable from word endings, so a spelling-only model should reach about 90% accuracy on unseen nouns, a few points ahead of a sound-only model because spelling keeps cues such as the silent final -e that speech loses. This regularity should be weakest in the most frequent nouns, which are often short, old and irregular, while a small set of productive suffixes (-tion, -té, -ette, -ie, -ure, etc.) plus a \"masculine\" default should capture most of the gain over the 63% baseline.\n\nThese figures are predictions based on prior knowledge of French gender marking; I have not run any analysis on Lexique.",
+   "predictions": {
+    "1": 73.0,
+    "2": 90.5,
+    "3": 87.5,
+    "4": 83.0,
+    "5": 91.3,
+    "6": 81.0,
+    "7": 84.0
+   }
+  },
+  {
+   "id": "T6",
+   "name": "Dr Joaquim Pelletier",
+   "hypothesis": "**Main hypothesis:** French noun gender is largely predictable from word endings, so a spelling-only model should reach about 90% accuracy on unseen nouns, a few points better than a sound-only model, because silent letters such as final -e carry extra gender information. Regularity should be concentrated in the rarer, suffixed vocabulary (-tion, -té, -ette, -age, -ment), so the most frequent nouns should be clearly harder to predict, while a small sample of nouns or about 20 endings should already capture most of the achievable gain over the 63% masculine baseline.\n\nThese figures are predictions from prior knowledge; I have not run any analysis on Lexique.",
+   "predictions": {
+    "1": 77.0,
+    "2": 90.0,
+    "3": 87.0,
+    "4": 81.0,
+    "5": 91.0,
+    "6": 80.0,
+    "7": 84.0
+   }
+  }
+ ],
+ "fingerprint": "d1c3517eeb4d9cf25f8d4632c70effc1d644112eef1aa5cc4ceb53a8e9f1fef3"
+}

@@ -1,0 +1,333 @@
+{
+ "title": "Examen avancé: 40 questions, livres fermés",
+ "pass_above_percent": 90,
+ "syllabus": [
+  "Grammaire: accord du participe passé dans les cas difficiles (verbes de mesure au sens propre et figuré, pronominaux essentiels et occasionnels, verbes de perception suivis d'un infinitif, pronom « en »), « tout » adverbe, pluriel des noms composés en orthographe traditionnelle, subjonctif présent et imparfait des verbes irréguliers",
+  "Phonétique québécoise: affrication et ses contextes, relâchement des voyelles hautes, consonnes allongeantes, durée vocalique, analyse et comptage dans des listes de mots, transcription API",
+  "Culture et histoire: lois et commissions linguistiques du Québec et de l'Ontario avec leurs dates et responsables, Acadie, manifestes et œuvres marquantes de la littérature québécoise du XXe siècle avec leurs auteurs",
+  "Didactique et profession: les 13 compétences du référentiel québécois de 2020 dans leur ordre et avec leur numéro, NCLC, grandes hypothèses de l'acquisition des langues secondes et leurs auteurs, rétroaction corrective, histoire de l'immersion au Canada, fidélité et accord interjuges"
+ ],
+ "sections": [
+  {
+   "name": "Grammaire et orthographe",
+   "note": "Orthographe traditionnelle. Donne seulement la forme demandée.",
+   "questions": [
+    {
+     "id": 1,
+     "q": "Les cinq cents dollars que ce cours m'a ___ (coûter).",
+     "a": [
+      "coûté"
+     ]
+    },
+    {
+     "id": 2,
+     "q": "Les efforts que cette thèse m'a ___ (coûter).",
+     "a": [
+      "coûtés"
+     ]
+    },
+    {
+     "id": 3,
+     "q": "Elle s'est ___ (voir) refuser l'entrée par le gardien.",
+     "a": [
+      "vu"
+     ]
+    },
+    {
+     "id": 4,
+     "q": "Les droits qu'il s'est ___ (arroger) sont abusifs.",
+     "a": [
+      "arrogés"
+     ]
+    },
+    {
+     "id": 5,
+     "q": "Elles se sont ___ (plaire) à Québec dès leur arrivée.",
+     "a": [
+      "plu"
+     ]
+    },
+    {
+     "id": 6,
+     "q": "Des pommes, j'en ai ___ (manger) trois.",
+     "a": [
+      "mangé"
+     ]
+    },
+    {
+     "id": 7,
+     "q": "Elle est ___ (tout, adverbe) honteuse de son erreur.",
+     "a": [
+      "toute"
+     ]
+    },
+    {
+     "id": 8,
+     "q": "Les ___ (porte-parole, au pluriel) du syndicat ont refusé.",
+     "a": [
+      "porte-parole"
+     ]
+    },
+    {
+     "id": 9,
+     "q": "Il faut que nous ___ (acquérir, subjonctif présent) ce manuel.",
+     "a": [
+      "acquérions"
+     ]
+    },
+    {
+     "id": 10,
+     "q": "Je doutais qu'il ___ (falloir, subjonctif imparfait) partir.",
+     "a": [
+      "fallût"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Phonétique du français québécois",
+   "note": "Prononciation québécoise soignée.",
+   "mode": "contains",
+   "questions": [
+    {
+     "id": 11,
+     "q": "Combien de ces mots contiennent une affriquée? type, toux, duc, dé, tien, doute, lundi. Un nombre.",
+     "a": [
+      "4",
+      "quatre"
+     ]
+    },
+    {
+     "id": 12,
+     "q": "Combien de ces mots ont une voyelle haute relâchée brève? vide, vise, rude, ruse, coude, rouge, mille. Un nombre.",
+     "a": [
+      "4",
+      "quatre"
+     ]
+    },
+    {
+     "id": 13,
+     "q": "Quel mot contient à la fois une affriquée et une voyelle haute relâchée brève? A) tulipe B) dise C) tige D) doute. Une lettre.",
+     "a": [
+      "A"
+     ],
+     "letter": true
+    },
+    {
+     "id": 14,
+     "q": "« jupe » se prononce: A) [ʒyp] B) [ʒʊp] C) [ʒʏp] D) [ʒɪp]. Une lettre.",
+     "a": [
+      "C"
+     ],
+     "letter": true
+    },
+    {
+     "id": 15,
+     "q": "Quel groupe est celui des consonnes allongeantes? A) /p t k f/ B) /v z ʒ ʁ/ C) /l m n ɲ/ D) /s ʃ f k/. Une lettre.",
+     "a": [
+      "B"
+     ],
+     "letter": true
+    },
+    {
+     "id": 16,
+     "q": "Quelle paire se distingue surtout par la durée de la voyelle au Québec? A) faites / fête B) ses / ces C) pot / peau D) vin / vain. Une lettre.",
+     "a": [
+      "A"
+     ],
+     "letter": true
+    },
+    {
+     "id": 17,
+     "q": "L'affrication se produit devant: A) /i y j ɥ/ B) /i y u w/ C) /i e ɛ/ D) /y ø œ/. Une lettre.",
+     "a": [
+      "A"
+     ],
+     "letter": true
+    },
+    {
+     "id": 18,
+     "q": "« lundi » se prononce: A) [lœ̃di] B) [lœ̃d͡zi] C) [lœ̃d͡ʒi] D) [lyndi]. Une lettre.",
+     "a": [
+      "B"
+     ],
+     "letter": true
+    },
+    {
+     "id": 19,
+     "q": "Combien de consonnes affriquées y a-t-il dans « Tiens-tu? ». Un nombre.",
+     "a": [
+      "2",
+      "deux"
+     ]
+    },
+    {
+     "id": 20,
+     "q": "Combien de ces mots ont une voyelle haute relâchée brève? vie, ville, vite, vive, vif. Un nombre.",
+     "a": [
+      "3",
+      "trois"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Culture, histoire et sociolinguistique",
+   "note": "Réponse très courte: un nom, un nombre, une année ou une lettre.",
+   "mode": "contains",
+   "questions": [
+    {
+     "id": 21,
+     "q": "Quelle commission d'enquête québécoise (1968-1972) a étudié la situation du français?",
+     "a": [
+      "Gendron"
+     ]
+    },
+    {
+     "id": 22,
+     "q": "Quel ministre a présenté la Charte de la langue française?",
+     "a": [
+      "Laurin"
+     ]
+    },
+    {
+     "id": 23,
+     "q": "En quelle année la « loi 22 » a-t-elle été adoptée?",
+     "a": [
+      "1974"
+     ]
+    },
+    {
+     "id": 24,
+     "q": "En quelle année le projet de loi 96 a-t-il été adopté?",
+     "a": [
+      "2022"
+     ]
+    },
+    {
+     "id": 25,
+     "q": "Qui est l'auteur principal du manifeste « Refus global »?",
+     "a": [
+      "Borduas"
+     ]
+    },
+    {
+     "id": 26,
+     "q": "Qui a écrit le roman « Prochain épisode »?",
+     "a": [
+      "Aquin"
+     ]
+    },
+    {
+     "id": 27,
+     "q": "Qui a écrit « Menaud, maître-draveur »?",
+     "a": [
+      "Savard"
+     ]
+    },
+    {
+     "id": 28,
+     "q": "Quel règlement ontarien de 1912 a restreint l'enseignement en français? Son numéro.",
+     "a": [
+      "17"
+     ]
+    },
+    {
+     "id": 29,
+     "q": "Qui a écrit « L'Homme rapaillé »?",
+     "a": [
+      "Miron"
+     ]
+    },
+    {
+     "id": 30,
+     "q": "En quelle année la déportation des Acadiens a-t-elle commencé?",
+     "a": [
+      "1755"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Didactique, évaluation et profession",
+   "note": "Réponse très courte: un nom, un nombre, une année ou une lettre.",
+   "mode": "contains",
+   "questions": [
+    {
+     "id": 31,
+     "q": "Numéro de la compétence « Gérer le fonctionnement du groupe-classe » (référentiel québécois de 2020)?",
+     "a": [
+      "6",
+      "C6"
+     ]
+    },
+    {
+     "id": 32,
+     "q": "Numéro de la compétence « S'impliquer activement au sein de l'équipe-école »?",
+     "a": [
+      "9",
+      "C9"
+     ]
+    },
+    {
+     "id": 33,
+     "q": "Numéro de la compétence « Agir en accord avec les principes éthiques de la profession »?",
+     "a": [
+      "13",
+      "C13"
+     ]
+    },
+    {
+     "id": 34,
+     "q": "Combien de niveaux comptent les NCLC?",
+     "a": [
+      "12",
+      "douze"
+     ]
+    },
+    {
+     "id": 35,
+     "q": "Quel chercheur a proposé l'hypothèse de la prise de conscience (noticing hypothesis)?",
+     "a": [
+      "Schmidt"
+     ]
+    },
+    {
+     "id": 36,
+     "q": "Quel chercheur a proposé l'hypothèse du filtre affectif et de l'input compréhensible?",
+     "a": [
+      "Krashen"
+     ]
+    },
+    {
+     "id": 37,
+     "q": "Quel sociolinguiste a formulé la notion de compétence de communication (communicative competence)?",
+     "a": [
+      "Hymes"
+     ]
+    },
+    {
+     "id": 38,
+     "q": "Quel terme anglais désigne, chez Lyster et Ranta, la réaction immédiate de l'élève à la rétroaction?",
+     "a": [
+      "uptake"
+     ]
+    },
+    {
+     "id": 39,
+     "q": "Quel coefficient de Cohen mesure l'accord entre deux correcteurs en corrigeant l'effet du hasard?",
+     "a": [
+      "kappa"
+     ]
+    },
+    {
+     "id": 40,
+     "q": "En quelle année l'expérience d'immersion de Saint-Lambert a-t-elle commencé?",
+     "a": [
+      "1965"
+     ]
+    }
+   ]
+  }
+ ]
+}
