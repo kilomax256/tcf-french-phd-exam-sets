@@ -46,6 +46,11 @@ HEAD = {"lecture": "COMPRÉHENSION ÉCRITE: 40 questions, 60 minutes", "oral": "
         "ecrit": "EXPRESSION ÉCRITE: 2 sections, 60 minutes", "parole": "EXPRESSION ORALE: 2 sections, 15 minutes"}
 
 
+C2_EXAMS = {6}
+C2 = ("Niveau exigé: C2 pour TOUTES les questions, sans exception, même dans les documents courts. Remplace tout autre niveau indiqué. Langue dense, idiomatique et nuancée; implicite, ironie, concession, "
+      "registres et collocations rares. La réponse demande une inférence fine: aucun mot du bon choix ne permet de la repérer directement. Chaque faux choix correspond à une lecture trop rapide.\n")
+
+
 def read_json(text: str) -> dict:
     try:
         return json.loads(text[text.index("{"):text.rindex("}") + 1])
@@ -130,6 +135,8 @@ def write_block(exam: int, spec: tuple, ask, model: str, old: dict | None = None
              (first, '"justification":"..."' if fixed else '"bon":"...","faux":["...","...","..."]'))
     order = (f"Examen {exam}, {'compréhension orale (écris les transcriptions)' if part == 'oral' else 'compréhension écrite'}, questions {first} à {last}.\n{what}\nVarie les sujets. "
              f"Thèmes de cet examen: {THEMES.get(exam, 'vie quotidienne')}.\n")
+    if exam in C2_EXAMS:
+        order = re.sub(r" Niveaux [ABC]\d à [ABC]\d\.", "", order) + C2
     order = intro or order
     if fixed:
         order += "Les choix sont fixes: " + " ".join(f"{k}. {v}" for k, v in zip("ABCD", fixed)) + "\nRéponses imposées, à respecter: " + ", ".join(f"{n}={a}" for n, a in letters.items()) + "\n"
@@ -158,7 +165,7 @@ def write_block(exam: int, spec: tuple, ask, model: str, old: dict | None = None
 
 def write_tasks(exam: int, ask, model: str) -> dict:
     """Section wording follows the published task types. The Director only invents the documents."""
-    raw = ask(art("Directeur ou directrice d'examen, spécialiste du format TEF Canada.", "Invente les documents des épreuves d'expression.", ["Textes originaux.", "Sujets de la vie courante."]),
+    raw = ask(art("Directeur ou directrice d'examen, spécialiste du format TEF Canada.", "Invente les documents des épreuves d'expression.", ["Textes originaux.", "Sujets complexes qui permettent de montrer un niveau C2, avec nuances et arguments opposés." if exam in C2_EXAMS else "Sujets de la vie courante."]),
               f"Examen {exam}. Thèmes: {THEMES.get(exam, 'vie quotidienne')}. Réponds seulement en JSON avec quatre textes: "
               '{"debut_article":"titre et première phrase d\'un fait divers original, 25 à 45 mots","affirmation":"affirmation discutable lue dans un journal, 12 à 25 mots",'
               '"annonce_info":"annonce de 40 à 70 mots qui donne envie de téléphoner et laisse beaucoup de questions","annonce_ami":"annonce de 40 à 70 mots pour une activité à proposer à un ami"}', model)
@@ -217,16 +224,24 @@ SCALE_TEXT = ("Tu es un correcteur ou une correctrice de français, exigeant et 
               "Pénalise un texte sous le minimum de mots demandé. Cite une faute ou une faiblesse réelle par copie.")
 
 
-def judge(text: str, scripts: dict, ask, model: str, criteria: list = CRITERIA, scale: str = SCALE_TEXT, order: int = 0) -> dict:
-    """One examiner marks the anonymous scripts against the same scale, 0 to 20 for each of five criteria. order changes who comes first."""
+LEVELS = ("B1", "B2", "C1", "C2")
+LEVEL = ("\nAjoute à chaque copie \"niveau\": \"B1\", \"B2\", \"C1\" ou \"C2\", le niveau CECR que montre son français, jugé seul et sans comparer les copies. C2: maîtrise grammaticale constante, "
+         "grande précision, nuances fines, expressions idiomatiques et connotations maîtrisées, discours fluide et bien construit. Dans le doute entre deux niveaux, donne le plus bas.")
+
+
+def judge(text: str, scripts: dict, ask, model: str, criteria: list = CRITERIA, scale: str = SCALE_TEXT, order: int = 0, level: bool = False) -> dict:
+    """One examiner marks the anonymous scripts against the same scale, 0 to 20 for each of five criteria. order changes who comes first.
+    level=True also asks for the CEFR level the French of each script shows."""
     names = {f"Copie {i + 1}": who for i, who in enumerate(random.Random(f"{text}{order or ''}").sample(sorted(scripts), len(scripts)))}
     body = "\n\n".join(f"##### {n} (nombre de mots: {', '.join(str(words(x)) for x in scripts[who])})\n\n" + "\n\n".join(scripts[who]) for n, who in names.items())
     raw = ask(scale, f"{text}\n\n=====\n{body}\n\nNote chaque copie de 0 à 20 pour: {', '.join(criteria)}. Réponds seulement en JSON: "
-              '{"Copie 1":{"notes":[0,0,0,0,0],"faiblesse":"..."}, ...}', model)
+              '{"Copie 1":{"notes":[0,0,0,0,0],"faiblesse":"..."}, ...}' + (LEVEL if level else ""), model)
     got = read_json(raw)
     if set(got) != set(names) or any(len(g["notes"]) != 5 or not all(0 <= float(x) <= 20 for x in g["notes"]) for g in got.values()):
         raise AcademyError("the examiner's marks were incomplete")
-    return {names[n]: {"percent": sum(map(float, g["notes"])), "notes": g["notes"], "weakness": g["faiblesse"]} for n, g in got.items()}
+    if level and any(g.get("niveau") not in LEVELS for g in got.values()):
+        raise AcademyError("the examiner gave no CEFR level")
+    return {names[n]: {"percent": sum(map(float, g["notes"])), "notes": g["notes"], "weakness": g["faiblesse"], **({"level": g["niveau"]} if level else {})} for n, g in got.items()}
 
 
 def run_jobs(jobs: dict, store: dict, save, workers: int) -> int:

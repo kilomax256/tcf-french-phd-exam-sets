@@ -440,8 +440,12 @@ class Leadership(unittest.TestCase):
         import leadership as le
         good = {"lecture": 100, "oral": 100, "ecrit": 80, "parole": 80}
         rows = le.rank_directors({"T1": {"TEF": good, "TCF": good}, "T2": {"TEF": {**good, "ecrit": 90}, "TCF": good},
-                                  "T3": {"TEF": {**good, "lecture": 90, "ecrit": 100, "parole": 100}, "TCF": good}})
-        self.assertEqual([r["id"] for r in rows], ["T2", "T1", "T3"])
+                                  "T3": {"TEF": {**good, "lecture": 90, "ecrit": 100, "parole": 100}, "TCF": good}, "T4": {"TEF": {**good, "ecrit": 100}, "TCF": good}},
+                                 {"T1": True, "T2": True, "T3": True, "T4": False})
+        self.assertEqual([r["id"] for r in rows], ["T2", "T1", "T3", "T4"])
+        self.assertEqual([r["eligible"] for r in rows], [True, True, False, False])
+        self.assertTrue(le.shows_c2(["C2"] * 3 + ["C1"]))
+        self.assertFalse(le.shows_c2(["C2", "C2", "C1", "C1"]))
 
     def test_shortlist_posts_and_staff(self):
         import leadership as le
@@ -450,12 +454,13 @@ class Leadership(unittest.TestCase):
         picked = le.shortlist(scores)
         chosen = [c for who in picked.values() for c in who]
         self.assertEqual((len(chosen), len(set(chosen))), (24, 24))
-        posts = le.fill(picked, scores, {c: 95 for c in chosen})
+        posts = le.fill(picked, scores, {c: 95 for c in chosen}, {c: True for c in chosen})
         self.assertTrue(all(p["hod"] != p["deputy"] or p["hod"] is None for p in posts.values()))
         teams = le.staff(scores, posts, set())
         held = {p[k] for p in posts.values() for k in ("hod", "deputy") if p[k]}
         self.assertEqual({c for t in teams.values() for c in t} | held, set(scores))
-        self.assertIsNone(le.fill(picked, scores, {c: 0 for c in chosen})["D1"]["hod"])
+        self.assertIsNone(le.fill(picked, scores, {c: 0 for c in chosen}, {c: True for c in chosen})["D1"]["hod"])
+        self.assertIsNone(le.fill(picked, scores, {c: 95 for c in chosen}, {c: False for c in chosen})["D1"]["hod"])
 
     def test_org_rules(self):
         import leadership as le

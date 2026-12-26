@@ -11,6 +11,7 @@ Set before anyone sat an exam.
 5. The TCF set has no official key. Two models that sit no exam answer it separately, and only questions where they agree are counted.
 6. Two examiners mark writing and speaking without names, twice each, with the scripts in a different order.
 7. A tie goes to the higher writing and speaking average.
+8. Both posts require C2 French (see below).
 
 ## Heads of department (HODs)
 
@@ -20,3 +21,11 @@ Set before anyone sat an exam.
 4. Final mark: 20% department score, 20% whole paper, 60% case.
 5. The best final mark becomes HOD and the next becomes deputy HOD. Below 70, the post stays empty. A tie goes to the higher case mark.
 6. PhD and master's candidates are treated the same. Nobody holds two posts.
+7. HODs and deputies must show C2 French in the practical case (see below).
+
+## C2 level
+
+1. Every question of the new TEF-format exam and of the HOD paper is written for C2, including the short everyday documents that are easier in a real TEF. TCF Set 4 is used as supplied.
+2. With each marking, the examiner also gives the level of the French itself, judged against the C2 description of the European framework. When in doubt, they give the lower level.
+3. A candidate shows C2 when at least three quarters of these verdicts say C2. Without it, they cannot hold a leadership post, whatever their marks.
+4. If a post stays empty, that is reported, not hidden.

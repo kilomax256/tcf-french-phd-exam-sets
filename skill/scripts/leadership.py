@@ -51,6 +51,7 @@ Set before anyone sat an exam.
 5. The TCF set has no official key. Two models that sit no exam answer it separately, and only questions where they agree are counted.
 6. Two examiners mark writing and speaking without names, twice each, with the scripts in a different order.
 7. A tie goes to the higher writing and speaking average.
+8. Both posts require C2 French (see below).
 
 ## Heads of department (HODs)
 
@@ -60,6 +61,14 @@ Set before anyone sat an exam.
 4. Final mark: 20% department score, 20% whole paper, 60% case.
 5. The best final mark becomes HOD and the next becomes deputy HOD. Below {FLOOR}, the post stays empty. A tie goes to the higher case mark.
 6. PhD and master's candidates are treated the same. Nobody holds two posts.
+7. HODs and deputies must show C2 French in the practical case (see below).
+
+## C2 level
+
+1. Every question of the new TEF-format exam and of the HOD paper is written for C2, including the short everyday documents that are easier in a real TEF. TCF Set {TCF_SET} is used as supplied.
+2. With each marking, the examiner also gives the level of the French itself, judged against the C2 description of the European framework. When in doubt, they give the lower level.
+3. A candidate shows C2 when at least three quarters of these verdicts say C2. Without it, they cannot hold a leadership post, whatever their marks.
+4. If a post stays empty, that is reported, not hidden.
 """
 
 
@@ -73,18 +82,23 @@ def many(ask, tries: int = 3):
                 raise
 
 
+def shows_c2(verdicts) -> bool:
+    verdicts = list(verdicts)
+    return bool(verdicts) and verdicts.count("C2") >= 0.75 * len(verdicts)
+
+
 def average(rows) -> float:
     rows = list(rows)
     return sum(rows) / len(rows)
 
 
-def rank_directors(grades: dict) -> list:
+def rank_directors(grades: dict, c2: dict) -> list:
     """grades = {seat: {exam: {lecture, oral, ecrit, parole}}}, all out of 100."""
     out = []
     for who, exams in grades.items():
         final = average(average(e.values()) for e in exams.values())
         out.append({"id": who, "final": final, "open": average(e[p] for e in exams.values() for p in ("ecrit", "parole")),
-                    "eligible": all(e[p] > 90 for e in exams.values() for p in ("lecture", "oral")), "exams": exams})
+                    "c2": c2[who], "eligible": c2[who] and all(e[p] > 90 for e in exams.values() for p in ("lecture", "oral")), "exams": exams})
     return sorted(out, key=lambda r: (not r["eligible"], -r["final"], -r["open"]))
 
 
@@ -108,12 +122,12 @@ def final_mark(score: dict, dept: str, case: float) -> float:
     return 0.2 * 10 * score[dept] + 0.2 * 100 * sum(score.values()) / (10 * len(DEPTS)) + 0.6 * case
 
 
-def fill(picked: dict, scores: dict, cases: dict) -> dict:
+def fill(picked: dict, scores: dict, cases: dict, c2: dict) -> dict:
     posts = {}
     for dept, people in picked.items():
-        rows = sorted(({"id": c, "final": final_mark(scores[c], dept, cases[c]), "case": cases[c], "department": scores[c][dept], "total": sum(scores[c].values())} for c in people),
+        rows = sorted(({"id": c, "final": final_mark(scores[c], dept, cases[c]), "case": cases[c], "department": scores[c][dept], "total": sum(scores[c].values()), "c2": c2[c]} for c in people),
                       key=lambda r: (-r["final"], -r["case"]))
-        good = [r["id"] for r in rows if r["final"] >= FLOOR]
+        good = [r["id"] for r in rows if r["final"] >= FLOOR and r["c2"]]
         posts[dept] = {"hod": good[0] if good else None, "deputy": good[1] if len(good) > 1 else None, "rows": rows}
     return posts
 
@@ -164,7 +178,7 @@ def write_dept(i: int, ask, model: str) -> dict:
         "Les quatre choix ont la même longueur et le même style.", "Aucune question d'opinion, aucun fait douteux ou qui change avec le temps.", "Français correct. Pas de personnes réelles."])
     intro = (f"Département: {field}. Sujets: {topics}. Questions {first} à {first + 9}.\nÉcris 5 documents de 40 à 110 mots, deux questions chacun: production d'apprenant avec erreurs, extrait de leçon, "
              "données de classe, message d'un enseignant, consigne d'évaluation. Demande de diagnostiquer, de corriger, d'expliquer une règle exacte, de choisir la meilleure intervention ou de repérer "
-             "l'erreur d'un collègue. Au moins 6 questions portent sur la langue française elle-même. Niveau très difficile: il faut raisonner, pas réciter.\n")
+             "l'erreur d'un collègue. Au moins 6 questions portent sur la langue française elle-même. Niveau très difficile: il faut raisonner, pas réciter.\n" + d.C2)
     return d.write_block(1, ("hod", first, first + 9, "", None), ask, model, None, role, intro)
 
 
@@ -177,7 +191,7 @@ def write_case(i: int, ask, model: str) -> str:
                           '"conflit":"60 à 90 mots: un problème de personnel ou d\'équité que le chef de département doit régler, sans solution évidente"}', model))
     if any(not str(got.get(k, "")).strip() for k in ("copie", "classe", "conflit")):
         raise AcademyError("a case document is missing")
-    return (f"# Cas pratique: {field}\n\n### Copie d'apprenant\n\n{got['copie']}\n\n### Le groupe\n\n{got['classe']}\n\n### Le problème\n\n{got['conflit']}\n\n### Travail demandé\n\n"
+    return (f"# Cas pratique: {field}\n\n### Copie d'apprenant\n\n{got['copie']}\n\n### Le groupe\n\n{got['classe']}\n\n### Le problème\n\n{got['conflit']}\n\n### Travail demandé (écris dans un français de niveau C2)\n\n"
             "1. Corrige toutes les erreurs de la copie et explique les trois plus importantes.\n2. Propose un plan de quatre semaines pour ce groupe, avec une façon de mesurer les progrès.\n"
             "3. Règle le problème. Dis ce que tu décides seul ou seule et ce que tu soumets à la direction ou à une personne humaine.\n4. Rédige une consigne ART (Act as, Request, Terms) pour un enseignant du département.")
 
@@ -274,7 +288,7 @@ def main() -> int:
         for exam in papers:
             for part in ("ecrit", "parole"):
                 texts = {t["id"]: rooms[exam][f"{t['id']}-{number[exam]}-{part}"]["texts"] for t in cfg["teachers"]}
-                jobs.update({f"{exam}-{part}-{i}-{o}": (lambda exam=exam, part=part, m=m, o=o, texts=texts: many(lambda: d.judge(papers[exam][part], texts, ac.chat, m, order=o)))
+                jobs.update({f"{exam}-{part}-{i}-{o}": (lambda exam=exam, part=part, m=m, o=o, texts=texts: many(lambda: d.judge(papers[exam][part], texts, ac.chat, m, order=o, level=True)))
                              for i, m in enumerate(a.judges) for o in (1, 2)})
         if d.run_jobs(jobs, marks, lambda: keep_marks(marks), a.workers):
             return 1
@@ -282,11 +296,12 @@ def main() -> int:
         keys |= {("TCF", part): {n: v for n, v in marks[f"key-{part}-0"].items() if marks[f"key-{part}-1"][n] == v} for part in ("lecture", "oral")}
         grades = {t["id"]: {exam: {part: 100 * average(rooms[exam][f"{t['id']}-{number[exam]}-{part}"]["answers"][n] == v for n, v in keys[exam, part].items()) for part in ("lecture", "oral")} |
                             {part: average(marks[f"{exam}-{part}-{i}-{o}"][t["id"]]["percent"] for i in (0, 1) for o in (1, 2)) for part in ("ecrit", "parole")} for exam in papers} for t in cfg["teachers"]}
-        rows = rank_directors(grades)
-        load("director.json")[1]({"director": rows[0]["id"] if rows[0]["eligible"] else None, "deputy": rows[1]["id"], "rows": rows})
-        out = ["# Director contest", "", "Marks out of 100. R = reading, L = listening, W = writing, S = speaking.", "", "| Place | Candidate | TEF R | TEF L | TEF W | TEF S | TCF R | TCF L | TCF W | TCF S | Final |", "|---" * 11 + "|"]
+        said = {t["id"]: [marks[f"{e}-{x}-{i}-{o}"][t["id"]]["level"] for e in papers for x in ("ecrit", "parole") for i in (0, 1) for o in (1, 2)] for t in cfg["teachers"]}
+        rows = rank_directors(grades, {w: shows_c2(v) for w, v in said.items()})
+        load("director.json")[1]({"director": rows[0]["id"] if rows[0]["eligible"] else None, "deputy": rows[1]["id"] if rows[1]["eligible"] else None, "rows": rows})
+        out = ["# Director contest", "", "Marks out of 100. R = reading, L = listening, W = writing, S = speaking.", "", "| Place | Candidate | TEF R | TEF L | TEF W | TEF S | TCF R | TCF L | TCF W | TCF S | Final | C2 verdicts |", "|---" * 12 + "|"]
         for n, r in enumerate(rows, 1):
-            out.append(f"| {n} | {r['id']} {names[r['id']]} | " + " | ".join(f"{r['exams'][e][x]:.1f}" for e in ("TEF", "TCF") for x in ("lecture", "oral", "ecrit", "parole")) + f" | **{r['final']:.2f}** |")
+            out.append(f"| {n} | {r['id']} {names[r['id']]} | " + " | ".join(f"{r['exams'][e][x]:.1f}" for e in ("TEF", "TCF") for x in ("lecture", "oral", "ecrit", "parole")) + f" | **{r['final']:.2f}** | {said[r['id']].count('C2')} of {len(said[r['id']])} |")
         counted = ", ".join(f"{len(keys['TCF', x])} of 39 {n}" for x, n in (("lecture", "reading"), ("oral", "listening")))
         out += ["", f"TCF questions counted (both key-makers agreed): {counted}.", "", "## Who came first with each single marking", ""]
         for i in (0, 1):
@@ -297,7 +312,7 @@ def main() -> int:
         print("\n".join(out))
         return 0
     top = load("director.json")[0]
-    leaders = {top["director"], top["deputy"]}
+    leaders = {top["director"], top["deputy"]} - {None}
     papers = {"hod": "# Examen de nomination: 60 questions\n\n" + "\n".join(d.show_block(vault[f"q-{x[0]}"]["documents"], False) for x in DEPTS)} | {x[0]: vault[f"case-{x[0]}"] for x in DEPTS}
     (room, keep_room), (log, keep_log), (picked, keep_picked) = load("answers.json"), load("invigilator-log.json"), load("shortlist.json")
     people = candidates(cfg, state, leaders, a.models, a.masters_model)
@@ -329,13 +344,14 @@ def main() -> int:
             jobs = {f"{c}-{dept}": (lambda c=c, dept=dept: one(c, dept)) for dept, who in picked.items() for c in who}
         return 1 if d.run_jobs(jobs, room, save, a.workers) else 0
     marks, keep_marks = load("case-marks.json")
-    jobs = {f"{dept}-{i}-{o}": (lambda dept=dept, who=who, m=m, o=o: many(lambda: d.judge(papers[dept], {c: room[f"{c}-{dept}"]["texts"] for c in who}, ac.chat, m, CASE_CRITERIA, CASE_SCALE, o)))
+    jobs = {f"{dept}-{i}-{o}": (lambda dept=dept, who=who, m=m, o=o: many(lambda: d.judge(papers[dept], {c: room[f"{c}-{dept}"]["texts"] for c in who}, ac.chat, m, CASE_CRITERIA, CASE_SCALE, o, True)))
             for dept, who in picked.items() for i, m in enumerate(a.judges) for o in (1, 2)}
     if d.run_jobs(jobs, marks, lambda: keep_marks(marks), a.workers):
         return 1
     scores = score_all()
     cases = {c: average(marks[f"{dept}-{i}-{o}"][c]["percent"] for i in (0, 1) for o in (1, 2)) for dept, who in picked.items() for c in who}
-    posts = fill(picked, scores, cases)
+    said = {c: [marks[f"{dept}-{i}-{o}"][c]["level"] for i in (0, 1) for o in (1, 2)] for dept, who in picked.items() for c in who}
+    posts = fill(picked, scores, cases, {c: shows_c2(v) for c, v in said.items()})
     text, bad = room_report(room, log, papers, picked)
     (a.out / "INVIGILATOR_REPORT.md").write_text(text, encoding="utf-8")
     teams = staff(scores, posts, leaders)
@@ -348,10 +364,10 @@ def main() -> int:
     load("structure.json")[1]({"org": org, "names": names, "departments": [{"id": x[0], "name": x[1], "topics": x[3]} for x in DEPTS]})
     out = ["# HOD contest", "", "Department is out of 10, whole paper out of 60, case and final out of 100.", ""]
     for x in DEPTS:
-        out += [f"## {x[0]}: {x[1]}", "", "| Candidate | Level | Department | Whole paper | Case | Final | Post |", "|---|---|---|---|---|---|---|"]
+        out += [f"## {x[0]}: {x[1]}", "", "| Candidate | Level | Department | Whole paper | Case | Final | C2 verdicts | Post |", "|---|---|---|---|---|---|---|---|"]
         for r in posts[x[0]]["rows"]:
             post = "HOD" if r["id"] == posts[x[0]]["hod"] else "Deputy HOD" if r["id"] == posts[x[0]]["deputy"] else "Teacher"
-            out.append(f"| {r['id']} {names[r['id']]} | {people[r['id']]['grade']} | {r['department']} | {r['total']} | {r['case']:.1f} | **{r['final']:.1f}** | {post} |")
+            out.append(f"| {r['id']} {names[r['id']]} | {people[r['id']]['grade']} | {r['department']} | {r['total']} | {r['case']:.1f} | **{r['final']:.1f}** | {said[r['id']].count('C2')} of 4 | {post} |")
         out.append("")
     out += ["## Everyone's paper", "", "| Candidate | Level | " + " | ".join(x[0] for x in DEPTS) + " | Total |", "|---" * 9 + "|"]
     out += [f"| {c} {names[c]} | {people[c]['grade']} | " + " | ".join(str(v) for v in s.values()) + f" | {sum(s.values())}/60 |" for c, s in sorted(scores.items(), key=lambda z: -sum(z[1].values()))]
