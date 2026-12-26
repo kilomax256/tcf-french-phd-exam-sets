@@ -41,7 +41,7 @@ BLOCKS = [
     ("oral", 31, 40, "10 documents audio divers (brève, déclaration, extrait d'opinion, conférence, publicité), 70 à 130 mots, une question chacun. Niveaux B2 à C2.", None),
 ]
 THEMES = {1: "logement, santé publique, bibliothèques, vélo en ville", 2: "travail, formation des adultes, alimentation, musées", 3: "transports, énergie, sport amateur, langues",
-          4: "commerce local, technologies, voyages, bénévolat", 5: "environnement, école, vieillissement, patrimoine"}
+          4: "commerce local, technologies, voyages, bénévolat", 5: "environnement, école, vieillissement, patrimoine", 6: "colocation, services publics, cinéma, agriculture urbaine"}
 HEAD = {"lecture": "COMPRÉHENSION ÉCRITE: 40 questions, 60 minutes", "oral": "COMPRÉHENSION ORALE: 40 questions, 40 minutes (chaque document s'écoute une fois; voici les transcriptions)",
         "ecrit": "EXPRESSION ÉCRITE: 2 sections, 60 minutes", "parole": "EXPRESSION ORALE: 2 sections, 15 minutes"}
 
@@ -116,12 +116,13 @@ def as_written(block: dict, fixed) -> str:
     return json.dumps({"documents": docs}, ensure_ascii=False)
 
 
-def write_block(exam: int, spec: tuple, ask, model: str, old: dict | None = None) -> dict:
+def write_block(exam: int, spec: tuple, ask, model: str, old: dict | None = None, role: str = "", intro: str = "") -> dict:
+    """role and intro replace the TEF wording when another exam uses the same checks."""
     part, first, last, what, fixed = spec
     rng = random.Random(f"tef-{exam}-{part}-{first}")
     letters = {n: rng.choice("ABCD") for n in range(first, last + 1)}
     free = {n for n in letters if rng.random() < 0.25}
-    role = art("Directeur ou directrice d'examen, spécialiste du format TEF Canada.", "Écris des documents et des questions entièrement originaux.", [
+    role = role or art("Directeur ou directrice d'examen, spécialiste du format TEF Canada.", "Écris des documents et des questions entièrement originaux.", [
         "Ne reprends aucun texte ni aucune question d'un vrai test ou d'un livre.", "Une seule réponse est défendable, et le document la prouve.",
         "Les faux choix sont plausibles, de même longueur et de même style que le bon.", "La bonne réponse reformule le document au lieu de le copier.",
         "Pas de noms de personnes réelles. Français correct et naturel."])
@@ -129,6 +130,7 @@ def write_block(exam: int, spec: tuple, ask, model: str, old: dict | None = None
              (first, '"justification":"..."' if fixed else '"bon":"...","faux":["...","...","..."]'))
     order = (f"Examen {exam}, {'compréhension orale (écris les transcriptions)' if part == 'oral' else 'compréhension écrite'}, questions {first} à {last}.\n{what}\nVarie les sujets. "
              f"Thèmes de cet examen: {THEMES.get(exam, 'vie quotidienne')}.\n")
+    order = intro or order
     if fixed:
         order += "Les choix sont fixes: " + " ".join(f"{k}. {v}" for k, v in zip("ABCD", fixed)) + "\nRéponses imposées, à respecter: " + ", ".join(f"{n}={a}" for n, a in letters.items()) + "\n"
     order += f"Réponds seulement en JSON valide, sous cette forme:\n{shape}"
@@ -211,12 +213,15 @@ def sit(t: dict, text: str, part: str, ask) -> dict:
 CRITERIA = ["consigne et contenu", "organisation et cohérence", "vocabulaire", "grammaire et orthographe", "aisance et registre"]
 
 
-def judge(text: str, scripts: dict, ask, model: str) -> dict:
-    """One examiner marks six anonymous scripts against the same scale, 0 to 20 for each criterion."""
-    names = {f"Copie {i + 1}": who for i, who in enumerate(random.Random(text).sample(sorted(scripts), len(scripts)))}
+SCALE_TEXT = ("Tu es un correcteur ou une correctrice de français, exigeant et juste. Les copies sont anonymes. Utilise toute l'échelle: 10 = B1, 13 = B2, 16 = C1, 19 ou 20 = C2 sans faute relevée. "
+              "Pénalise un texte sous le minimum de mots demandé. Cite une faute ou une faiblesse réelle par copie.")
+
+
+def judge(text: str, scripts: dict, ask, model: str, criteria: list = CRITERIA, scale: str = SCALE_TEXT, order: int = 0) -> dict:
+    """One examiner marks the anonymous scripts against the same scale, 0 to 20 for each of five criteria. order changes who comes first."""
+    names = {f"Copie {i + 1}": who for i, who in enumerate(random.Random(f"{text}{order or ''}").sample(sorted(scripts), len(scripts)))}
     body = "\n\n".join(f"##### {n} (nombre de mots: {', '.join(str(words(x)) for x in scripts[who])})\n\n" + "\n\n".join(scripts[who]) for n, who in names.items())
-    raw = ask("Tu es un correcteur ou une correctrice de français, exigeant et juste. Les copies sont anonymes. Utilise toute l'échelle: 10 = B1, 13 = B2, 16 = C1, 19 ou 20 = C2 sans faute relevée. "
-              "Pénalise un texte sous le minimum de mots demandé. Cite une faute ou une faiblesse réelle par copie.", f"{text}\n\n=====\n{body}\n\nNote chaque copie de 0 à 20 pour: {', '.join(CRITERIA)}. Réponds seulement en JSON: "
+    raw = ask(scale, f"{text}\n\n=====\n{body}\n\nNote chaque copie de 0 à 20 pour: {', '.join(criteria)}. Réponds seulement en JSON: "
               '{"Copie 1":{"notes":[0,0,0,0,0],"faiblesse":"..."}, ...}', model)
     got = read_json(raw)
     if set(got) != set(names) or any(len(g["notes"]) != 5 or not all(0 <= float(x) <= 20 for x in g["notes"]) for g in got.values()):

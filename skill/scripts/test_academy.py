@@ -435,5 +435,37 @@ class AcademyTest(unittest.TestCase):
             self.assertEqual(run("status"), 1)
 
 
+class Leadership(unittest.TestCase):
+    def test_director_is_best_eligible_grade(self):
+        import leadership as le
+        good = {"lecture": 100, "oral": 100, "ecrit": 80, "parole": 80}
+        rows = le.rank_directors({"T1": {"TEF": good, "TCF": good}, "T2": {"TEF": {**good, "ecrit": 90}, "TCF": good},
+                                  "T3": {"TEF": {**good, "lecture": 90, "ecrit": 100, "parole": 100}, "TCF": good}})
+        self.assertEqual([r["id"] for r in rows], ["T2", "T1", "T3"])
+
+    def test_shortlist_posts_and_staff(self):
+        import leadership as le
+        ids = [x[0] for x in le.DEPTS]
+        scores = {f"M{n:03}": {x: (n * (k + 3)) % 11 for k, x in enumerate(ids)} for n in range(64)}
+        picked = le.shortlist(scores)
+        chosen = [c for who in picked.values() for c in who]
+        self.assertEqual((len(chosen), len(set(chosen))), (24, 24))
+        posts = le.fill(picked, scores, {c: 95 for c in chosen})
+        self.assertTrue(all(p["hod"] != p["deputy"] or p["hod"] is None for p in posts.values()))
+        teams = le.staff(scores, posts, set())
+        held = {p[k] for p in posts.values() for k in ("hod", "deputy") if p[k]}
+        self.assertEqual({c for t in teams.values() for c in t} | held, set(scores))
+        self.assertIsNone(le.fill(picked, scores, {c: 0 for c in chosen})["D1"]["hod"])
+
+    def test_org_rules(self):
+        import leadership as le
+        org = [{"post": "Owner", "holder": "me", "boss": None}] + [{"post": p, "holder": None, "boss": "Owner"} for p in ("Exam Office", "Chief Invigilator", "Auditor")]
+        org += [{"post": "Director", "holder": "T1", "boss": "Owner"}, {"post": "HOD D1", "holder": "T2", "boss": "Director"}]
+        self.assertEqual(le.org_problems(org), [])
+        self.assertTrue(le.org_problems(org + [{"post": "HOD D2", "holder": "T1", "boss": "Director"}]))
+        self.assertTrue(le.org_problems([{**p, "boss": "HOD D1"} if p["post"] == "Director" else p for p in org]))
+        self.assertTrue(le.org_problems([{**p, "boss": "Director"} if p["post"] == "Auditor" else p for p in org]))
+
+
 if __name__ == "__main__":
     unittest.main()
