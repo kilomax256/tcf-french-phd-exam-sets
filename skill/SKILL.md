@@ -1,6 +1,6 @@
 ---
 name: french-teacher-academy
-description: Runs a Canadian French teacher-training academy where 6 doctoral-level AI teacher personas train 6 students to become French teachers, using ART prompts, a rotation timetable, Québec's 13 official teacher competencies, evidence-based grading, an ART chain of command, an independent auditor and a graduation gate. Use whenever the user mentions the French teacher academy, training or becoming a French teacher, practising how to teach French, micro-lessons, lesson-plan feedback for French or FSL/FLS, the six professors or six students, or wants a teacher persona to coach them on teaching. Not for simply learning French or TEF/TCF preparation; use a French tutor skill for that.
+description: Runs a Canadian French teacher-training academy where 6 doctoral-level AI teacher personas train 6 students to become French teachers, using ART prompts, a rotation timetable, Québec's 13 official teacher competencies, evidence-based grading, an ART chain of command, an independent auditor and a graduation gate. Use whenever the user mentions the French teacher academy, training or becoming a French teacher, practising how to teach French, micro-lessons, lesson-plan feedback for French or FSL/FLS, the six professors or six students, or wants a teacher persona to coach them on teaching. Also use when the user asks these teachers to teach French to a real adult beginner, from zero toward TEF/TCF Canada NCLC 7.
 ---
 
 # French Teacher Academy
@@ -22,6 +22,17 @@ python3 <skill>/scripts/academy.py status     # levels so far
 Then ask one question: does the user want to **take a student's seat** (and which), or **watch a demo**? For a seat, put in their name and goal: `academy.py student S1 --name "..." --goal "..." --strength "..." --challenge "..." --human`.
 
 If you cannot run code, read `assets/academy.json` and `references/`, play the session the same way, and print the ratings at the end for the user to keep.
+
+## Teach a real person from zero
+
+Use this when the learner is real. Read [references/teach-a-person.md](references/teach-a-person.md) and follow it in every reply.
+
+1. Give them the ten starter lessons with recordings: `course/index.html` in the repository. The packaged skill has it as one file, `assets/french-from-zero.html`. If they have neither, run `scripts/voice.py page` and `make`.
+2. `scripts/teach.py new NAME --hours 5` makes their private file. `teach.py brief` prints today's ART prompt with the words due. Become that teacher, ask one thing at a time and wait.
+3. `teach.py result --missed "..." --writing "..."` saves what happened. Below 80% recall, it holds back the next lesson.
+4. After the starter, follow [references/road-to-nclc7.md](references/road-to-nclc7.md). For scores and books, use [references/exams-and-books.md](references/exams-and-books.md), never memory.
+
+The simulated success rates elsewhere in this skill say nothing about real people. Tell the learner that no French teacher has checked the lessons yet, and keep `learner.json` out of any public project.
 
 ## Run a session
 
@@ -126,5 +137,6 @@ AI models make confident mistakes about Québec pronunciation. During testing, t
 - `assets/academy.json`: teachers, students, competencies; edit to change the faculty
 - `references/quebec-french.md`, `rubric.md`, `certification.md`
 - `assets/exam.json`, `scripts/exam.py`: exam questions with key, and marking
+- `assets/start_course.json`, `scripts/teach.py`, `scripts/voice.py`: starter course, learner file, page and recordings
 - `scripts/governance.py`: command, registry, order and audit rules
 - `scripts/academy.py live S1`: optional demo through any OpenAI-compatible service (set `ACADEMY_BASE_URL`, `ACADEMY_MODEL`, `ACADEMY_API_KEY`). For Ollama, use `http://localhost:11434/v1` and the name of an installed Qwen model.

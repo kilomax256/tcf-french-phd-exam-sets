@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>French from zero</title>
+<meta name="claude:search" content="A ten-lesson starter course in French for English-speaking adults, with recordings to play, a dialogue, one sound, one pattern and a writing task in each lesson. The learner types earlier words from memory, and missed words come back sooner. Blue and white, like a French street sign. Also called a beginner French course or spaced review app.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1226);--ink:light-dark(#101a33,#eef2ff);--soft:light-dark(#e6edff,#18244a);--line:light-dark(#b9c7ee,#34457d);--sign:#0a3a9b;--go:light-dark(#c8102e,#ff7b8b);--mute:light-dark(#4a5676,#b3bfe0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Overpass,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+.band{padding:28px max(5vw,16px)}.in{max-width:1080px;margin:auto}
+header{background:var(--sign);color:#fff}
+header p{margin:0;max-width:60ch}
+.plate{border:4px solid #fff;border-radius:14px;outline:8px solid #1d7a4c;margin:8px 8px 26px;padding:clamp(20px,5vw,48px) 20px;text-align:center}
+h1{font-size:clamp(34px,7vw,52px);line-height:1.05;margin:0 0 8px;font-weight:800;text-wrap:balance}
+.plate p{margin:auto}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+button{font:600 16px/1.2 Overpass,"Segoe UI",Arial,sans-serif;min-height:44px;padding:10px 16px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button:focus-visible,textarea:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #ffb400;outline-offset:2px}
+button.main{background:var(--sign);border-color:var(--sign);color:#fff}
+nav button{width:52px;padding:0;border-color:#8fb0ff;background:transparent;color:#fff}
+nav button.done{background:#1d7a4c;border-color:#1d7a4c}nav button[aria-current=true]{background:#fff;color:#0a3a9b;border-color:#fff}
+h2{font-size:26px;line-height:1.15;margin:0 0 10px}section{padding-block:26px;border-top:2px solid var(--line)}section:first-child{border:0}
+.words{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px;padding:0;margin:14px 0;list-style:none}
+.words li,.line{display:flex;gap:12px;align-items:center;background:var(--soft);border-radius:12px;padding:10px 12px}
+.line{margin:8px 0;max-width:760px}.line.b{margin-left:clamp(0px,6vw,60px)}
+.fr{font-weight:800;font-size:19px;display:block}.en{color:var(--mute);display:block}.hide .en{visibility:hidden}
+.play{flex:none;width:48px;height:48px;padding:0;border-radius:50%;background:var(--sign);border-color:var(--sign);display:grid;place-items:center}
+.play svg{width:18px;fill:#fff}.slow{flex:none;margin-left:auto;padding:8px 10px;font-size:14px}
+textarea,input{width:100%;font:18px/1.5 Overpass,"Segoe UI",Arial,sans-serif;padding:12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0;align-items:center}
+.ask{font-size:28px;font-weight:800;line-height:1.2;margin:6px 0 12px}
+.msg{min-height:28px;font-weight:600}.bad{color:var(--go)}small,.note{color:var(--mute);font-size:15px}p{max-width:68ch}
+a{color:inherit}footer{background:var(--soft)}[hidden]{display:none!important}
+</style></head><body>
+<header class="band"><div class="in"><div class="plate"><h1 id="title">French from zero</h1><p id="goal"></p></div>
+<p id="status"></p><nav id="nav" aria-label="Lessons"></nav></div></header>
+<main class="band"><div class="in">
+<section id="recall" hidden><h2>Remember first</h2><p class="note" id="left"></p><p class="ask" id="q"></p>
+<form id="f"><input id="answer" autocomplete="off" autocapitalize="off" spellcheck="false" lang="fr" aria-labelledby="q" placeholder="Type it in French"><div class="row"><button class="main" id="check">Check</button><button type="button" id="dunno">I don't know</button><span id="accents"></span></div></form>
+<p class="msg" id="fb" role="status"></p></section>
+<div id="lesson"></div>
+</div></main>
+<footer class="band"><div class="in"><h2>Take it to your teacher</h2><p>Copy your progress and your writing, then paste them to your AI teacher or show a French speaker. They can correct what this page cannot.</p>
+<div class="row"><button class="main" id="copy">Copy my progress</button><span id="copied" role="status"></span></div><textarea id="copybox" rows="6" readonly hidden aria-label="Progress to copy"></textarea>
+<p class="note" id="where"></p>
+<p class="note">The lessons were written by AI and no French teacher has checked them yet. The recordings are one computer voice with a France accent (<a href="https://huggingface.co/rhasspy/piper-voices">Piper</a>, siwis, CC BY 4.0). Very short words can sound unclear, so check them with a French speaker.</p></div></footer>
+<script type="application/json" id="course">{"title":"French from zero: the first ten lessons","note":"Written for this academy by AI and not yet checked by a French teacher. Computer voice, France accent. Québec notes where the everyday word differs.",
+"lessons":[
+{"id":"L1","title":"Order a coffee","goal":"say hello, ask politely and say goodbye","sound":{"what":"on, as in bonjour and non","how":"Say \"oh\" and let the air go through your nose. Do not close your mouth for an n.","pairs":["non","bon","bonjour"]},
+"items":[["bonjour","hello"],["un café","a coffee"],["s'il vous plaît","please"],["merci","thank you"],["oui","yes"],["non","no"],["au revoir","goodbye"]],
+"pattern":["Name the thing, then add s'il vous plaît. It turns any word into a polite request.",[["Un café, s'il vous plaît.","A coffee, please."]]],
+"dialogue":[["A","Bonjour !","Hello!"],["B","Bonjour ! Un café, s'il vous plaît.","Hello! A coffee, please."],["A","Oui.","Yes."],["B","Merci ! Au revoir !","Thank you! Goodbye!"]],
+"do":"You are at the counter. Greet the server, order a coffee politely, thank them and leave."},
+{"id":"L2","title":"Say your name","goal":"introduce yourself to a neighbour or co-worker","sound":{"what":"silent endings","how":"The last consonant is usually silent. Do not say the s in vous or suis, or the t in plaît.","pairs":["vous","je suis","s'il vous plaît"]},
+"items":[["bonsoir","good evening"],["monsieur","sir"],["madame","madam"],["je m'appelle","my name is"],["et vous ?","and you? (polite)"],["enchanté","nice to meet you"],["je suis","I am"]],
+"pattern":["Je m'appelle + your name. A woman writes enchantée. It sounds the same.",[["Je m'appelle Omar.","My name is Omar."],["Je suis Marie.","I am Marie."]]],
+"dialogue":[["B","Bonsoir, madame. Je m'appelle Omar. Et vous ?","Good evening, madam. My name is Omar. And you?"],["A","Je m'appelle Marie.","My name is Marie."],["B","Enchanté !","Nice to meet you!"],["A","Enchantée !","Nice to meet you!"]],
+"do":"You meet a new neighbour in the evening. Greet them, give your name and ask for theirs."},
+{"id":"L3","title":"How are you?","goal":"ask a friend how they are and answer","sound":{"what":"ç and a","how":"ç always sounds like s. Say a with your mouth open and short, as in \"ah\".","pairs":["ça va","ça","salut"]},
+"items":[["salut","hi, bye (friends)"],["ça va ?","how are you?"],["ça va bien","I'm fine"],["très bien","very well"],["et toi ?","and you? (friend)"],["fatigué","tired"],["à demain","see you tomorrow"]],
+"pattern":["Two words for \"you\": toi or tu with friends and family, vous with everyone else. Not sure? Use vous. A woman writes fatiguée.",[["Ça va bien, merci. Et toi ?","I'm fine, thanks. And you? (friend)"],["Ça va bien, merci. Et vous ?","I'm fine, thanks. And you? (polite)"]]],
+"dialogue":[["A","Salut ! Ça va ?","Hi! How are you?"],["B","Ça va bien, merci. Et toi ?","I'm fine, thanks. And you?"],["A","Je suis fatiguée.","I'm tired."],["B","À demain !","See you tomorrow!"]],
+"do":"A friend writes \"Salut ! Ça va ?\". Answer, ask them back and say see you tomorrow."},
+{"id":"L4","title":"Where you live","goal":"say where you are from and where you live","sound":{"what":"u and ou","how":"For ou, say \"oo\" as in food. For u, say \"ee\", hold your tongue still and round your lips.","pairs":["tu","vous","salut"]},
+"items":[["je suis de","I am from"],["tu es","you are (friend)"],["vous êtes","you are (polite)"],["j'habite à","I live in (a city)"],["ici","here"],["aussi","also, too"],["au Canada","in Canada"]],
+"pattern":["De = from. À = in or at, before a city.",[["Je suis de Delhi.","I am from Delhi."],["J'habite à Toronto.","I live in Toronto."]]],
+"dialogue":[["A","Vous êtes de Toronto ?","Are you from Toronto?"],["B","Non, je suis de Delhi. J'habite à Toronto. Et vous ?","No, I'm from Delhi. I live in Toronto. And you?"],["A","J'habite ici aussi.","I live here too."]],
+"do":"Say your name, the city you are from and the city you live in now."},
+{"id":"L5","title":"One to five","goal":"count to five and say what you have","sound":{"what":"joining words (liaison)","how":"A silent last letter wakes up before a vowel. Un enfant joins with n. Deux enfants joins with z.","pairs":["un enfant","deux enfants","trois enfants"]},
+"items":[["un","one"],["deux","two"],["trois","three"],["quatre","four"],["cinq","five"],["j'ai","I have"],["un enfant","a child"]],
+"pattern":["J'ai + a number + a thing. Add s for more than one. You do not hear the s.",[["J'ai un enfant.","I have a child."],["J'ai deux enfants.","I have two children."]]],
+"dialogue":[["A","J'ai trois enfants. Et vous ?","I have three children. And you?"],["B","J'ai un enfant.","I have one child."],["A","Un enfant ?","One child?"],["B","Oui, un.","Yes, one."]],
+"do":"Checkpoint. With no notes, greet someone, give your name, say where you live and say how many children you have or order two coffees."},
+{"id":"L6","title":"Your phone number","goal":"give a phone number one digit at a time","sound":{"what":"last letters you do hear","how":"In numbers said alone, you hear the end: six and dix end in \"ss\", neuf in f, sept in t. The p in sept is silent.","pairs":["six","sept","dix"]},
+"items":[["zéro","zero"],["six","six"],["sept","seven"],["huit","eight"],["neuf","nine"],["dix","ten"],["mon numéro","my number"],["c'est","it is"]],
+"pattern":["C'est + almost anything = it is. You will use it every day.",[["C'est mon numéro.","It's my number."],["C'est ici.","It's here."]]],
+"dialogue":[["B","Mon numéro, c'est cinq, cinq, cinq, zéro, un, quatre, deux.","My number is 5-5-5-0-1-4-2."],["A","Zéro, un, quatre, deux ?","0-1-4-2?"],["B","Oui, c'est ça.","Yes, that's it."],["A","Merci !","Thank you!"]],
+"do":"Write a made-up phone number in words, starting with Mon numéro, c'est."},
+{"id":"L7","title":"Ask for what you want","goal":"order politely and ask the price","sound":{"what":"the French r","how":"Keep the tip of your tongue down, behind your lower teeth. The sound comes from the back, like a very light gargle.","pairs":["merci","trois","je voudrais"]},
+"items":[["je voudrais","I would like"],["un thé","a tea"],["de l'eau","some water"],["du pain","some bread"],["et","and"],["c'est combien ?","how much is it?"],["un dollar","a dollar"]],
+"pattern":["Je voudrais + the thing. Du and de l' mean \"some\". Learn them with the word for now.",[["Je voudrais du pain.","I would like some bread."],["Je voudrais de l'eau.","I would like some water."]]],
+"dialogue":[["B","Bonjour, je voudrais un thé et du pain, s'il vous plaît.","Hello, I would like a tea and some bread, please."],["A","Oui, monsieur.","Yes, sir."],["B","C'est combien ?","How much is it?"],["A","Six dollars.","Six dollars."]],
+"do":"Order two things politely, then ask the price."},
+{"id":"L8","title":"Things at home","goal":"name things around you","sound":{"what":"le, la and é","how":"Le is short, like \"luh\". É is like the start of \"ay\", but your mouth does not move.","pairs":["le livre","la clé","le café"]},
+"items":[["la porte","the door"],["la table","the table"],["la clé","the key"],["le livre","the book"],["le téléphone","the phone"],["qu'est-ce que c'est ?","what is it?"],["voici","here is"]],
+"pattern":["Every noun is masculine (le, un) or feminine (la, une). There is mostly no reason, so learn the small word with the noun.",[["C'est une table.","It's a table."],["C'est la clé.","It's the key."]]],
+"dialogue":[["A","Qu'est-ce que c'est ?","What is it?"],["B","C'est la clé.","It's the key."],["A","Et ici ?","And here?"],["B","C'est le livre. Voici le téléphone.","It's the book. Here is the phone."]],
+"do":"Look around you. Write four sentences with C'est le or C'est la."},
+{"id":"L9","title":"When you don't understand","goal":"keep a conversation going when you are lost","sound":{"what":"an and en","how":"Open your mouth as for \"ah\" and let the air go through your nose. An and en sound the same.","pairs":["français","enfant","lentement"]},
+"items":[["je parle","I speak"],["vous parlez","you speak (polite)"],["français","French"],["anglais","English"],["un peu","a little"],["je ne comprends pas","I don't understand"],["répétez","repeat"],["plus lentement","more slowly"]],
+"pattern":["Not = ne before the verb and pas after it. In fast speech, people often drop ne.",[["Je ne comprends pas.","I don't understand."],["Je ne parle pas anglais.","I don't speak English."]]],
+"dialogue":[["A","Vous parlez français ?","Do you speak French?"],["B","Un peu. Je parle anglais.","A little. I speak English."],["A","Vous habitez ici ?","Do you live here?"],["B","Je ne comprends pas. Plus lentement, s'il vous plaît.","I don't understand. More slowly, please."]],
+"do":"Someone speaks too fast. Say you don't understand, ask them to go slower and say you speak a little French."},
+{"id":"L10","title":"Talk about work","goal":"say if you work and where","sound":{"what":"ch and j","how":"Ch is like \"sh\" in shoe. J is the same with your voice on, like the s in measure.","pairs":["je cherche","je","bonjour"]},
+"items":[["je travaille","I work"],["vous travaillez","you work (polite)"],["je cherche","I am looking for"],["un travail","a job"],["dans","in"],["un magasin","a store"],["un bureau","an office, a desk"]],
+"pattern":["Most verbs work like parler. With je, the ending is -e and it is silent. With vous, it is -ez and sounds like \"ay\".",[["Je travaille dans un bureau.","I work in an office."],["Vous travaillez ici ?","Do you work here?"]]],
+"dialogue":[["A","Vous travaillez ?","Do you work?"],["B","Oui, je travaille dans un magasin. Et vous ?","Yes, I work in a store. And you?"],["A","Non, je cherche un travail.","No, I'm looking for a job."]],
+"do":"Checkpoint. With no notes, write six short lines: greeting, name, city, languages, work and goodbye."}
+]}
+</script>
+<script type="application/json" id="sound">{}</script>
+<script>{
+const $=i=>document.getElementById(i),C=JSON.parse($('course').textContent),L=C.lessons,GAP=[1,3,7,16,35,90],K='french-from-zero';
+const day=(n=0)=>{const d=new Date();d.setDate(d.getDate()+n);return [d.getFullYear(),d.getMonth()+1,d.getDate()].map(x=>String(x).padStart(2,'0')).join('-')};
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let S={w:{},done:{},text:{},log:{}},cur=0,queue=[],first=new Set(),save2=null,wait,rec=null;
+// Merge two copies of the progress: for each entry, the later one wins.
+const merge=(a,b)=>{for(const k of['w','done','text','log'])for(const[i,v]of Object.entries(b?.[k]||{}))if(!a[k][i]||(v.at||0)>(a[k][i].at||0))a[k][i]=v;return a};
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch{}clearTimeout(wait);if(save2)wait=setTimeout(save2,800)};
+const word=id=>{const[l,w]=id.split('-w');return L.find(x=>x.id===l).items[w]};
+const due=()=>Object.keys(S.w).filter(i=>S.w[i].due<=day()).sort((a,b)=>S.w[a].due<S.w[b].due?-1:1).slice(0,20);
+// Recordings come from inside this file, from audio.json beside it, or from the audio folder.
+let snd=JSON.parse($('sound').textContent);const ready=!Object.keys(snd).length&&location.protocol.startsWith('http')?fetch('audio.json').then(r=>r.ok?r.json():{}).then(d=>{snd=d}).catch(()=>{}):0;
+const url={},src=n=>snd[n]?url[n]??=URL.createObjectURL(new Blob([Uint8Array.from(atob(snd[n]),c=>c.charCodeAt(0))],{type:'audio/mpeg'})):'audio/'+n+'.mp3';
+const audio=new Audio();const play=n=>new Promise(r=>{audio.src=src(n);audio.onended=audio.onerror=r;audio.play().catch(r)});
+const btn=(n,t)=>`<button class="play" data-p="${n}" aria-label="Play ${esc(t)}"><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg></button>`;
+const line=(n,fr,en,x='')=>`${btn(n,fr)}<span><span class="fr" lang="fr">${esc(fr)}</span><span class="en">${esc(en)}</span></span>${x}`;
+const flat=s=>s.toLowerCase().replace(/’/g,"'").replace(/[.,!?;:]/g,' ').replace(/\s+/g,' ').trim(),bare=s=>flat(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+function head(){const l=L[cur],d=due().length,n=Object.keys(S.w).length;$('title').textContent=l.title;$('goal').textContent='After this lesson you can '+l.goal+'.';
+ $('status').textContent=n?`${n} words started. ${d?d+' to remember today.':'Nothing to review today.'}`:'Start here. No French needed. About 25 minutes a lesson, one lesson a day at most.';
+ $('nav').innerHTML=L.map((l,i)=>`<button data-l="${i}" class="${S.done[l.id]?'done':''}" aria-current="${i===cur}" aria-label="Lesson ${i+1}: ${esc(l.title)}${S.done[l.id]?', finished':''}">${i+1}</button>`).join('')}
+function show(){head();const l=L[cur],n=l.id,s=l.sound;$('lesson').innerHTML=`
+<section><h2>The sound: ${esc(s.what)}</h2><p>${esc(s.how)}</p><div class="words">${s.pairs.map((p,i)=>`<div class="line" style="margin:0">${btn(n+'-s'+i,p)}<span class="fr" lang="fr">${esc(p)}</span></div>`).join('')}</div>
+<div class="row"><button id="rec">Record myself</button><button id="mine" hidden>Play mine</button><span id="recmsg" class="note" role="status">Play a word, say it, then compare the two. Nothing is saved or sent.</span></div></section>
+<section><h2>${l.items.length} words to keep</h2><p>Play each one. Say it out loud three times before you read on.</p><ul class="words">${l.items.map(([f,e],i)=>`<li>${line(n+'-w'+i,f,e,`<button class="slow" data-p="${n}-w${i}s" aria-label="Play ${esc(f)} slowly">Slow</button>`)}</li>`).join('')}</ul></section>
+<section><h2>The pattern</h2><p>${esc(l.pattern[0])}</p>${l.pattern[1].map(([f,e],i)=>`<div class="line">${line(n+'-p'+i,f,e)}</div>`).join('')}</section>
+<section id="talk"><h2>Listen and answer back</h2><p>Listen once without reading the English. Then play it again and say the second person's lines yourself.</p><div class="row"><button class="main" id="all">Play it all</button><button id="tog" aria-pressed="false">Hide the English</button></div>${l.dialogue.map(([w,f,e],i)=>`<div class="line ${w==='B'?'b':''}">${line(n+'-d'+i,f,e)}</div>`).join('')}</section>
+<section><h2>Your turn</h2><p>${esc(l.do)}</p><textarea id="text" rows="5" lang="fr" spellcheck="false" aria-label="Your answer in French" placeholder="Write in French, then say it out loud"></textarea><div class="row"><button id="hint">Give me a hint</button><button class="main" id="finish">${S.done[n]?'Lesson finished':'Finish this lesson'}</button></div><p class="msg" id="fin" role="status"></p></section>`;
+ $('text').value=S.text[n]?.t||'';
+ $('text').oninput=e=>{S.text[n]={t:e.target.value,at:Date.now()};save()};
+ $('tog').onclick=e=>{const h=$('talk').classList.toggle('hide');e.target.textContent=h?'Show the English':'Hide the English';e.target.setAttribute('aria-pressed',h)};
+ $('all').onclick=async()=>{const at=cur;for(let i=0;i<l.dialogue.length&&at===cur;i++)await play(n+'-d'+i)};
+ $('hint').onclick=()=>{$('fin').textContent='Try starting with: '+l.dialogue.find(d=>d[0]==='B')[1].split(' ').slice(0,2).join(' ')+' … Look back at the dialogue only if you are still stuck.'};
+ $('finish').onclick=()=>{if($('text').value.trim().length<4){$('fin').textContent='Write something in French first. Mistakes are fine.';return}
+  if(S.done[n]){$('fin').textContent='Already finished. Your words are in review.';return}
+  S.done[n]={at:Date.now(),day:day()};l.items.forEach((_,i)=>{S.w[n+'-w'+i]??={box:0,due:day(1),at:Date.now()}});save();head();$('finish').textContent='Lesson finished';
+  $('fin').textContent='Done. These words come back tomorrow. Stop here for today.'+(cur===4||cur===9?' This is a checkpoint: book 15 minutes with a French speaker to check your pronunciation.':'')};
+ $('rec').onclick=record;$('mine').onclick=()=>{audio.src=$('mine').dataset.u;audio.play().catch(()=>{})}}
+async function record(){if(rec){rec.stop();return}try{const st=await navigator.mediaDevices.getUserMedia({audio:true}),b=[],r=rec=new MediaRecorder(st);r.ondataavailable=e=>b.push(e.data);
+ r.onstop=()=>{st.getTracks().forEach(t=>t.stop());rec=null;const m=$('mine');if(!m)return;if(m.dataset.u)URL.revokeObjectURL(m.dataset.u);m.dataset.u=URL.createObjectURL(new Blob(b,{type:r.mimeType}));m.hidden=false;$('rec').textContent='Record again';$('recmsg').textContent='Now play the word, then yours. Listen for one difference.'};
+ r.start();$('rec').textContent='Stop recording';$('recmsg').textContent='Recording now.';setTimeout(()=>r.state==='recording'&&r.stop(),15000)}
+ catch{$('recmsg').textContent='The microphone is not available here. Use the voice recorder on your phone.'}}
+function ask(){const id=queue[0];$('recall').hidden=!id&&!first.size;if(!id){if(first.size){const g=[...first].filter(x=>x[0]==='+').length,p=Math.round(100*g/first.size);S.log[day()]={right:g,of:first.size,at:Date.now()};save();$('f').hidden=true;$('q').textContent=`${g} of ${first.size} right the first time`;$('left').textContent='';$('fb').className='msg';$('fb').textContent=p>=80?'Good. You are ready for something new.':'Below 80%. No new lesson today: replay the last one, and come back tomorrow.'}head();return}
+ $('f').hidden=false;$('left').textContent=`${queue.length} to go. Answer before you look.`;$('q').textContent=word(id)[1];$('answer').value=''}
+function mark(ok,note){const id=queue.shift(),w=S.w[id],[fr]=word(id),seen=first.has('+'+id)||first.has('-'+id);if(!seen){first.add((ok?'+':'-')+id);w.box=ok?Math.min(w.box+1,5):0;w.due=day(ok?GAP[w.box]:1);w.at=Date.now()}if(!ok)queue.splice(Math.min(3,queue.length),0,id);save();play(id);$('fb').className='msg'+(ok?'':' bad');$('fb').textContent=(ok?'Yes: ':'It is: ')+fr+'. '+note;ask()}
+$('f').onsubmit=e=>{e.preventDefault();const a=$('answer').value,[fr]=word(queue[0]);if(!a.trim())return;const fem=x=>x.replace(/é(?=$)/,'ée');
+ if([flat(fr),fem(flat(fr))].includes(flat(a)))mark(true,'');else if([bare(fr),bare(fem(flat(fr)))].includes(bare(a)))mark(true,'Watch the accents.');else mark(false,'It will come back in a moment.')};
+$('dunno').onclick=()=>mark(false,'That is what review is for. Say it out loud once.');
+$('accents').innerHTML=[...'éèêàçîûô'].map(c=>`<button type="button" class="slow" data-c="${c}">${c}</button>`).join(' ');
+$('accents').onclick=e=>{const c=e.target.dataset.c,a=$('answer');if(c){a.setRangeText(c,a.selectionStart,a.selectionEnd,'end');a.focus()}};
+document.addEventListener('click',e=>{const p=e.target.closest('[data-p]'),l=e.target.closest('[data-l]');if(p)play(p.dataset.p);if(l){cur=+l.dataset.l;audio.pause();if(rec)rec.stop();show();scrollTo(0,0)}});
+$('copy').onclick=async()=>{const weak=Object.keys(S.w).filter(i=>S.w[i].box===0).map(i=>word(i)[0]),t=['My French progress, '+day(),'Finished lessons: '+(L.filter(l=>S.done[l.id]).map(l=>l.id+' '+l.title).join('; ')||'none yet'),'Words started: '+Object.keys(S.w).length+'. Still weak or new: '+(weak.join(', ')||'none'),'Last recall scores: '+(Object.entries(S.log).sort().slice(-5).map(([d,x])=>`${d} ${x.right}/${x.of}`).join('; ')||'none yet'),'My writing:',...L.filter(l=>S.text[l.id]?.t).map(l=>`[${l.id}: ${l.do}]\n${S.text[l.id].t}`),'Please correct one to three mistakes with a hint first, then give me one task to answer. You cannot hear me, so do not judge my pronunciation.'].join('\n');
+ try{await navigator.clipboard.writeText(t);$('copied').textContent='Copied.'}catch{$('copybox').hidden=false;$('copybox').value=t;$('copybox').select();$('copied').textContent='Copy the text below.'}};
+const start=()=>{const n=L.findIndex(l=>!S.done[l.id]);cur=n<0?L.length-1:n;queue=due();first.clear();show();ask()};
+try{merge(S,JSON.parse(localStorage.getItem(K)||'{}'))}catch{}
+const go=d=>{merge(S,d);start()};window.claude?.hot?.snapshot?.(()=>S);
+$('where').textContent='Your progress is kept in this browser.';
+if(window.claude?.hot?.ready)claude.hot.ready(go);else go({});
+(async()=>{const[db,user]=await Promise.all([window.claude?.use?.('db'),window.claude?.use?.('user')]);const id=await user?.id?.();if(!db||!id)return;const doc=db.doc('data/users/'+id+'/progress');
+ const snap=await doc.get();if(!snap.exists&&snap.metadata?.fromCache)return;const before=JSON.stringify(S);if(snap.exists)merge(S,JSON.parse(JSON.stringify(snap.data())));
+ let busy=false,again=false;save2=async()=>{if(busy){again=true;return}busy=true;try{await doc.set(JSON.parse(JSON.stringify(S)));$('where').textContent='Your progress is saved to your account. Only you can see it.'}catch{$('where').textContent='Could not save to your account. Progress is kept in this browser.'}busy=false;if(again){again=false;save2()}};
+ $('where').textContent='Your progress is saved to your account. Only you can see it.';if(JSON.stringify(S)!==before&&!first.size&&document.activeElement?.id!=='text')start();save()})().catch(()=>{});
+}</script></body></html>
