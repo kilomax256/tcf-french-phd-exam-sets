@@ -28,4 +28,30 @@ With the first guide, some teachers hinted instead of giving the right form when
 
 ## Recordings
 
-A speech recognition program heard 140 of 159 recordings as written. The other 19 are mostly one-syllable words, such as un, cinq, six, dix and tu, and also la clé and un thé. A French speaker should listen to them: `python3 skill/scripts/voice.py check`.
+The A1 course has 822 recordings. A speech recognition program understood 788 of them, counting "11" for onze as right. A French speaker should listen to the other 34, which are mostly one or two syllables long:
+
+| Lesson | Recordings |
+|---|---|
+| L3 | ça va |
+| L5 | un, cinq, j'ai |
+| L6 | six, dix |
+| L7 | un thé, et |
+| L10 | dans |
+| L11 | quinze, seize, vingt |
+| L12 | Un an !, un an, tu as |
+| L13 | cent |
+| L20 | eux |
+| L21 | quand |
+| L22 | un mois, louer |
+| L23 | Silva., E, quel |
+| L26 | un manteau |
+| L30 | un œuf |
+| L33 | et quart, tôt |
+| L38 | un médecin |
+| L39 | aux |
+| L40 | chaud |
+| L44 | j'ai été |
+
+## French in the lessons
+
+Two AI models proofread all 46 lessons twice. The first pass found real mistakes, such as "cet" before every vowel, which were corrected and the second pass led to five more small corrections. The last corrections were not proofread again, and no French teacher has checked any of it.
