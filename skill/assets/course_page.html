@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>French from zero</title>
-<meta name="claude:search" content="A ten-lesson starter course in French for English-speaking adults, with recordings to play, a dialogue, one sound, one pattern and a writing task in each lesson. The learner types earlier words from memory, and missed words come back sooner. Blue and white, like a French street sign. Also called a beginner French course or spaced review app.">
+<meta name="claude:search" content="A 46-lesson A1 course in French for English-speaking adults, with recordings to play, a dialogue, one sound, one pattern and a writing task in each lesson, and a short listening text at the end of each unit. The learner types earlier words from memory, and missed words come back sooner. Blue and white, like a French street sign. Also called a beginner French course or spaced review app.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
 <style>
@@ -16,7 +16,7 @@ h1{font-size:clamp(34px,7vw,52px);line-height:1.05;margin:0 0 8px;font-weight:80
 .plate p{margin:auto}
 nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
 button{font:600 16px/1.2 Overpass,"Segoe UI",Arial,sans-serif;min-height:44px;padding:10px 16px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
-button:focus-visible,textarea:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #ffb400;outline-offset:2px}
+button:focus-visible,textarea:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #ffb400;outline-offset:2px}
 button.main{background:var(--sign);border-color:var(--sign);color:#fff}
 nav button{width:52px;padding:0;border-color:#8fb0ff;background:transparent;color:#fff}
 nav button.done{background:#1d7a4c;border-color:#1d7a4c}nav button[aria-current=true]{background:#fff;color:#0a3a9b;border-color:#fff}
@@ -27,6 +27,7 @@ h2{font-size:26px;line-height:1.15;margin:0 0 10px}section{padding-block:26px;bo
 .fr{font-weight:800;font-size:19px;display:block}.en{color:var(--mute);display:block}.hide .en{visibility:hidden}
 .play{flex:none;width:48px;height:48px;padding:0;border-radius:50%;background:var(--sign);border-color:var(--sign);display:grid;place-items:center}
 .play svg{width:18px;fill:#fff}.slow{flex:none;margin-left:auto;padding:8px 10px;font-size:14px}
+#pick{display:flex;gap:12px;align-items:center;margin-top:18px;font-weight:600}select{font:600 17px/1.3 Overpass,"Segoe UI",Arial,sans-serif;min-height:44px;max-width:100%;padding:8px 12px;border-radius:10px;border:2px solid #8fb0ff;background:#fff;color:#0a3a9b}ol{padding-left:22px}ol li{margin:10px 0}
 textarea,input{width:100%;font:18px/1.5 Overpass,"Segoe UI",Arial,sans-serif;padding:12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}
 .row{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0;align-items:center}
 .ask{font-size:28px;font-weight:800;line-height:1.2;margin:6px 0 12px}
@@ -34,7 +35,7 @@ textarea,input{width:100%;font:18px/1.5 Overpass,"Segoe UI",Arial,sans-serif;pad
 a{color:inherit}footer{background:var(--soft)}[hidden]{display:none!important}
 </style></head><body>
 <header class="band"><div class="in"><div class="plate"><h1 id="title">French from zero</h1><p id="goal"></p></div>
-<p id="status"></p><nav id="nav" aria-label="Lessons"></nav></div></header>
+<p id="status"></p><div id="pick"><label for="unit">Unit</label><select id="unit"></select></div><nav id="nav" aria-label="Lessons"></nav></div></header>
 <main class="band"><div class="in">
 <section id="recall" hidden><h2>Remember first</h2><p class="note" id="left"></p><p class="ask" id="q"></p>
 <form id="f"><input id="answer" autocomplete="off" autocapitalize="off" spellcheck="false" lang="fr" aria-labelledby="q" placeholder="Type it in French"><div class="row"><button class="main" id="check">Check</button><button type="button" id="dunno">I don't know</button><span id="accents"></span></div></form>
@@ -57,33 +58,37 @@ const merge=(a,b)=>{for(const k of['w','done','text','log'])for(const[i,v]of Obj
 const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch{}clearTimeout(wait);if(save2)wait=setTimeout(save2,800)};
 const word=id=>{const[l,w]=id.split('-w');return L.find(x=>x.id===l).items[w]};
 const due=()=>Object.keys(S.w).filter(i=>S.w[i].due<=day()).sort((a,b)=>S.w[a].due<S.w[b].due?-1:1).slice(0,20);
-// Recordings come from inside this file, from audio.json beside it, or from the audio folder.
-let snd=JSON.parse($('sound').textContent);const ready=!Object.keys(snd).length&&location.protocol.startsWith('http')?fetch('audio.json').then(r=>r.ok?r.json():{}).then(d=>{snd=d}).catch(()=>{}):0;
-const url={},src=n=>snd[n]?url[n]??=URL.createObjectURL(new Blob([Uint8Array.from(atob(snd[n]),c=>c.charCodeAt(0))],{type:'audio/mpeg'})):'audio/'+n+'.mp3';
-const audio=new Audio();const play=n=>new Promise(r=>{audio.src=src(n);audio.onended=audio.onerror=r;audio.play().catch(r)});
+// Recordings come from inside this file, from one sound file per unit, or from the audio folder.
+const snd=JSON.parse($('sound').textContent),inside=Object.keys(snd).length>0,web=location.protocol.startsWith('http'),got={},url={};
+const unitOf=n=>L.find(l=>l.id===n.split('-')[0]).unit,fetchUnit=u=>inside||!web?0:got[u]??=fetch('sound/unit-'+u+'.json').then(r=>r.ok?r.json():{}).then(d=>Object.assign(snd,d)).catch(()=>{delete got[u]});
+const src=n=>snd[n]?url[n]??=URL.createObjectURL(new Blob([Uint8Array.from(atob(snd[n]),c=>c.charCodeAt(0))],{type:'audio/mpeg'})):'audio/'+n+'.mp3';
+const audio=new Audio();const play=async(n,rate=1)=>{if(!snd[n])await fetchUnit(unitOf(n));return new Promise(r=>{audio.src=src(n);audio.playbackRate=audio.defaultPlaybackRate=rate;audio.onended=audio.onerror=r;audio.play().catch(r)})};
 const btn=(n,t)=>`<button class="play" data-p="${n}" aria-label="Play ${esc(t)}"><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg></button>`;
 const line=(n,fr,en,x='')=>`${btn(n,fr)}<span><span class="fr" lang="fr">${esc(fr)}</span><span class="en">${esc(en)}</span></span>${x}`;
 const flat=s=>s.toLowerCase().replace(/’/g,"'").replace(/[.,!?;:]/g,' ').replace(/\s+/g,' ').trim(),bare=s=>flat(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 function head(){const l=L[cur],d=due().length,n=Object.keys(S.w).length;$('title').textContent=l.title;$('goal').textContent='After this lesson you can '+l.goal+'.';
- $('status').textContent=n?`${n} words started. ${d?d+' to remember today.':'Nothing to review today.'}`:'Start here. No French needed. About 25 minutes a lesson, one lesson a day at most.';
- $('nav').innerHTML=L.map((l,i)=>`<button data-l="${i}" class="${S.done[l.id]?'done':''}" aria-current="${i===cur}" aria-label="Lesson ${i+1}: ${esc(l.title)}${S.done[l.id]?', finished':''}">${i+1}</button>`).join('')}
-function show(){head();const l=L[cur],n=l.id,s=l.sound;$('lesson').innerHTML=`
+ $('status').textContent=n?`${n} words started. ${d?d+' to remember today.':'Nothing to review today.'}`:'Start here. No French needed. About 25 to 30 minutes a lesson, one lesson a day at most.';
+ $('unit').innerHTML=C.units.map((u,i)=>{const m=L.filter(x=>x.unit===i+1),k=m.filter(x=>S.done[x.id]).length;return`<option value="${i+1}">${i+1}. ${esc(u.name)}${k===m.length?' (finished)':k?` (${k} of ${m.length})`:''}</option>`}).join('');$('unit').value=l.unit;
+ $('nav').innerHTML=L.map((l,i)=>l.unit!==L[cur].unit?'':`<button data-l="${i}" class="${S.done[l.id]?'done':''}" aria-current="${i===cur}" aria-label="Lesson ${i+1}: ${esc(l.title)}${S.done[l.id]?', finished':''}">${i+1}</button>`).join('')}
+function show(){head();const l=L[cur],n=l.id,s=l.sound,rd=l.read;fetchUnit(l.unit);$('lesson').innerHTML=`
 <section><h2>The sound: ${esc(s.what)}</h2><p>${esc(s.how)}</p><div class="words">${s.pairs.map((p,i)=>`<div class="line" style="margin:0">${btn(n+'-s'+i,p)}<span class="fr" lang="fr">${esc(p)}</span></div>`).join('')}</div>
 <div class="row"><button id="rec">Record myself</button><button id="mine" hidden>Play mine</button><span id="recmsg" class="note" role="status">Play a word, say it, then compare the two. Nothing is saved or sent.</span></div></section>
-<section><h2>${l.items.length} words to keep</h2><p>Play each one. Say it out loud three times before you read on.</p><ul class="words">${l.items.map(([f,e],i)=>`<li>${line(n+'-w'+i,f,e,`<button class="slow" data-p="${n}-w${i}s" aria-label="Play ${esc(f)} slowly">Slow</button>`)}</li>`).join('')}</ul></section>
+<section><h2>${l.items.length} words to keep</h2><p>Play each one. Say it out loud three times before you read on.</p><ul class="words">${l.items.map(([f,e],i)=>`<li>${line(n+'-w'+i,f,e,`<button class="slow" data-p="${n}-w${i}" data-slow="1" aria-label="Play ${esc(f)} slowly">Slow</button>`)}</li>`).join('')}</ul></section>
 <section><h2>The pattern</h2><p>${esc(l.pattern[0])}</p>${l.pattern[1].map(([f,e],i)=>`<div class="line">${line(n+'-p'+i,f,e)}</div>`).join('')}</section>
 <section id="talk"><h2>Listen and answer back</h2><p>Listen once without reading the English. Then play it again and say the second person's lines yourself.</p><div class="row"><button class="main" id="all">Play it all</button><button id="tog" aria-pressed="false">Hide the English</button></div>${l.dialogue.map(([w,f,e],i)=>`<div class="line ${w==='B'?'b':''}">${line(n+'-d'+i,f,e)}</div>`).join('')}</section>
+${rd?`<section id="read"><h2>Unit check: listen first</h2><p>Play it twice before you look at the text. Answer the questions in English, out loud or on paper.</p><div class="row"><button class="main" id="hear">Play the text</button></div><ol>${rd.ask.map(([q])=>`<li>${esc(q)}</li>`).join('')}</ol><div class="row"><button id="reveal">Show the text and answers</button></div><div id="shown" hidden>${rd.lines.map(([f,e],i)=>`<div class="line">${line(n+'-r'+i,f,e)}</div>`).join('')}<p><strong>Answers:</strong> ${rd.ask.map(([,a],i)=>`${i+1}. ${esc(a)}`).join('. ')}.</p></div></section>`:''}
 <section><h2>Your turn</h2><p>${esc(l.do)}</p><textarea id="text" rows="5" lang="fr" spellcheck="false" aria-label="Your answer in French" placeholder="Write in French, then say it out loud"></textarea><div class="row"><button id="hint">Give me a hint</button><button class="main" id="finish">${S.done[n]?'Lesson finished':'Finish this lesson'}</button></div><p class="msg" id="fin" role="status"></p></section>`;
  $('text').value=S.text[n]?.t||'';
  $('text').oninput=e=>{S.text[n]={t:e.target.value,at:Date.now()};save()};
  $('tog').onclick=e=>{const h=$('talk').classList.toggle('hide');e.target.textContent=h?'Show the English':'Hide the English';e.target.setAttribute('aria-pressed',h)};
  $('all').onclick=async()=>{const at=cur;for(let i=0;i<l.dialogue.length&&at===cur;i++)await play(n+'-d'+i)};
- $('hint').onclick=()=>{$('fin').textContent='Try starting with: '+l.dialogue.find(d=>d[0]==='B')[1].split(' ').slice(0,2).join(' ')+' … Look back at the dialogue only if you are still stuck.'};
+ if(rd){$('hear').onclick=async()=>{const at=cur;for(let i=0;i<rd.lines.length&&at===cur;i++)await play(n+'-r'+i)};$('reveal').onclick=()=>{$('shown').hidden=false;$('reveal').hidden=true}}
+ $('hint').onclick=()=>{$('fin').textContent='Try starting with: '+l.pattern[1][0][0].split(' ').slice(0,2).join(' ')+' … Look back at the dialogue only if you are still stuck.'};
  $('finish').onclick=()=>{if($('text').value.trim().length<4){$('fin').textContent='Write something in French first. Mistakes are fine.';return}
   if(S.done[n]){$('fin').textContent='Already finished. Your words are in review.';return}
   S.done[n]={at:Date.now(),day:day()};l.items.forEach((_,i)=>{S.w[n+'-w'+i]??={box:0,due:day(1),at:Date.now()}});save();head();$('finish').textContent='Lesson finished';
-  $('fin').textContent='Done. These words come back tomorrow. Stop here for today.'+(cur===4||cur===9?' This is a checkpoint: book 15 minutes with a French speaker to check your pronunciation.':'')};
- $('rec').onclick=record;$('mine').onclick=()=>{audio.src=$('mine').dataset.u;audio.play().catch(()=>{})}}
+  $('fin').textContent='Done. These words come back tomorrow. Stop here for today.'+(l.check?' This is a checkpoint: book 15 minutes with a French speaker to check your pronunciation.':'')};
+ $('rec').onclick=record;$('mine').onclick=()=>{audio.src=$('mine').dataset.u;audio.playbackRate=1;audio.play().catch(()=>{})}}
 async function record(){if(rec){rec.stop();return}try{const st=await navigator.mediaDevices.getUserMedia({audio:true}),b=[],r=rec=new MediaRecorder(st);r.ondataavailable=e=>b.push(e.data);
  r.onstop=()=>{st.getTracks().forEach(t=>t.stop());rec=null;const m=$('mine');if(!m)return;if(m.dataset.u)URL.revokeObjectURL(m.dataset.u);m.dataset.u=URL.createObjectURL(new Blob(b,{type:r.mimeType}));m.hidden=false;$('rec').textContent='Record again';$('recmsg').textContent='Now play the word, then yours. Listen for one difference.'};
  r.start();$('rec').textContent='Stop recording';$('recmsg').textContent='Recording now.';setTimeout(()=>r.state==='recording'&&r.stop(),15000)}
@@ -91,15 +96,16 @@ async function record(){if(rec){rec.stop();return}try{const st=await navigator.m
 function ask(){const id=queue[0];$('recall').hidden=!id&&!first.size;if(!id){if(first.size){const g=[...first].filter(x=>x[0]==='+').length,p=Math.round(100*g/first.size);S.log[day()]={right:g,of:first.size,at:Date.now()};save();$('f').hidden=true;$('q').textContent=`${g} of ${first.size} right the first time`;$('left').textContent='';$('fb').className='msg';$('fb').textContent=p>=80?'Good. You are ready for something new.':'Below 80%. No new lesson today: replay the last one, and come back tomorrow.'}head();return}
  $('f').hidden=false;$('left').textContent=`${queue.length} to go. Answer before you look.`;$('q').textContent=word(id)[1];$('answer').value=''}
 function mark(ok,note){const id=queue.shift(),w=S.w[id],[fr]=word(id),seen=first.has('+'+id)||first.has('-'+id);if(!seen){first.add((ok?'+':'-')+id);w.box=ok?Math.min(w.box+1,5):0;w.due=day(ok?GAP[w.box]:1);w.at=Date.now()}if(!ok)queue.splice(Math.min(3,queue.length),0,id);save();play(id);$('fb').className='msg'+(ok?'':' bad');$('fb').textContent=(ok?'Yes: ':'It is: ')+fr+'. '+note;ask()}
-$('f').onsubmit=e=>{e.preventDefault();const a=$('answer').value,[fr]=word(queue[0]);if(!a.trim())return;const fem=x=>x.replace(/é(?=$)/,'ée');
+$('f').onsubmit=e=>{e.preventDefault();const a=$('answer').value,[fr]=word(queue[0]);if(!a.trim())return;if((C.also[fr]||[]).some(x=>bare(x)===bare(a))){mark(true,'Your form is right too.');return}const fem=x=>x.replace(/é(?=$)/,'ée');
  if([flat(fr),fem(flat(fr))].includes(flat(a)))mark(true,'');else if([bare(fr),bare(fem(flat(fr)))].includes(bare(a)))mark(true,'Watch the accents.');else mark(false,'It will come back in a moment.')};
+$('unit').onchange=e=>{const u=+e.target.value,m=L.filter(x=>x.unit===u);cur=L.indexOf(m.find(x=>!S.done[x.id])||m[0]);audio.pause();if(rec)rec.stop();show()};
 $('dunno').onclick=()=>mark(false,'That is what review is for. Say it out loud once.');
 $('accents').innerHTML=[...'éèêàçîûô'].map(c=>`<button type="button" class="slow" data-c="${c}">${c}</button>`).join(' ');
 $('accents').onclick=e=>{const c=e.target.dataset.c,a=$('answer');if(c){a.setRangeText(c,a.selectionStart,a.selectionEnd,'end');a.focus()}};
-document.addEventListener('click',e=>{const p=e.target.closest('[data-p]'),l=e.target.closest('[data-l]');if(p)play(p.dataset.p);if(l){cur=+l.dataset.l;audio.pause();if(rec)rec.stop();show();scrollTo(0,0)}});
+document.addEventListener('click',e=>{const p=e.target.closest('[data-p]'),l=e.target.closest('[data-l]');if(p)play(p.dataset.p,p.dataset.slow?.7:1);if(l){cur=+l.dataset.l;audio.pause();if(rec)rec.stop();show();scrollTo(0,0)}});
 $('copy').onclick=async()=>{const weak=Object.keys(S.w).filter(i=>S.w[i].box===0).map(i=>word(i)[0]),t=['My French progress, '+day(),'Finished lessons: '+(L.filter(l=>S.done[l.id]).map(l=>l.id+' '+l.title).join('; ')||'none yet'),'Words started: '+Object.keys(S.w).length+'. Still weak or new: '+(weak.join(', ')||'none'),'Last recall scores: '+(Object.entries(S.log).sort().slice(-5).map(([d,x])=>`${d} ${x.right}/${x.of}`).join('; ')||'none yet'),'My writing:',...L.filter(l=>S.text[l.id]?.t).map(l=>`[${l.id}: ${l.do}]\n${S.text[l.id].t}`),'Please correct one to three mistakes with a hint first, then give me one task to answer. You cannot hear me, so do not judge my pronunciation.'].join('\n');
  try{await navigator.clipboard.writeText(t);$('copied').textContent='Copied.'}catch{$('copybox').hidden=false;$('copybox').value=t;$('copybox').select();$('copied').textContent='Copy the text below.'}};
-const start=()=>{const n=L.findIndex(l=>!S.done[l.id]);cur=n<0?L.length-1:n;queue=due();first.clear();show();ask()};
+const start=()=>{const n=L.findIndex(l=>!S.done[l.id]);cur=n<0?L.length-1:n;queue=due();first.clear();show();new Set(queue.map(unitOf)).forEach(fetchUnit);ask()};
 try{merge(S,JSON.parse(localStorage.getItem(K)||'{}'))}catch{}
 const go=d=>{merge(S,d);start()};window.claude?.hot?.snapshot?.(()=>S);
 $('where').textContent='Your progress is kept in this browser.';

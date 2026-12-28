@@ -24,6 +24,16 @@ class Teach(unittest.TestCase):
             seen |= {i[0] for i in x["items"]}
             self.assertTrue(x["do"] and x["sound"]["how"] and all(len(d) == 3 for d in x["dialogue"]))
 
+    def test_no_english_prompt_has_two_answers(self):
+        english = [i[1] for x in teach.COURSE for i in x["items"]]
+        self.assertEqual(len(english), len(set(english)))
+
+    def test_every_unit_ends_with_a_listening_text(self):
+        units = json.loads((teach.HERE / "assets" / "start_course.json").read_text(encoding="utf-8"))["units"]
+        for u in range(2, len(units) + 1):
+            last = [x for x in teach.COURSE if x["unit"] == u][-1]
+            self.assertTrue(last["read"]["lines"] and all(len(q) == 2 for q in last["read"]["ask"]))
+
     def test_every_line_has_a_recording(self):
         audio = teach.HERE.parent / "course" / "audio"
         if audio.exists():
@@ -60,10 +70,10 @@ class Teach(unittest.TestCase):
 
     def test_learner_reaches_the_end(self):
         s = teach.new("A", 5, "tef")
-        for n in range(12):
+        for n in range(len(teach.COURSE) + 1):
             session(s, D + timedelta(n))
-        self.assertEqual(len(s["done"]), 10)
-        self.assertIn("stage 2", teach.brief(s, teach.plan(s, D + timedelta(12))))
+        self.assertEqual(len(s["done"]), len(teach.COURSE))
+        self.assertIn("stage 3", teach.brief(s, teach.plan(s, D + timedelta(60))))
 
 
 if __name__ == "__main__":

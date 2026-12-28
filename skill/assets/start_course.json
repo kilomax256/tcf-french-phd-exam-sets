@@ -1,53 +1,4390 @@
-{"title":"French from zero: the first ten lessons","note":"Written for this academy by AI and not yet checked by a French teacher. Computer voice, France accent. Québec notes where the everyday word differs.",
-"lessons":[
-{"id":"L1","title":"Order a coffee","goal":"say hello, ask politely and say goodbye","sound":{"what":"on, as in bonjour and non","how":"Say \"oh\" and let the air go through your nose. Do not close your mouth for an n.","pairs":["non","bon","bonjour"]},
-"items":[["bonjour","hello"],["un café","a coffee"],["s'il vous plaît","please"],["merci","thank you"],["oui","yes"],["non","no"],["au revoir","goodbye"]],
-"pattern":["Name the thing, then add s'il vous plaît. It turns any word into a polite request.",[["Un café, s'il vous plaît.","A coffee, please."]]],
-"dialogue":[["A","Bonjour !","Hello!"],["B","Bonjour ! Un café, s'il vous plaît.","Hello! A coffee, please."],["A","Oui.","Yes."],["B","Merci ! Au revoir !","Thank you! Goodbye!"]],
-"do":"You are at the counter. Greet the server, order a coffee politely, thank them and leave."},
-{"id":"L2","title":"Say your name","goal":"introduce yourself to a neighbour or co-worker","sound":{"what":"silent endings","how":"The last consonant is usually silent. Do not say the s in vous or suis, or the t in plaît.","pairs":["vous","je suis","s'il vous plaît"]},
-"items":[["bonsoir","good evening"],["monsieur","sir"],["madame","madam"],["je m'appelle","my name is"],["et vous ?","and you? (polite)"],["enchanté","nice to meet you"],["je suis","I am"]],
-"pattern":["Je m'appelle + your name. A woman writes enchantée. It sounds the same.",[["Je m'appelle Omar.","My name is Omar."],["Je suis Marie.","I am Marie."]]],
-"dialogue":[["B","Bonsoir, madame. Je m'appelle Omar. Et vous ?","Good evening, madam. My name is Omar. And you?"],["A","Je m'appelle Marie.","My name is Marie."],["B","Enchanté !","Nice to meet you!"],["A","Enchantée !","Nice to meet you!"]],
-"do":"You meet a new neighbour in the evening. Greet them, give your name and ask for theirs."},
-{"id":"L3","title":"How are you?","goal":"ask a friend how they are and answer","sound":{"what":"ç and a","how":"ç always sounds like s. Say a with your mouth open and short, as in \"ah\".","pairs":["ça va","ça","salut"]},
-"items":[["salut","hi, bye (friends)"],["ça va ?","how are you?"],["ça va bien","I'm fine"],["très bien","very well"],["et toi ?","and you? (friend)"],["fatigué","tired"],["à demain","see you tomorrow"]],
-"pattern":["Two words for \"you\": toi or tu with friends and family, vous with everyone else. Not sure? Use vous. A woman writes fatiguée.",[["Ça va bien, merci. Et toi ?","I'm fine, thanks. And you? (friend)"],["Ça va bien, merci. Et vous ?","I'm fine, thanks. And you? (polite)"]]],
-"dialogue":[["A","Salut ! Ça va ?","Hi! How are you?"],["B","Ça va bien, merci. Et toi ?","I'm fine, thanks. And you?"],["A","Je suis fatiguée.","I'm tired."],["B","À demain !","See you tomorrow!"]],
-"do":"A friend writes \"Salut ! Ça va ?\". Answer, ask them back and say see you tomorrow."},
-{"id":"L4","title":"Where you live","goal":"say where you are from and where you live","sound":{"what":"u and ou","how":"For ou, say \"oo\" as in food. For u, say \"ee\", hold your tongue still and round your lips.","pairs":["tu","vous","salut"]},
-"items":[["je suis de","I am from"],["tu es","you are (friend)"],["vous êtes","you are (polite)"],["j'habite à","I live in (a city)"],["ici","here"],["aussi","also, too"],["au Canada","in Canada"]],
-"pattern":["De = from. À = in or at, before a city.",[["Je suis de Delhi.","I am from Delhi."],["J'habite à Toronto.","I live in Toronto."]]],
-"dialogue":[["A","Vous êtes de Toronto ?","Are you from Toronto?"],["B","Non, je suis de Delhi. J'habite à Toronto. Et vous ?","No, I'm from Delhi. I live in Toronto. And you?"],["A","J'habite ici aussi.","I live here too."]],
-"do":"Say your name, the city you are from and the city you live in now."},
-{"id":"L5","title":"One to five","goal":"count to five and say what you have","sound":{"what":"joining words (liaison)","how":"A silent last letter wakes up before a vowel. Un enfant joins with n. Deux enfants joins with z.","pairs":["un enfant","deux enfants","trois enfants"]},
-"items":[["un","one"],["deux","two"],["trois","three"],["quatre","four"],["cinq","five"],["j'ai","I have"],["un enfant","a child"]],
-"pattern":["J'ai + a number + a thing. Add s for more than one. You do not hear the s.",[["J'ai un enfant.","I have a child."],["J'ai deux enfants.","I have two children."]]],
-"dialogue":[["A","J'ai trois enfants. Et vous ?","I have three children. And you?"],["B","J'ai un enfant.","I have one child."],["A","Un enfant ?","One child?"],["B","Oui, un.","Yes, one."]],
-"do":"Checkpoint. With no notes, greet someone, give your name, say where you live and say how many children you have or order two coffees."},
-{"id":"L6","title":"Your phone number","goal":"give a phone number one digit at a time","sound":{"what":"last letters you do hear","how":"In numbers said alone, you hear the end: six and dix end in \"ss\", neuf in f, sept in t. The p in sept is silent.","pairs":["six","sept","dix"]},
-"items":[["zéro","zero"],["six","six"],["sept","seven"],["huit","eight"],["neuf","nine"],["dix","ten"],["mon numéro","my number"],["c'est","it is"]],
-"pattern":["C'est + almost anything = it is. You will use it every day.",[["C'est mon numéro.","It's my number."],["C'est ici.","It's here."]]],
-"dialogue":[["B","Mon numéro, c'est cinq, cinq, cinq, zéro, un, quatre, deux.","My number is 5-5-5-0-1-4-2."],["A","Zéro, un, quatre, deux ?","0-1-4-2?"],["B","Oui, c'est ça.","Yes, that's it."],["A","Merci !","Thank you!"]],
-"do":"Write a made-up phone number in words, starting with Mon numéro, c'est."},
-{"id":"L7","title":"Ask for what you want","goal":"order politely and ask the price","sound":{"what":"the French r","how":"Keep the tip of your tongue down, behind your lower teeth. The sound comes from the back, like a very light gargle.","pairs":["merci","trois","je voudrais"]},
-"items":[["je voudrais","I would like"],["un thé","a tea"],["de l'eau","some water"],["du pain","some bread"],["et","and"],["c'est combien ?","how much is it?"],["un dollar","a dollar"]],
-"pattern":["Je voudrais + the thing. Du and de l' mean \"some\". Learn them with the word for now.",[["Je voudrais du pain.","I would like some bread."],["Je voudrais de l'eau.","I would like some water."]]],
-"dialogue":[["B","Bonjour, je voudrais un thé et du pain, s'il vous plaît.","Hello, I would like a tea and some bread, please."],["A","Oui, monsieur.","Yes, sir."],["B","C'est combien ?","How much is it?"],["A","Six dollars.","Six dollars."]],
-"do":"Order two things politely, then ask the price."},
-{"id":"L8","title":"Things at home","goal":"name things around you","sound":{"what":"le, la and é","how":"Le is short, like \"luh\". É is like the start of \"ay\", but your mouth does not move.","pairs":["le livre","la clé","le café"]},
-"items":[["la porte","the door"],["la table","the table"],["la clé","the key"],["le livre","the book"],["le téléphone","the phone"],["qu'est-ce que c'est ?","what is it?"],["voici","here is"]],
-"pattern":["Every noun is masculine (le, un) or feminine (la, une). There is mostly no reason, so learn the small word with the noun.",[["C'est une table.","It's a table."],["C'est la clé.","It's the key."]]],
-"dialogue":[["A","Qu'est-ce que c'est ?","What is it?"],["B","C'est la clé.","It's the key."],["A","Et ici ?","And here?"],["B","C'est le livre. Voici le téléphone.","It's the book. Here is the phone."]],
-"do":"Look around you. Write four sentences with C'est le or C'est la."},
-{"id":"L9","title":"When you don't understand","goal":"keep a conversation going when you are lost","sound":{"what":"an and en","how":"Open your mouth as for \"ah\" and let the air go through your nose. An and en sound the same.","pairs":["français","enfant","lentement"]},
-"items":[["je parle","I speak"],["vous parlez","you speak (polite)"],["français","French"],["anglais","English"],["un peu","a little"],["je ne comprends pas","I don't understand"],["répétez","repeat"],["plus lentement","more slowly"]],
-"pattern":["Not = ne before the verb and pas after it. In fast speech, people often drop ne.",[["Je ne comprends pas.","I don't understand."],["Je ne parle pas anglais.","I don't speak English."]]],
-"dialogue":[["A","Vous parlez français ?","Do you speak French?"],["B","Un peu. Je parle anglais.","A little. I speak English."],["A","Vous habitez ici ?","Do you live here?"],["B","Je ne comprends pas. Plus lentement, s'il vous plaît.","I don't understand. More slowly, please."]],
-"do":"Someone speaks too fast. Say you don't understand, ask them to go slower and say you speak a little French."},
-{"id":"L10","title":"Talk about work","goal":"say if you work and where","sound":{"what":"ch and j","how":"Ch is like \"sh\" in shoe. J is the same with your voice on, like the s in measure.","pairs":["je cherche","je","bonjour"]},
-"items":[["je travaille","I work"],["vous travaillez","you work (polite)"],["je cherche","I am looking for"],["un travail","a job"],["dans","in"],["un magasin","a store"],["un bureau","an office, a desk"]],
-"pattern":["Most verbs work like parler. With je, the ending is -e and it is silent. With vous, it is -ez and sounds like \"ay\".",[["Je travaille dans un bureau.","I work in an office."],["Vous travaillez ici ?","Do you work here?"]]],
-"dialogue":[["A","Vous travaillez ?","Do you work?"],["B","Oui, je travaille dans un magasin. Et vous ?","Yes, I work in a store. And you?"],["A","Non, je cherche un travail.","No, I'm looking for a job."]],
-"do":"Checkpoint. With no notes, write six short lines: greeting, name, city, languages, work and goodbye."}
-]}
+{
+ "title": "French from zero: A1",
+ "note": "Written for this academy by AI and not yet checked by a French teacher. Computer voice, France accent. Québec notes where the everyday word differs.",
+ "lessons": [
+  {
+   "id": "L1",
+   "title": "Order a coffee",
+   "goal": "say hello, ask politely and say goodbye",
+   "sound": {
+    "what": "on, as in bonjour and non",
+    "how": "Say \"oh\" and let the air go through your nose. Do not close your mouth for an n.",
+    "pairs": [
+     "non",
+     "bon",
+     "bonjour"
+    ]
+   },
+   "items": [
+    [
+     "bonjour",
+     "hello"
+    ],
+    [
+     "un café",
+     "a coffee"
+    ],
+    [
+     "s'il vous plaît",
+     "please"
+    ],
+    [
+     "merci",
+     "thank you"
+    ],
+    [
+     "oui",
+     "yes"
+    ],
+    [
+     "non",
+     "no"
+    ],
+    [
+     "au revoir",
+     "goodbye"
+    ]
+   ],
+   "pattern": [
+    "Name the thing, then add s'il vous plaît. It turns any word into a polite request.",
+    [
+     [
+      "Un café, s'il vous plaît.",
+      "A coffee, please."
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "Bonjour !",
+     "Hello!"
+    ],
+    [
+     "B",
+     "Bonjour ! Un café, s'il vous plaît.",
+     "Hello! A coffee, please."
+    ],
+    [
+     "A",
+     "Oui.",
+     "Yes."
+    ],
+    [
+     "B",
+     "Merci ! Au revoir !",
+     "Thank you! Goodbye!"
+    ]
+   ],
+   "do": "You are at the counter. Greet the server, order a coffee politely, thank them and leave.",
+   "unit": 1
+  },
+  {
+   "id": "L2",
+   "title": "Say your name",
+   "goal": "introduce yourself to a neighbour or co-worker",
+   "sound": {
+    "what": "silent endings",
+    "how": "The last consonant is usually silent. Do not say the s in vous or suis, or the t in plaît.",
+    "pairs": [
+     "vous",
+     "je suis",
+     "s'il vous plaît"
+    ]
+   },
+   "items": [
+    [
+     "bonsoir",
+     "good evening"
+    ],
+    [
+     "monsieur",
+     "sir"
+    ],
+    [
+     "madame",
+     "madam"
+    ],
+    [
+     "je m'appelle",
+     "my name is"
+    ],
+    [
+     "et vous ?",
+     "and you? (polite)"
+    ],
+    [
+     "enchanté",
+     "nice to meet you"
+    ],
+    [
+     "je suis",
+     "I am"
+    ]
+   ],
+   "pattern": [
+    "Je m'appelle + your name. A woman writes enchantée. It sounds the same.",
+    [
+     [
+      "Je m'appelle Omar.",
+      "My name is Omar."
+     ],
+     [
+      "Je suis Marie.",
+      "I am Marie."
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "B",
+     "Bonsoir, madame. Je m'appelle Omar. Et vous ?",
+     "Good evening, madam. My name is Omar. And you?"
+    ],
+    [
+     "A",
+     "Je m'appelle Marie.",
+     "My name is Marie."
+    ],
+    [
+     "B",
+     "Enchanté !",
+     "Nice to meet you!"
+    ],
+    [
+     "A",
+     "Enchantée !",
+     "Nice to meet you!"
+    ]
+   ],
+   "do": "You meet a new neighbour in the evening. Greet them, give your name and ask for theirs.",
+   "unit": 1
+  },
+  {
+   "id": "L3",
+   "title": "How are you?",
+   "goal": "ask a friend how they are and answer",
+   "sound": {
+    "what": "ç and a",
+    "how": "ç always sounds like s. Say a with your mouth open and short, as in \"ah\".",
+    "pairs": [
+     "ça va",
+     "ça",
+     "salut"
+    ]
+   },
+   "items": [
+    [
+     "salut",
+     "hi, bye (friends)"
+    ],
+    [
+     "ça va ?",
+     "how are you?"
+    ],
+    [
+     "ça va bien",
+     "I'm fine"
+    ],
+    [
+     "très bien",
+     "very well"
+    ],
+    [
+     "et toi ?",
+     "and you? (friend)"
+    ],
+    [
+     "fatigué",
+     "tired"
+    ],
+    [
+     "à demain",
+     "see you tomorrow"
+    ]
+   ],
+   "pattern": [
+    "Two words for \"you\": toi or tu with friends and family, vous with everyone else. Not sure? Use vous. A woman writes fatiguée.",
+    [
+     [
+      "Ça va bien, merci. Et toi ?",
+      "I'm fine, thanks. And you? (friend)"
+     ],
+     [
+      "Ça va bien, merci. Et vous ?",
+      "I'm fine, thanks. And you? (polite)"
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "Salut ! Ça va ?",
+     "Hi! How are you?"
+    ],
+    [
+     "B",
+     "Ça va bien, merci. Et toi ?",
+     "I'm fine, thanks. And you?"
+    ],
+    [
+     "A",
+     "Je suis fatiguée.",
+     "I'm tired."
+    ],
+    [
+     "B",
+     "À demain !",
+     "See you tomorrow!"
+    ]
+   ],
+   "do": "A friend writes \"Salut ! Ça va ?\". Answer, ask them back and say see you tomorrow.",
+   "unit": 1
+  },
+  {
+   "id": "L4",
+   "title": "Where you live",
+   "goal": "say where you are from and where you live",
+   "sound": {
+    "what": "u and ou",
+    "how": "For ou, say \"oo\" as in food. For u, say \"ee\", hold your tongue still and round your lips.",
+    "pairs": [
+     "tu",
+     "vous",
+     "salut"
+    ]
+   },
+   "items": [
+    [
+     "je suis de",
+     "I am from"
+    ],
+    [
+     "tu es",
+     "you are (friend)"
+    ],
+    [
+     "vous êtes",
+     "you are (polite)"
+    ],
+    [
+     "j'habite à",
+     "I live in (a city)"
+    ],
+    [
+     "ici",
+     "here"
+    ],
+    [
+     "aussi",
+     "also, too"
+    ],
+    [
+     "au Canada",
+     "in Canada"
+    ]
+   ],
+   "pattern": [
+    "De = from. À = in or at, before a city.",
+    [
+     [
+      "Je suis de Delhi.",
+      "I am from Delhi."
+     ],
+     [
+      "J'habite à Toronto.",
+      "I live in Toronto."
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "Vous êtes de Toronto ?",
+     "Are you from Toronto?"
+    ],
+    [
+     "B",
+     "Non, je suis de Delhi. J'habite à Toronto. Et vous ?",
+     "No, I'm from Delhi. I live in Toronto. And you?"
+    ],
+    [
+     "A",
+     "J'habite ici aussi.",
+     "I live here too."
+    ]
+   ],
+   "do": "Say your name, the city you are from and the city you live in now.",
+   "unit": 1
+  },
+  {
+   "id": "L5",
+   "title": "One to five",
+   "goal": "count to five and say what you have",
+   "sound": {
+    "what": "joining words (liaison)",
+    "how": "A silent last letter wakes up before a vowel. Un enfant joins with n. Deux enfants joins with z.",
+    "pairs": [
+     "un enfant",
+     "deux enfants",
+     "trois enfants"
+    ]
+   },
+   "items": [
+    [
+     "un",
+     "one"
+    ],
+    [
+     "deux",
+     "two"
+    ],
+    [
+     "trois",
+     "three"
+    ],
+    [
+     "quatre",
+     "four"
+    ],
+    [
+     "cinq",
+     "five"
+    ],
+    [
+     "j'ai",
+     "I have"
+    ],
+    [
+     "un enfant",
+     "a child"
+    ]
+   ],
+   "pattern": [
+    "J'ai + a number + a thing. Add s for more than one. You do not hear the s.",
+    [
+     [
+      "J'ai un enfant.",
+      "I have a child."
+     ],
+     [
+      "J'ai deux enfants.",
+      "I have two children."
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "J'ai trois enfants. Et vous ?",
+     "I have three children. And you?"
+    ],
+    [
+     "B",
+     "J'ai un enfant.",
+     "I have one child."
+    ],
+    [
+     "A",
+     "Un enfant ?",
+     "One child?"
+    ],
+    [
+     "B",
+     "Oui, un.",
+     "Yes, one."
+    ]
+   ],
+   "do": "Checkpoint. With no notes, greet someone, give your name, say where you live and say how many children you have or order two coffees.",
+   "unit": 1,
+   "check": true
+  },
+  {
+   "id": "L6",
+   "title": "Your phone number",
+   "goal": "give a phone number one digit at a time",
+   "sound": {
+    "what": "last letters you do hear",
+    "how": "In numbers said alone, you hear the end: six and dix end in \"ss\", neuf in f, sept in t. The p in sept is silent.",
+    "pairs": [
+     "six",
+     "sept",
+     "dix"
+    ]
+   },
+   "items": [
+    [
+     "zéro",
+     "zero"
+    ],
+    [
+     "six",
+     "six"
+    ],
+    [
+     "sept",
+     "seven"
+    ],
+    [
+     "huit",
+     "eight"
+    ],
+    [
+     "neuf",
+     "nine"
+    ],
+    [
+     "dix",
+     "ten"
+    ],
+    [
+     "mon numéro",
+     "my number"
+    ],
+    [
+     "c'est",
+     "it is"
+    ]
+   ],
+   "pattern": [
+    "C'est + almost anything = it is. You will use it every day.",
+    [
+     [
+      "C'est mon numéro.",
+      "It's my number."
+     ],
+     [
+      "C'est ici.",
+      "It's here."
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "B",
+     "Mon numéro, c'est cinq, cinq, cinq, zéro, un, quatre, deux.",
+     "My number is 5-5-5-0-1-4-2."
+    ],
+    [
+     "A",
+     "Zéro, un, quatre, deux ?",
+     "0-1-4-2?"
+    ],
+    [
+     "B",
+     "Oui, c'est ça.",
+     "Yes, that's it."
+    ],
+    [
+     "A",
+     "Merci !",
+     "Thank you!"
+    ]
+   ],
+   "do": "Write a made-up phone number in words, starting with Mon numéro, c'est.",
+   "unit": 1
+  },
+  {
+   "id": "L7",
+   "title": "Ask for what you want",
+   "goal": "order politely and ask the price",
+   "sound": {
+    "what": "the French r",
+    "how": "Keep the tip of your tongue down, behind your lower teeth. The sound comes from the back, like a very light gargle.",
+    "pairs": [
+     "merci",
+     "trois",
+     "je voudrais"
+    ]
+   },
+   "items": [
+    [
+     "je voudrais",
+     "I would like"
+    ],
+    [
+     "un thé",
+     "a tea"
+    ],
+    [
+     "de l'eau",
+     "some water"
+    ],
+    [
+     "du pain",
+     "some bread"
+    ],
+    [
+     "et",
+     "and"
+    ],
+    [
+     "c'est combien ?",
+     "how much is it?"
+    ],
+    [
+     "un dollar",
+     "a dollar"
+    ]
+   ],
+   "pattern": [
+    "Je voudrais + the thing. Du and de l' mean \"some\". Learn them with the word for now.",
+    [
+     [
+      "Je voudrais du pain.",
+      "I would like some bread."
+     ],
+     [
+      "Je voudrais de l'eau.",
+      "I would like some water."
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "B",
+     "Bonjour, je voudrais un thé et du pain, s'il vous plaît.",
+     "Hello, I would like a tea and some bread, please."
+    ],
+    [
+     "A",
+     "Oui, monsieur.",
+     "Yes, sir."
+    ],
+    [
+     "B",
+     "C'est combien ?",
+     "How much is it?"
+    ],
+    [
+     "A",
+     "Six dollars.",
+     "Six dollars."
+    ]
+   ],
+   "do": "Order two things politely, then ask the price.",
+   "unit": 1
+  },
+  {
+   "id": "L8",
+   "title": "Things at home",
+   "goal": "name things around you",
+   "sound": {
+    "what": "le, la and é",
+    "how": "Le is short, like \"luh\". É is like the start of \"ay\", but your mouth does not move.",
+    "pairs": [
+     "le livre",
+     "la clé",
+     "le café"
+    ]
+   },
+   "items": [
+    [
+     "la porte",
+     "the door"
+    ],
+    [
+     "la table",
+     "the table"
+    ],
+    [
+     "la clé",
+     "the key"
+    ],
+    [
+     "le livre",
+     "the book"
+    ],
+    [
+     "le téléphone",
+     "the phone"
+    ],
+    [
+     "qu'est-ce que c'est ?",
+     "what is it?"
+    ],
+    [
+     "voici",
+     "here is"
+    ]
+   ],
+   "pattern": [
+    "Every noun is masculine (le, un) or feminine (la, une). There is mostly no reason, so learn the small word with the noun.",
+    [
+     [
+      "C'est une table.",
+      "It's a table."
+     ],
+     [
+      "C'est la clé.",
+      "It's the key."
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "Qu'est-ce que c'est ?",
+     "What is it?"
+    ],
+    [
+     "B",
+     "C'est la clé.",
+     "It's the key."
+    ],
+    [
+     "A",
+     "Et ici ?",
+     "And here?"
+    ],
+    [
+     "B",
+     "C'est le livre. Voici le téléphone.",
+     "It's the book. Here is the phone."
+    ]
+   ],
+   "do": "Look around you. Write four sentences with C'est le or C'est la.",
+   "unit": 1
+  },
+  {
+   "id": "L9",
+   "title": "When you don't understand",
+   "goal": "keep a conversation going when you are lost",
+   "sound": {
+    "what": "an and en",
+    "how": "Open your mouth as for \"ah\" and let the air go through your nose. An and en sound the same.",
+    "pairs": [
+     "français",
+     "enfant",
+     "lentement"
+    ]
+   },
+   "items": [
+    [
+     "je parle",
+     "I speak"
+    ],
+    [
+     "vous parlez",
+     "you speak (polite)"
+    ],
+    [
+     "français",
+     "French"
+    ],
+    [
+     "anglais",
+     "English"
+    ],
+    [
+     "un peu",
+     "a little"
+    ],
+    [
+     "je ne comprends pas",
+     "I don't understand"
+    ],
+    [
+     "répétez",
+     "repeat"
+    ],
+    [
+     "plus lentement",
+     "more slowly"
+    ]
+   ],
+   "pattern": [
+    "Not = ne before the verb and pas after it. In fast speech, people often drop ne.",
+    [
+     [
+      "Je ne comprends pas.",
+      "I don't understand."
+     ],
+     [
+      "Je ne parle pas anglais.",
+      "I don't speak English."
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "Vous parlez français ?",
+     "Do you speak French?"
+    ],
+    [
+     "B",
+     "Un peu. Je parle anglais.",
+     "A little. I speak English."
+    ],
+    [
+     "A",
+     "Vous habitez ici ?",
+     "Do you live here?"
+    ],
+    [
+     "B",
+     "Je ne comprends pas. Plus lentement, s'il vous plaît.",
+     "I don't understand. More slowly, please."
+    ]
+   ],
+   "do": "Someone speaks too fast. Say you don't understand, ask them to go slower and say you speak a little French.",
+   "unit": 1
+  },
+  {
+   "id": "L10",
+   "title": "Talk about work",
+   "goal": "say if you work and where",
+   "sound": {
+    "what": "ch and j",
+    "how": "Ch is like \"sh\" in shoe. J is the same with your voice on, like the s in measure.",
+    "pairs": [
+     "je cherche",
+     "je",
+     "bonjour"
+    ]
+   },
+   "items": [
+    [
+     "je travaille",
+     "I work"
+    ],
+    [
+     "vous travaillez",
+     "you work (polite)"
+    ],
+    [
+     "je cherche",
+     "I am looking for"
+    ],
+    [
+     "un travail",
+     "a job"
+    ],
+    [
+     "dans",
+     "in"
+    ],
+    [
+     "un magasin",
+     "a store"
+    ],
+    [
+     "un bureau",
+     "an office, a desk"
+    ]
+   ],
+   "pattern": [
+    "Most verbs work like parler. With je, the ending is -e and it is silent. With vous, it is -ez and sounds like \"ay\".",
+    [
+     [
+      "Je travaille dans un bureau.",
+      "I work in an office."
+     ],
+     [
+      "Vous travaillez ici ?",
+      "Do you work here?"
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "Vous travaillez ?",
+     "Do you work?"
+    ],
+    [
+     "B",
+     "Oui, je travaille dans un magasin. Et vous ?",
+     "Yes, I work in a store. And you?"
+    ],
+    [
+     "A",
+     "Non, je cherche un travail.",
+     "No, I'm looking for a job."
+    ]
+   ],
+   "do": "Checkpoint. With no notes, write six short lines: greeting, name, city, languages, work and goodbye.",
+   "unit": 1,
+   "check": true
+  },
+  {
+   "id": "L11",
+   "unit": 2,
+   "title": "Eleven to twenty",
+   "goal": "count to twenty",
+   "sound": {
+    "what": "on and an",
+    "how": "For \"on\", round your lips. For \"an\", open your mouth wide. Both go through the nose.",
+    "pairs": [
+     "onze",
+     "trente",
+     "onze ans"
+    ]
+   },
+   "items": [
+    [
+     "onze",
+     "eleven"
+    ],
+    [
+     "douze",
+     "twelve"
+    ],
+    [
+     "treize",
+     "thirteen"
+    ],
+    [
+     "quatorze",
+     "fourteen"
+    ],
+    [
+     "quinze",
+     "fifteen"
+    ],
+    [
+     "seize",
+     "sixteen"
+    ],
+    [
+     "dix-sept",
+     "seventeen"
+    ],
+    [
+     "vingt",
+     "twenty"
+    ]
+   ],
+   "pattern": [
+    "Seventeen, eighteen and nineteen are \"ten-seven\", \"ten-eight\" and \"ten-nine\".",
+    [
+     [
+      "dix-huit",
+      "eighteen"
+     ],
+     [
+      "dix-neuf",
+      "nineteen"
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "Un café et un thé, c'est combien ?",
+     "A coffee and a tea, how much is it?"
+    ],
+    [
+     "B",
+     "Douze dollars.",
+     "Twelve dollars."
+    ],
+    [
+     "A",
+     "Et du pain ?",
+     "And some bread?"
+    ],
+    [
+     "B",
+     "Quinze dollars.",
+     "Fifteen dollars."
+    ]
+   ],
+   "do": "Write these prices in words: $11, $14, $16 and $20. Add \"dollars\" each time."
+  },
+  {
+   "id": "L12",
+   "unit": 2,
+   "title": "How old are you?",
+   "goal": "ask and give an age",
+   "sound": {
+    "what": "silent letters in vingt",
+    "how": "Say vingt like \"vain\" through the nose. You do not hear the g or the t when it is alone. You do hear the t in vingt et un.",
+    "pairs": [
+     "vingt",
+     "vingt et un",
+     "vingt ans"
+    ]
+   },
+   "items": [
+    [
+     "vingt et un",
+     "twenty-one"
+    ],
+    [
+     "trente",
+     "thirty"
+    ],
+    [
+     "quarante",
+     "forty"
+    ],
+    [
+     "cinquante",
+     "fifty"
+    ],
+    [
+     "soixante",
+     "sixty"
+    ],
+    [
+     "un an",
+     "a year"
+    ],
+    [
+     "quel âge avez-vous ?",
+     "how old are you? (polite)"
+    ],
+    [
+     "tu as",
+     "you have (friend)"
+    ]
+   ],
+   "pattern": [
+    "French uses \"have\" for age: j'ai trente ans, never je suis. Hunger works the same way. The word ans must stay.",
+    [
+     [
+      "J'ai trente-quatre ans.",
+      "I am thirty-four."
+     ],
+     [
+      "J'ai faim.",
+      "I am hungry."
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "Quel âge avez-vous ?",
+     "How old are you?"
+    ],
+    [
+     "B",
+     "J'ai quarante-deux ans. Et vous ?",
+     "I am forty-two. And you?"
+    ],
+    [
+     "A",
+     "J'ai cinquante ans.",
+     "I am fifty."
+    ],
+    [
+     "B",
+     "Et l'enfant ?",
+     "And the child?"
+    ],
+    [
+     "A",
+     "Un an !",
+     "One year old!"
+    ]
+   ],
+   "do": "Say your age and the ages of two people in your family. Start with J'ai, then use Il a (he has) or Elle a (she has)."
+  },
+  {
+   "id": "L13",
+   "unit": 2,
+   "title": "Seventy to a thousand",
+   "goal": "understand prices",
+   "sound": {
+    "what": "cent and sans",
+    "how": "Both sound the same: \"sah\" through the nose.",
+    "pairs": [
+     "cent",
+     "deux cents",
+     "soixante"
+    ]
+   },
+   "items": [
+    [
+     "soixante-dix",
+     "seventy"
+    ],
+    [
+     "quatre-vingts",
+     "eighty"
+    ],
+    [
+     "quatre-vingt-dix",
+     "ninety"
+    ],
+    [
+     "cent",
+     "a hundred"
+    ],
+    [
+     "deux cents",
+     "two hundred"
+    ],
+    [
+     "mille",
+     "a thousand"
+    ],
+    [
+     "ça fait",
+     "that comes to"
+    ]
+   ],
+   "pattern": [
+    "Seventy is \"sixty-ten\", eighty is \"four twenties\" and ninety is \"four-twenty-ten\". Count on from there.",
+    [
+     [
+      "soixante et onze",
+      "seventy-one"
+     ],
+     [
+      "quatre-vingt-quinze",
+      "ninety-five"
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "C'est combien, le téléphone ?",
+     "How much is the phone?"
+    ],
+    [
+     "B",
+     "Deux cent cinquante dollars.",
+     "Two hundred and fifty dollars."
+    ],
+    [
+     "A",
+     "Et le livre ?",
+     "And the book?"
+    ],
+    [
+     "B",
+     "Vingt dollars. Ça fait deux cent soixante-dix dollars.",
+     "Twenty dollars. That comes to two hundred and seventy dollars."
+    ]
+   ],
+   "do": "Write these prices in words: $75, $80, $99 and $150."
+  },
+  {
+   "id": "L14",
+   "unit": 2,
+   "title": "Your country",
+   "goal": "say which country you come from",
+   "sound": {
+    "what": "ien and ienne",
+    "how": "In canadien, the end goes through the nose. In canadienne, you hear a clear n.",
+    "pairs": [
+     "canadien",
+     "canadienne",
+     "je viens"
+    ]
+   },
+   "items": [
+    [
+     "je viens de",
+     "I come from"
+    ],
+    [
+     "le pays",
+     "the country"
+    ],
+    [
+     "la France",
+     "France"
+    ],
+    [
+     "l'Inde",
+     "India"
+    ],
+    [
+     "le Maroc",
+     "Morocco"
+    ],
+    [
+     "les États-Unis",
+     "the United States"
+    ],
+    [
+     "canadien",
+     "Canadian (man)"
+    ],
+    [
+     "canadienne",
+     "Canadian (woman)"
+    ]
+   ],
+   "pattern": [
+    "From: du for a masculine country, de or d' for a feminine one, des for a plural one. Most countries that end in -e are feminine.",
+    [
+     [
+      "Je viens du Maroc.",
+      "I come from Morocco."
+     ],
+     [
+      "Je viens d'Inde.",
+      "I come from India."
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "Vous venez de France ?",
+     "Do you come from France?"
+    ],
+    [
+     "B",
+     "Non, je viens des États-Unis. Et vous ?",
+     "No, I come from the United States. And you?"
+    ],
+    [
+     "A",
+     "Je suis canadienne.",
+     "I am Canadian."
+    ],
+    [
+     "B",
+     "J'habite au Canada aussi.",
+     "I live in Canada too."
+    ]
+   ],
+   "do": "Write four lines about yourself: name, age, country and city.",
+   "read": {
+    "lines": [
+     [
+      "Je m'appelle Samira. J'ai trente-neuf ans.",
+      "My name is Samira. I am thirty-nine."
+     ],
+     [
+      "Je viens du Maroc.",
+      "I come from Morocco."
+     ],
+     [
+      "J'habite à Ottawa, au Canada.",
+      "I live in Ottawa, Canada."
+     ],
+     [
+      "J'ai deux enfants.",
+      "I have two children."
+     ]
+    ],
+    "ask": [
+     [
+      "How old is Samira?",
+      "39"
+     ],
+     [
+      "Where does she come from?",
+      "Morocco"
+     ],
+     [
+      "How many children does she have?",
+      "Two"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "L15",
+   "unit": 3,
+   "title": "Rooms",
+   "goal": "name the rooms in a home",
+   "sound": {
+    "what": "the French r again",
+    "how": "Do not curl your tongue for the r in porte or chambre. Keep it soft, at the back.",
+    "pairs": [
+     "la chambre",
+     "la porte",
+     "derrière"
+    ]
+   },
+   "items": [
+    [
+     "la maison",
+     "the house"
+    ],
+    [
+     "l'appartement",
+     "the apartment"
+    ],
+    [
+     "la cuisine",
+     "the kitchen"
+    ],
+    [
+     "la chambre",
+     "the bedroom"
+    ],
+    [
+     "la salle de bains",
+     "the bathroom"
+    ],
+    [
+     "une chaise",
+     "a chair"
+    ],
+    [
+     "le lit",
+     "the bed"
+    ],
+    [
+     "il y a",
+     "there is, there are"
+    ]
+   ],
+   "pattern": [
+    "Il y a works for one thing or many. It never changes.",
+    [
+     [
+      "Il y a une table dans la cuisine.",
+      "There is a table in the kitchen."
+     ],
+     [
+      "Il y a deux chambres.",
+      "There are two bedrooms."
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "Voici l'appartement.",
+     "Here is the apartment."
+    ],
+    [
+     "B",
+     "Il y a deux chambres ?",
+     "Are there two bedrooms?"
+    ],
+    [
+     "A",
+     "Non, une chambre, une cuisine et une salle de bains.",
+     "No, one bedroom, a kitchen and a bathroom."
+    ],
+    [
+     "B",
+     "C'est petit !",
+     "It's small!"
+    ]
+   ],
+   "do": "Describe your home in four lines. Start each line with Il y a."
+  },
+  {
+   "id": "L16",
+   "unit": 3,
+   "title": "Colours",
+   "goal": "say the colour of things",
+   "sound": {
+    "what": "the last letter that wakes up",
+    "how": "Vert has a silent t. In verte you hear it. The same happens with gris and grise.",
+    "pairs": [
+     "vert",
+     "verte",
+     "grise"
+    ]
+   },
+   "items": [
+    [
+     "blanc",
+     "white"
+    ],
+    [
+     "noir",
+     "black"
+    ],
+    [
+     "rouge",
+     "red"
+    ],
+    [
+     "bleu",
+     "blue"
+    ],
+    [
+     "vert",
+     "green"
+    ],
+    [
+     "gris",
+     "grey"
+    ],
+    [
+     "le sac",
+     "the bag"
+    ],
+    [
+     "la voiture",
+     "the car"
+    ]
+   ],
+   "pattern": [
+    "The colour goes after the thing. Add e for a feminine word, unless the colour already ends in e, like rouge. Add s for more than one. White is special: blanc, blanche.",
+    [
+     [
+      "un sac noir",
+      "a black bag"
+     ],
+     [
+      "une voiture blanche",
+      "a white car"
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "C'est la voiture rouge ?",
+     "Is it the red car?"
+    ],
+    [
+     "B",
+     "Non, c'est la voiture bleue.",
+     "No, it's the blue car."
+    ],
+    [
+     "A",
+     "Et le sac ?",
+     "And the bag?"
+    ],
+    [
+     "B",
+     "Le sac est vert.",
+     "The bag is green."
+    ]
+   ],
+   "do": "Find five things around you. Write each one with un or une and its colour."
+  },
+  {
+   "id": "L17",
+   "unit": 3,
+   "title": "Where is it?",
+   "goal": "say where things are",
+   "sound": {
+    "what": "u in sur, ou in sous",
+    "how": "Sur means on and sous means under. Listen for the vowel: tight lips and \"ee\" for sur, plain \"oo\" for sous.",
+    "pairs": [
+     "sur",
+     "sous",
+     "sur la table"
+    ]
+   },
+   "items": [
+    [
+     "où est",
+     "where is"
+    ],
+    [
+     "sur",
+     "on"
+    ],
+    [
+     "sous",
+     "under"
+    ],
+    [
+     "devant",
+     "in front of"
+    ],
+    [
+     "derrière",
+     "behind"
+    ],
+    [
+     "entre",
+     "between"
+    ],
+    [
+     "à côté de",
+     "next to"
+    ],
+    [
+     "l'ordinateur",
+     "the computer"
+    ]
+   ],
+   "pattern": [
+    "After à côté, use du before a le word, de la before a la word, de l' before a vowel and des before a plural.",
+    [
+     [
+      "La clé est sur la table.",
+      "The key is on the table."
+     ],
+     [
+      "Le sac est à côté du lit.",
+      "The bag is next to the bed."
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "Où est le téléphone ?",
+     "Where is the phone?"
+    ],
+    [
+     "B",
+     "Sur le bureau, à côté de l'ordinateur.",
+     "On the desk, next to the computer."
+    ],
+    [
+     "A",
+     "Et la clé ?",
+     "And the key?"
+    ],
+    [
+     "B",
+     "Sous le livre !",
+     "Under the book!"
+    ]
+   ],
+   "do": "Say where four things are in your room. Use sur, sous, devant and à côté de.",
+   "read": {
+    "lines": [
+     [
+      "Voici la maison. Il y a trois chambres.",
+      "Here is the house. There are three bedrooms."
+     ],
+     [
+      "La cuisine est blanche.",
+      "The kitchen is white."
+     ],
+     [
+      "Il y a une table et quatre chaises rouges.",
+      "There is a table and four red chairs."
+     ],
+     [
+      "La voiture est devant la maison.",
+      "The car is in front of the house."
+     ]
+    ],
+    "ask": [
+     [
+      "How many bedrooms are there?",
+      "Three"
+     ],
+     [
+      "What colour are the chairs?",
+      "Red"
+     ],
+     [
+      "Where is the car?",
+      "In front of the house"
+     ]
+    ]
+   },
+   "check": true
+  },
+  {
+   "id": "L18",
+   "unit": 4,
+   "title": "My job",
+   "goal": "say what you do",
+   "sound": {
+    "what": "ier and ière",
+    "how": "Infirmier ends in \"ay\". Infirmière ends in an open \"e\", then r.",
+    "pairs": [
+     "infirmier",
+     "infirmière",
+     "cuisinier"
+    ]
+   },
+   "items": [
+    [
+     "un infirmier",
+     "a nurse (man)"
+    ],
+    [
+     "une infirmière",
+     "a nurse (woman)"
+    ],
+    [
+     "un cuisinier",
+     "a cook (man)"
+    ],
+    [
+     "un vendeur",
+     "a salesperson (man)"
+    ],
+    [
+     "un professeur",
+     "a teacher"
+    ],
+    [
+     "un emploi",
+     "a position, a job"
+    ],
+    [
+     "un collègue",
+     "a co-worker"
+    ],
+    [
+     "un entrepôt",
+     "a warehouse"
+    ]
+   ],
+   "pattern": [
+    "Leave out un or une when you say your job: Je suis cuisinier. After c'est, keep it.",
+    [
+     [
+      "Je suis infirmière.",
+      "I am a nurse."
+     ],
+     [
+      "C'est un collègue.",
+      "He is a co-worker."
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "Vous travaillez ici ?",
+     "Do you work here?"
+    ],
+    [
+     "B",
+     "Oui, je suis vendeur. Et vous ?",
+     "Yes, I am a salesperson. And you?"
+    ],
+    [
+     "A",
+     "Je suis cuisinière. Je travaille à l'hôpital.",
+     "I am a cook. I work at the hospital."
+    ],
+    [
+     "B",
+     "Moi, je cherche un emploi dans un entrepôt.",
+     "Me, I'm looking for a job in a warehouse."
+    ]
+   ],
+   "do": "Say your job, where you work and one thing about a co-worker."
+  },
+  {
+   "id": "L19",
+   "unit": 4,
+   "title": "Likes and dislikes",
+   "goal": "say what you like and don't like",
+   "sound": {
+    "what": "j'aime",
+    "how": "Say \"zhem\", in one beat. The final e is silent.",
+    "pairs": [
+     "j'aime",
+     "j'aime bien",
+     "je n'aime pas"
+    ]
+   },
+   "items": [
+    [
+     "j'aime",
+     "I like, I love"
+    ],
+    [
+     "je n'aime pas",
+     "I don't like"
+    ],
+    [
+     "beaucoup",
+     "a lot"
+    ],
+    [
+     "bien",
+     "well"
+    ],
+    [
+     "la musique",
+     "music"
+    ],
+    [
+     "le matin",
+     "the morning"
+    ],
+    [
+     "le soir",
+     "the evening"
+    ],
+    [
+     "mais",
+     "but"
+    ]
+   ],
+   "pattern": [
+    "After aimer, use le, la or les, even when English uses nothing.",
+    [
+     [
+      "J'aime le café.",
+      "I like coffee."
+     ],
+     [
+      "Je n'aime pas le thé.",
+      "I don't like tea."
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "Vous aimez le travail ici ?",
+     "Do you like the work here?"
+    ],
+    [
+     "B",
+     "Oui, beaucoup, mais je n'aime pas travailler le soir.",
+     "Yes, a lot, but I don't like working in the evening."
+    ],
+    [
+     "A",
+     "Moi, je n'aime pas le matin !",
+     "Me, I don't like mornings!"
+    ],
+    [
+     "B",
+     "Vous aimez le café ?",
+     "Do you like coffee?"
+    ],
+    [
+     "A",
+     "Oui, beaucoup !",
+     "Yes, a lot!"
+    ]
+   ],
+   "do": "Write two things you like and two things you don't like. Join two of them with mais."
+  },
+  {
+   "id": "L20",
+   "unit": 4,
+   "title": "We and they",
+   "goal": "talk about what other people do",
+   "sound": {
+    "what": "the silent -ent",
+    "how": "Il parle and ils parlent sound the same. Never say the -ent.",
+    "pairs": [
+     "il parle",
+     "ils parlent",
+     "elles travaillent"
+    ]
+   },
+   "items": [
+    [
+     "nous travaillons",
+     "we work"
+    ],
+    [
+     "ils travaillent",
+     "they work"
+    ],
+    [
+     "il parle",
+     "he speaks"
+    ],
+    [
+     "elle habite",
+     "she lives"
+    ],
+    [
+     "on parle",
+     "we speak (everyday)"
+    ],
+    [
+     "avec",
+     "with"
+    ],
+    [
+     "lui",
+     "him"
+    ],
+    [
+     "eux",
+     "them"
+    ]
+   ],
+   "pattern": [
+    "Take off -er and add: je -e, tu -es, il or elle -e, nous -ons, vous -ez, ils or elles -ent. In everyday speech, on replaces nous.",
+    [
+     [
+      "Nous parlons français.",
+      "We speak French."
+     ],
+     [
+      "Je travaille avec elle.",
+      "I work with her."
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "Vous travaillez avec Karim ?",
+     "Do you work with Karim?"
+    ],
+    [
+     "B",
+     "Oui, je travaille avec lui. Il parle anglais et français.",
+     "Yes, I work with him. He speaks English and French."
+    ],
+    [
+     "A",
+     "Et Lina et Marc ?",
+     "And Lina and Marc?"
+    ],
+    [
+     "B",
+     "Ils travaillent le soir.",
+     "They work in the evening."
+    ]
+   ],
+   "do": "Write four lines about a friend: city, job, languages and one thing they don't like.",
+   "read": {
+    "lines": [
+     [
+      "Diego habite à Montréal. Il est cuisinier.",
+      "Diego lives in Montreal. He is a cook."
+     ],
+     [
+      "Il travaille avec trois collègues.",
+      "He works with three co-workers."
+     ],
+     [
+      "Ils parlent français et un peu anglais.",
+      "They speak French and a little English."
+     ],
+     [
+      "Diego aime la musique, mais il n'aime pas travailler le matin.",
+      "Diego likes music, but he doesn't like working in the morning."
+     ]
+    ],
+    "ask": [
+     [
+      "What is Diego's job?",
+      "He is a cook"
+     ],
+     [
+      "How many co-workers does he have?",
+      "Three"
+     ],
+     [
+      "When does he not like working?",
+      "In the morning"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "L21",
+   "unit": 5,
+   "title": "Question words",
+   "goal": "ask for the information you need",
+   "sound": {
+    "what": "qu sounds like k",
+    "how": "There is no \"w\" sound in qui or quand: say \"kee\" and \"kahn\".",
+    "pairs": [
+     "qui",
+     "quand",
+     "qu'est-ce que c'est ?"
+    ]
+   },
+   "items": [
+    [
+     "qui",
+     "who"
+    ],
+    [
+     "quand",
+     "when"
+    ],
+    [
+     "comment",
+     "how"
+    ],
+    [
+     "pourquoi",
+     "why"
+    ],
+    [
+     "parce que",
+     "because"
+    ],
+    [
+     "combien de",
+     "how many"
+    ],
+    [
+     "est-ce que",
+     "(opens a yes or no question)"
+    ],
+    [
+     "où",
+     "where"
+    ]
+   ],
+   "pattern": [
+    "Put est-ce que in front of a normal sentence and it becomes a question. Question words go before it.",
+    [
+     [
+      "Est-ce que vous parlez anglais ?",
+      "Do you speak English?"
+     ],
+     [
+      "Où est-ce que vous travaillez ?",
+      "Where do you work?"
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "Pourquoi est-ce que vous parlez français ?",
+     "Why do you speak French?"
+    ],
+    [
+     "B",
+     "Parce que je cherche un emploi ici.",
+     "Because I'm looking for a job here."
+    ],
+    [
+     "A",
+     "Où est-ce que vous habitez ?",
+     "Where do you live?"
+    ],
+    [
+     "B",
+     "J'habite à Québec.",
+     "I live in Quebec City."
+    ]
+   ],
+   "do": "Write four questions to ask a new co-worker. Use où, quand, pourquoi and est-ce que."
+  },
+  {
+   "id": "L22",
+   "unit": 5,
+   "title": "Rent a room",
+   "goal": "ask about a place to rent",
+   "sound": {
+    "what": "oi",
+    "how": "Say \"wa\". Mois is \"mwa\" and the s is silent.",
+    "pairs": [
+     "un mois",
+     "moi",
+     "trois"
+    ]
+   },
+   "items": [
+    [
+     "louer",
+     "to rent"
+    ],
+    [
+     "le loyer",
+     "the rent"
+    ],
+    [
+     "par mois",
+     "a month (each month)"
+    ],
+    [
+     "libre",
+     "free, available"
+    ],
+    [
+     "près de",
+     "near"
+    ],
+    [
+     "visiter",
+     "to visit"
+    ],
+    [
+     "le métro",
+     "the subway"
+    ],
+    [
+     "grande",
+     "big (feminine)"
+    ]
+   ],
+   "pattern": [
+    "Près de changes like à côté de: près du métro. To ask the rent, say: C'est combien, le loyer ?",
+    [
+     [
+      "L'appartement est près du métro.",
+      "The apartment is near the subway."
+     ],
+     [
+      "Est-ce que la chambre est libre ?",
+      "Is the room available?"
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "Bonjour, est-ce que l'appartement est libre ?",
+     "Hello, is the apartment available?"
+    ],
+    [
+     "B",
+     "Oui. Le loyer est neuf cents dollars par mois.",
+     "Yes. The rent is nine hundred dollars a month."
+    ],
+    [
+     "A",
+     "C'est près du métro ?",
+     "Is it near the subway?"
+    ],
+    [
+     "B",
+     "Oui, très près. Vous voulez visiter ?",
+     "Yes, very near. Do you want to visit?"
+    ],
+    [
+     "A",
+     "Oui, merci !",
+     "Yes, thank you!"
+    ]
+   ],
+   "do": "Write a message to a landlord. Ask if the room is free, the rent and if it is near the subway."
+  },
+  {
+   "id": "L23",
+   "unit": 5,
+   "title": "Fill in a form",
+   "goal": "give your details and spell your name",
+   "sound": {
+    "what": "letters that trick English speakers",
+    "how": "E is \"uh\", I is \"ee\", G is \"zhay\" and J is \"zhee\".",
+    "pairs": [
+     "E",
+     "I",
+     "G",
+     "J"
+    ]
+   },
+   "items": [
+    [
+     "le nom",
+     "the last name"
+    ],
+    [
+     "le prénom",
+     "the first name"
+    ],
+    [
+     "l'adresse",
+     "the address"
+    ],
+    [
+     "le code postal",
+     "the postal code"
+    ],
+    [
+     "le courriel",
+     "the email"
+    ],
+    [
+     "la date de naissance",
+     "the date of birth"
+    ],
+    [
+     "comment ça s'écrit ?",
+     "how is it spelled?"
+    ],
+    [
+     "quel",
+     "which, what"
+    ]
+   ],
+   "pattern": [
+    "Quel changes with the word: quel nom, quelle adresse. It always sounds the same.",
+    [
+     [
+      "Quel est votre nom ?",
+      "What is your last name?"
+     ],
+     [
+      "Quelle est votre adresse ?",
+      "What is your address?"
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "Quel est votre nom ?",
+     "What is your last name?"
+    ],
+    [
+     "B",
+     "Silva.",
+     "Silva."
+    ],
+    [
+     "A",
+     "Comment ça s'écrit ?",
+     "How is it spelled?"
+    ],
+    [
+     "B",
+     "S, I, L, V, A.",
+     "S, I, L, V, A."
+    ],
+    [
+     "A",
+     "Et votre prénom ?",
+     "And your first name?"
+    ],
+    [
+     "B",
+     "Ana. A, N, A.",
+     "Ana. A, N, A."
+    ]
+   ],
+   "do": "Write a form about yourself: last name, first name, address, postal code and email. Then spell your name out loud. Use made-up details if you share this page.",
+   "read": {
+    "lines": [
+     [
+      "Chambre à louer, près de l'université.",
+      "Room for rent, near the university."
+     ],
+     [
+      "Le loyer est sept cent cinquante dollars par mois.",
+      "The rent is seven hundred and fifty dollars a month."
+     ],
+     [
+      "La cuisine est grande.",
+      "The kitchen is big."
+     ],
+     [
+      "La chambre est libre en septembre.",
+      "The room is available in September."
+     ]
+    ],
+    "ask": [
+     [
+      "How much is the rent?",
+      "$750 a month"
+     ],
+     [
+      "What is big?",
+      "The kitchen"
+     ],
+     [
+      "When is the room available?",
+      "In September"
+     ]
+    ]
+   },
+   "check": true
+  },
+  {
+   "id": "L24",
+   "unit": 6,
+   "title": "My family",
+   "goal": "introduce your family",
+   "sound": {
+    "what": "œ in sœur",
+    "how": "Say \"uh\" with round lips. Sœur is one beat.",
+    "pairs": [
+     "la sœur",
+     "ma sœur",
+     "neuf"
+    ]
+   },
+   "items": [
+    [
+     "la mère",
+     "the mother"
+    ],
+    [
+     "le père",
+     "the father"
+    ],
+    [
+     "la sœur",
+     "the sister"
+    ],
+    [
+     "le frère",
+     "the brother"
+    ],
+    [
+     "la fille",
+     "the daughter, the girl"
+    ],
+    [
+     "le fils",
+     "the son"
+    ],
+    [
+     "la femme",
+     "the wife, the woman"
+    ],
+    [
+     "le mari",
+     "the husband"
+    ]
+   ],
+   "pattern": [
+    "My is mon for a le word, ma for a la word and mes for more than one. His and her are the same: son, sa, ses. They match the word that follows, not the owner.",
+    [
+     [
+      "ma sœur et mon frère",
+      "my sister and my brother"
+     ],
+     [
+      "sa mère",
+      "his mother, her mother"
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "C'est votre famille ?",
+     "Is this your family?"
+    ],
+    [
+     "B",
+     "Oui, voici ma femme et mes deux filles.",
+     "Yes, here are my wife and my two daughters."
+    ],
+    [
+     "A",
+     "Et lui, c'est votre fils ?",
+     "And him, is he your son?"
+    ],
+    [
+     "B",
+     "Non, c'est mon frère !",
+     "No, he's my brother!"
+    ]
+   ],
+   "do": "Write five lines that introduce your family. Use mon, ma and mes."
+  },
+  {
+   "id": "L25",
+   "unit": 6,
+   "title": "What are they like?",
+   "goal": "describe a person",
+   "sound": {
+    "what": "the last letter that wakes up, again",
+    "how": "Petit has a silent t, petite does not. Grand has a silent d, grande does not.",
+    "pairs": [
+     "petit",
+     "petite",
+     "grand"
+    ]
+   },
+   "items": [
+    [
+     "grand",
+     "tall, big"
+    ],
+    [
+     "petit",
+     "short, small"
+    ],
+    [
+     "jeune",
+     "young"
+    ],
+    [
+     "vieux",
+     "old"
+    ],
+    [
+     "gentil",
+     "kind"
+    ],
+    [
+     "beau",
+     "beautiful, handsome"
+    ],
+    [
+     "nouveau",
+     "new"
+    ],
+    [
+     "drôle",
+     "funny"
+    ]
+   ],
+   "pattern": [
+    "Add e for a woman: grande, petite. Some change more: vieille, gentille, belle, nouvelle. These short words often go before the noun.",
+    [
+     [
+      "Elle est grande et drôle.",
+      "She is tall and funny."
+     ],
+     [
+      "C'est une belle maison.",
+      "It's a beautiful house."
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "Comment est votre collègue ?",
+     "What is your co-worker like?"
+    ],
+    [
+     "B",
+     "Il est jeune et très gentil.",
+     "He is young and very kind."
+    ],
+    [
+     "A",
+     "Il est grand ?",
+     "Is he tall?"
+    ],
+    [
+     "B",
+     "Non, il est petit, mais il est très drôle !",
+     "No, he is short, but he is very funny!"
+    ]
+   ],
+   "do": "Describe two people you know. Use three describing words for each one."
+  },
+  {
+   "id": "L26",
+   "unit": 6,
+   "title": "What are they wearing?",
+   "goal": "say what someone is wearing",
+   "sound": {
+    "what": "ch in chemise and chaussures",
+    "how": "It is always \"sh\", never \"tch\".",
+    "pairs": [
+     "une chemise",
+     "des chaussures",
+     "je cherche"
+    ]
+   },
+   "items": [
+    [
+     "il porte",
+     "he is wearing"
+    ],
+    [
+     "une chemise",
+     "a shirt"
+    ],
+    [
+     "un pantalon",
+     "pants"
+    ],
+    [
+     "une robe",
+     "a dress"
+    ],
+    [
+     "un manteau",
+     "a coat"
+    ],
+    [
+     "des chaussures",
+     "shoes"
+    ],
+    [
+     "des lunettes",
+     "glasses"
+    ],
+    [
+     "une photo",
+     "a photo"
+    ]
+   ],
+   "pattern": [
+    "This is ce for a le word, and cette for every la word. A le word that starts with a vowel or a silent h takes cet. These is ces.",
+    [
+     [
+      "ce manteau, cette robe",
+      "this coat, this dress"
+     ],
+     [
+      "cet homme, ces chaussures",
+      "this man, these shoes"
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "Qui est cet homme sur la photo ?",
+     "Who is this man in the photo?"
+    ],
+    [
+     "B",
+     "Avec le manteau noir ? C'est mon père.",
+     "With the black coat? That's my father."
+    ],
+    [
+     "A",
+     "Et la femme ?",
+     "And the woman?"
+    ],
+    [
+     "B",
+     "Elle porte une robe bleue. C'est ma mère.",
+     "She is wearing a blue dress. That's my mother."
+    ]
+   ],
+   "do": "Look at a photo of two people. Say who they are, what they are like and what they are wearing.",
+   "read": {
+    "lines": [
+     [
+      "Voici ma sœur Nora. Elle a vingt-neuf ans.",
+      "Here is my sister Nora. She is twenty-nine."
+     ],
+     [
+      "Elle est petite et très drôle.",
+      "She is short and very funny."
+     ],
+     [
+      "Sur cette photo, elle porte un manteau rouge et des lunettes.",
+      "In this photo, she is wearing a red coat and glasses."
+     ],
+     [
+      "L'homme à côté d'elle, c'est son mari. Il est professeur.",
+      "The man next to her is her husband. He is a teacher."
+     ]
+    ],
+    "ask": [
+     [
+      "How old is Nora?",
+      "29"
+     ],
+     [
+      "What is she wearing?",
+      "A red coat and glasses"
+     ],
+     [
+      "What does her husband do?",
+      "He is a teacher"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "L27",
+   "unit": 7,
+   "title": "Ask the way",
+   "goal": "ask for and follow directions",
+   "sound": {
+    "what": "oi and r together",
+    "how": "Droit is \"drwa\". Start the r at the back, then open to \"wa\".",
+    "pairs": [
+     "tout droit",
+     "à droite",
+     "trois"
+    ]
+   },
+   "items": [
+    [
+     "pardon",
+     "excuse me, sorry"
+    ],
+    [
+     "à gauche",
+     "on the left"
+    ],
+    [
+     "à droite",
+     "on the right"
+    ],
+    [
+     "tout droit",
+     "straight ahead"
+    ],
+    [
+     "tournez",
+     "turn (polite)"
+    ],
+    [
+     "prenez",
+     "take (polite)"
+    ],
+    [
+     "la rue",
+     "the street"
+    ],
+    [
+     "loin",
+     "far"
+    ]
+   ],
+   "pattern": [
+    "To give directions, use the vous form without vous. For a friend, use tourne and prends.",
+    [
+     [
+      "Tournez à gauche.",
+      "Turn left."
+     ],
+     [
+      "Prenez la première rue à droite.",
+      "Take the first street on the right."
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "Pardon, madame, où est le métro ?",
+     "Excuse me, madam, where is the subway?"
+    ],
+    [
+     "B",
+     "Prenez cette rue, puis tournez à gauche.",
+     "Take this street, then turn left."
+    ],
+    [
+     "A",
+     "C'est loin ?",
+     "Is it far?"
+    ],
+    [
+     "B",
+     "Non, c'est à cinq minutes.",
+     "No, it's five minutes away."
+    ]
+   ],
+   "do": "Give directions from your home to the nearest store. Use three instructions."
+  },
+  {
+   "id": "L28",
+   "unit": 7,
+   "title": "Places in town",
+   "goal": "say where you are going",
+   "sound": {
+    "what": "je vais and vous allez",
+    "how": "The s in vais is silent. Vous allez joins with a z: \"voo-zah-lay\".",
+    "pairs": [
+     "je vais",
+     "vous allez",
+     "ils vont"
+    ]
+   },
+   "items": [
+    [
+     "je vais",
+     "I am going"
+    ],
+    [
+     "vous allez",
+     "you are going (polite)"
+    ],
+    [
+     "la gare",
+     "the train station"
+    ],
+    [
+     "la banque",
+     "the bank"
+    ],
+    [
+     "la pharmacie",
+     "the pharmacy"
+    ],
+    [
+     "l'hôpital",
+     "the hospital"
+    ],
+    [
+     "le supermarché",
+     "the supermarket"
+    ],
+    [
+     "l'école",
+     "the school"
+    ]
+   ],
+   "pattern": [
+    "To the: au for a le word, à la for a la word, à l' before a vowel, aux for a plural. Aller is irregular: je vais, tu vas, il va, nous allons, vous allez, ils vont.",
+    [
+     [
+      "Je vais au supermarché.",
+      "I am going to the supermarket."
+     ],
+     [
+      "Elle va à la banque.",
+      "She is going to the bank."
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "Où est-ce que vous allez ?",
+     "Where are you going?"
+    ],
+    [
+     "B",
+     "Je vais à la pharmacie, puis à la gare. Et vous ?",
+     "I'm going to the pharmacy, then to the train station. And you?"
+    ],
+    [
+     "A",
+     "Moi, je vais à l'école avec mon fils.",
+     "Me, I'm going to the school with my son."
+    ]
+   ],
+   "do": "Write four places you go every week. Start with Je vais, and use au, à la or à l'."
+  },
+  {
+   "id": "L29",
+   "unit": 7,
+   "title": "Bus and train",
+   "goal": "buy a ticket and take the bus",
+   "sound": {
+    "what": "silent endings again",
+    "how": "The last letter is silent. Aller ends in \"ay\". Billet and arrêt end in a more open sound, like the e in \"bet\".",
+    "pairs": [
+     "aller",
+     "un billet",
+     "l'arrêt"
+    ]
+   },
+   "items": [
+    [
+     "le bus",
+     "the bus"
+    ],
+    [
+     "le train",
+     "the train"
+    ],
+    [
+     "à pied",
+     "on foot"
+    ],
+    [
+     "un billet",
+     "a ticket"
+    ],
+    [
+     "un aller simple",
+     "a one-way ticket"
+    ],
+    [
+     "un aller-retour",
+     "a round-trip ticket"
+    ],
+    [
+     "l'arrêt",
+     "the stop"
+    ],
+    [
+     "je prends",
+     "I take"
+    ]
+   ],
+   "pattern": [
+    "Prendre: je prends, vous prenez, ils prennent. Chez means at someone's home or office.",
+    [
+     [
+      "Je prends le bus pour aller au travail.",
+      "I take the bus to go to work."
+     ],
+     [
+      "Je vais chez mon frère.",
+      "I'm going to my brother's place."
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "Un billet pour Québec, s'il vous plaît.",
+     "A ticket to Quebec City, please."
+    ],
+    [
+     "B",
+     "Un aller simple ?",
+     "One way?"
+    ],
+    [
+     "A",
+     "Non, un aller-retour. C'est combien ?",
+     "No, a round trip. How much is it?"
+    ],
+    [
+     "B",
+     "Quatre-vingts dollars.",
+     "Eighty dollars."
+    ]
+   ],
+   "do": "Write a text to a friend that explains how to get to your home.",
+   "read": {
+    "lines": [
+     [
+      "Salut Ben ! Pour aller chez moi, tu prends le métro.",
+      "Hi Ben! To get to my place, you take the subway."
+     ],
+     [
+      "Tu vas tout droit, puis tu tournes à droite.",
+      "You go straight, then you turn right."
+     ],
+     [
+      "Il y a une pharmacie à côté de ma maison.",
+      "There is a pharmacy next to my house."
+     ],
+     [
+      "C'est à dix minutes à pied.",
+      "It's ten minutes on foot."
+     ]
+    ],
+    "ask": [
+     [
+      "How does Ben travel?",
+      "By subway"
+     ],
+     [
+      "Which way does he turn?",
+      "Right"
+     ],
+     [
+      "What is next to the house?",
+      "A pharmacy"
+     ]
+    ]
+   },
+   "check": true
+  },
+  {
+   "id": "L30",
+   "unit": 8,
+   "title": "At the store",
+   "goal": "name everyday food",
+   "sound": {
+    "what": "un œuf, des œufs",
+    "how": "You hear the f in un œuf. In des œufs the f and s are silent: \"day-zuh\".",
+    "pairs": [
+     "un œuf",
+     "des œufs",
+     "deux"
+    ]
+   },
+   "items": [
+    [
+     "le fromage",
+     "cheese"
+    ],
+    [
+     "le poulet",
+     "chicken"
+    ],
+    [
+     "la viande",
+     "meat"
+    ],
+    [
+     "le poisson",
+     "fish"
+    ],
+    [
+     "le riz",
+     "rice"
+    ],
+    [
+     "les légumes",
+     "vegetables"
+    ],
+    [
+     "une pomme",
+     "an apple"
+    ],
+    [
+     "un œuf",
+     "an egg"
+    ]
+   ],
+   "pattern": [
+    "Some is du for a le word, de la for a la word, de l' before a vowel and des for a plural. After pas, use only de.",
+    [
+     [
+      "Je voudrais du riz et de la viande.",
+      "I would like some rice and some meat."
+     ],
+     [
+      "Je ne mange pas de viande.",
+      "I don't eat meat."
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "Bonjour, qu'est-ce que vous cherchez ?",
+     "Hello, what are you looking for?"
+    ],
+    [
+     "B",
+     "Du poulet et des légumes.",
+     "Chicken and vegetables."
+    ],
+    [
+     "A",
+     "Le poulet est ici.",
+     "The chicken is here."
+    ],
+    [
+     "B",
+     "Merci. Et est-ce qu'il y a du poisson ?",
+     "Thank you. And is there any fish?"
+    ]
+   ],
+   "do": "Write what is in your kitchen now: four things with du, de la or des."
+  },
+  {
+   "id": "L31",
+   "unit": 8,
+   "title": "How much?",
+   "goal": "ask for a quantity",
+   "sound": {
+    "what": "eille",
+    "how": "Bouteille ends like \"eh\" and then \"y\". The l is not sounded.",
+    "pairs": [
+     "une bouteille",
+     "une bouteille d'eau",
+     "une oreille"
+    ]
+   },
+   "items": [
+    [
+     "un kilo de",
+     "a kilo of"
+    ],
+    [
+     "un litre de",
+     "a litre of"
+    ],
+    [
+     "une bouteille de",
+     "a bottle of"
+    ],
+    [
+     "assez de",
+     "enough"
+    ],
+    [
+     "trop de",
+     "too much"
+    ],
+    [
+     "le lait",
+     "milk"
+    ],
+    [
+     "le sucre",
+     "sugar"
+    ],
+    [
+     "j'achète",
+     "I buy"
+    ]
+   ],
+   "pattern": [
+    "After a quantity it is always de, or d' before a vowel. Never du or des.",
+    [
+     [
+      "un kilo de pommes",
+      "a kilo of apples"
+     ],
+     [
+      "beaucoup d'eau",
+      "a lot of water"
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "Je vais au supermarché. Il y a assez de lait ?",
+     "I'm going to the supermarket. Is there enough milk?"
+    ],
+    [
+     "B",
+     "Non. Un litre de lait et six œufs, s'il te plaît.",
+     "No. A litre of milk and six eggs, please."
+    ],
+    [
+     "A",
+     "Et du sucre ?",
+     "And some sugar?"
+    ],
+    [
+     "B",
+     "Non, il y a trop de sucre ici !",
+     "No, there is too much sugar here!"
+    ]
+   ],
+   "do": "Write a shopping list with six things and a quantity for each one."
+  },
+  {
+   "id": "L32",
+   "unit": 8,
+   "title": "At the restaurant",
+   "goal": "order a meal and ask for the bill",
+   "sound": {
+    "what": "in and ain",
+    "how": "Say a short \"a\" through the nose. Do not close your mouth for an n.",
+    "pairs": [
+     "le pain",
+     "le matin",
+     "la main"
+    ]
+   },
+   "items": [
+    [
+     "le déjeuner",
+     "breakfast (Canada)"
+    ],
+    [
+     "le dîner",
+     "lunch (Canada)"
+    ],
+    [
+     "le souper",
+     "dinner (Canada)"
+    ],
+    [
+     "je mange",
+     "I eat"
+    ],
+    [
+     "je bois",
+     "I drink"
+    ],
+    [
+     "une salade",
+     "a salad"
+    ],
+    [
+     "l'addition",
+     "the bill"
+    ],
+    [
+     "c'est tout",
+     "that's all"
+    ]
+   ],
+   "pattern": [
+    "Meal names change with the country. In France, breakfast is le petit déjeuner, lunch is le déjeuner and dinner is le dîner.",
+    [
+     [
+      "Au souper, je mange du poisson.",
+      "At dinner, I eat fish. (Canada)"
+     ],
+     [
+      "Le matin, je bois du thé.",
+      "In the morning, I drink tea."
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "Bonsoir. Vous voulez manger ?",
+     "Good evening. Do you want to eat?"
+    ],
+    [
+     "B",
+     "Oui, je voudrais le poulet et une salade.",
+     "Yes, I would like the chicken and a salad."
+    ],
+    [
+     "A",
+     "C'est tout ?",
+     "Is that all?"
+    ],
+    [
+     "B",
+     "Et de l'eau, s'il vous plaît.",
+     "And some water, please."
+    ],
+    [
+     "A",
+     "Voilà !",
+     "Here you are!"
+    ],
+    [
+     "B",
+     "Merci. L'addition, s'il vous plaît.",
+     "Thank you. The bill, please."
+    ]
+   ],
+   "do": "You are at a restaurant. Order a meal and a drink, then ask for the bill.",
+   "read": {
+    "lines": [
+     [
+      "Salut Hana ! Tu vas au supermarché ?",
+      "Hi Hana! Are you going to the supermarket?"
+     ],
+     [
+      "Il n'y a pas de lait et il n'y a pas de pain.",
+      "There is no milk and there is no bread."
+     ],
+     [
+      "Achète deux litres de lait et six œufs.",
+      "Buy two litres of milk and six eggs."
+     ],
+     [
+      "Je ne mange pas de viande, mais j'aime le poisson.",
+      "I don't eat meat, but I like fish."
+     ]
+    ],
+    "ask": [
+     [
+      "How much milk should Hana buy?",
+      "Two litres"
+     ],
+     [
+      "How many eggs?",
+      "Six"
+     ],
+     [
+      "What does the writer not eat?",
+      "Meat"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "L33",
+   "unit": 9,
+   "title": "What time is it?",
+   "goal": "tell the time",
+   "sound": {
+    "what": "joining a number to heures",
+    "how": "Deux heures joins with z, \"duh-zur\". Neuf heures joins with v, \"nuh-vur\".",
+    "pairs": [
+     "deux heures",
+     "neuf heures",
+     "six heures"
+    ]
+   },
+   "items": [
+    [
+     "quelle heure est-il ?",
+     "what time is it?"
+    ],
+    [
+     "huit heures",
+     "eight o'clock"
+    ],
+    [
+     "et quart",
+     "quarter past"
+    ],
+    [
+     "et demie",
+     "half past"
+    ],
+    [
+     "moins le quart",
+     "quarter to"
+    ],
+    [
+     "midi",
+     "noon"
+    ],
+    [
+     "minuit",
+     "midnight"
+    ],
+    [
+     "tôt",
+     "early"
+    ]
+   ],
+   "pattern": [
+    "Say the hour first, then the minutes. One o'clock is il est une heure, with no s. The word heure must stay. Schedules often use 24 hours: dix-huit heures trente is 6:30 p.m.",
+    [
+     [
+      "Il est huit heures et demie.",
+      "It is half past eight."
+     ],
+     [
+      "Il est neuf heures moins le quart.",
+      "It is quarter to nine."
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "Quelle heure est-il ?",
+     "What time is it?"
+    ],
+    [
+     "B",
+     "Il est sept heures et quart.",
+     "It's quarter past seven."
+    ],
+    [
+     "A",
+     "Je travaille à huit heures.",
+     "I work at eight."
+    ],
+    [
+     "B",
+     "C'est tôt !",
+     "That's early!"
+    ]
+   ],
+   "do": "Write these times in words: 1:00, 7:15, 9:30, 11:45 and noon."
+  },
+  {
+   "id": "L34",
+   "unit": 9,
+   "title": "Days of the week",
+   "goal": "say which days you work",
+   "sound": {
+    "what": "di",
+    "how": "Every day except Sunday ends in \"dee\". Sunday starts with it.",
+    "pairs": [
+     "lundi",
+     "jeudi",
+     "dimanche"
+    ]
+   },
+   "items": [
+    [
+     "lundi",
+     "Monday"
+    ],
+    [
+     "mardi",
+     "Tuesday"
+    ],
+    [
+     "mercredi",
+     "Wednesday"
+    ],
+    [
+     "jeudi",
+     "Thursday"
+    ],
+    [
+     "vendredi",
+     "Friday"
+    ],
+    [
+     "samedi",
+     "Saturday"
+    ],
+    [
+     "dimanche",
+     "Sunday"
+    ],
+    [
+     "aujourd'hui",
+     "today"
+    ]
+   ],
+   "pattern": [
+    "Days have no capital letter. Lundi means this Monday. Le lundi means every Monday.",
+    [
+     [
+      "Le samedi, je travaille.",
+      "On Saturdays, I work."
+     ],
+     [
+      "Vendredi, je vais à la banque.",
+      "On Friday, I'm going to the bank."
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "Vous travaillez le samedi ?",
+     "Do you work on Saturdays?"
+    ],
+    [
+     "B",
+     "Oui, mais pas le dimanche.",
+     "Yes, but not on Sundays."
+    ],
+    [
+     "A",
+     "Et aujourd'hui ?",
+     "And today?"
+    ],
+    [
+     "B",
+     "Aujourd'hui, c'est mardi. Je travaille le soir.",
+     "Today is Tuesday. I work in the evening."
+    ]
+   ],
+   "do": "Write your week: say what you do on four different days."
+  },
+  {
+   "id": "L35",
+   "unit": 9,
+   "title": "Months and dates",
+   "goal": "give a date",
+   "sound": {
+    "what": "août and juillet",
+    "how": "Août is \"oot\" or \"oo\". Juillet is \"zhwee-yay\".",
+    "pairs": [
+     "août",
+     "juillet",
+     "juin"
+    ]
+   },
+   "items": [
+    [
+     "janvier",
+     "January"
+    ],
+    [
+     "février",
+     "February"
+    ],
+    [
+     "avril",
+     "April"
+    ],
+    [
+     "mai",
+     "May"
+    ],
+    [
+     "juin",
+     "June"
+    ],
+    [
+     "juillet",
+     "July"
+    ],
+    [
+     "août",
+     "August"
+    ],
+    [
+     "décembre",
+     "December"
+    ]
+   ],
+   "pattern": [
+    "Mars, septembre, octobre and novembre are close to English. Say le and the number, then the month. Only the first is different: le premier.",
+    [
+     [
+      "le cinq mai",
+      "May 5"
+     ],
+     [
+      "le premier septembre",
+      "September 1"
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "Quelle est votre date de naissance ?",
+     "What is your date of birth?"
+    ],
+    [
+     "B",
+     "Le douze mars mille neuf cent quatre-vingt-dix.",
+     "March 12, 1990."
+    ],
+    [
+     "A",
+     "Et l'appartement est libre quand ?",
+     "And when is the apartment available?"
+    ],
+    [
+     "B",
+     "Le premier juillet.",
+     "July 1."
+    ]
+   ],
+   "do": "Write three dates that matter to you, in words."
+  },
+  {
+   "id": "L36",
+   "unit": 9,
+   "title": "My day",
+   "goal": "describe your day",
+   "sound": {
+    "what": "je me lève",
+    "how": "Say \"zhuh muh lev\". In fast speech, people drop some of the small e sounds.",
+    "pairs": [
+     "je me lève",
+     "je me couche",
+     "toujours"
+    ]
+   },
+   "items": [
+    [
+     "je me lève",
+     "I get up"
+    ],
+    [
+     "je me lave",
+     "I wash"
+    ],
+    [
+     "je m'habille",
+     "I get dressed"
+    ],
+    [
+     "je me couche",
+     "I go to bed"
+    ],
+    [
+     "toujours",
+     "always"
+    ],
+    [
+     "souvent",
+     "often"
+    ],
+    [
+     "parfois",
+     "sometimes"
+    ],
+    [
+     "jamais",
+     "never"
+    ]
+   ],
+   "pattern": [
+    "Me is myself, te is yourself, and se is himself, herself or themselves. For never, put ne before the verb and jamais after it.",
+    [
+     [
+      "Tu te lèves à quelle heure ?",
+      "What time do you get up?"
+     ],
+     [
+      "Je ne travaille jamais le dimanche.",
+      "I never work on Sundays."
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "Tu te lèves tôt ?",
+     "Do you get up early?"
+    ],
+    [
+     "B",
+     "Oui, je me lève toujours à six heures. Et toi ?",
+     "Yes, I always get up at six. And you?"
+    ],
+    [
+     "A",
+     "Moi, je travaille le soir. Je me couche à deux heures !",
+     "Me, I work in the evening. I go to bed at two!"
+    ]
+   ],
+   "do": "Describe your day from morning to night. Give at least four times.",
+   "read": {
+    "lines": [
+     [
+      "Mina est infirmière. Elle se lève à cinq heures et demie.",
+      "Mina is a nurse. She gets up at half past five."
+     ],
+     [
+      "Elle prend le bus à six heures et quart.",
+      "She takes the bus at quarter past six."
+     ],
+     [
+      "Elle travaille souvent le samedi, mais jamais le dimanche.",
+      "She often works on Saturdays, but never on Sundays."
+     ],
+     [
+      "Le soir, elle se couche tôt.",
+      "In the evening, she goes to bed early."
+     ]
+    ],
+    "ask": [
+     [
+      "What time does Mina get up?",
+      "5:30"
+     ],
+     [
+      "How does she travel?",
+      "By bus"
+     ],
+     [
+      "Which day does she never work?",
+      "Sunday"
+     ]
+    ]
+   },
+   "check": true
+  },
+  {
+   "id": "L37",
+   "unit": 10,
+   "title": "What hurts?",
+   "goal": "say what hurts",
+   "sound": {
+    "what": "silent last letters",
+    "how": "Dos is \"doh\", pied is \"pyay\" and bras is \"brah\". The last letter is silent.",
+    "pairs": [
+     "le dos",
+     "le pied",
+     "le bras"
+    ]
+   },
+   "items": [
+    [
+     "j'ai mal",
+     "it hurts (I have pain)"
+    ],
+    [
+     "la tête",
+     "the head"
+    ],
+    [
+     "le dos",
+     "the back"
+    ],
+    [
+     "la gorge",
+     "the throat"
+    ],
+    [
+     "le ventre",
+     "the stomach"
+    ],
+    [
+     "la main",
+     "the hand"
+    ],
+    [
+     "le pied",
+     "the foot"
+    ],
+    [
+     "malade",
+     "sick"
+    ]
+   ],
+   "pattern": [
+    "J'ai mal, then au, à la, à l' or aux, then the part of the body.",
+    [
+     [
+      "J'ai mal à la tête.",
+      "I have a headache."
+     ],
+     [
+      "J'ai mal au dos.",
+      "My back hurts."
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "Ça va ?",
+     "Are you OK?"
+    ],
+    [
+     "B",
+     "Non, je suis malade. J'ai mal à la gorge.",
+     "No, I'm sick. My throat hurts."
+    ],
+    [
+     "A",
+     "Et à la tête ?",
+     "And your head?"
+    ],
+    [
+     "B",
+     "Oui, un peu.",
+     "Yes, a little."
+    ]
+   ],
+   "do": "Tell a pharmacist what hurts. Name three parts of the body."
+  },
+  {
+   "id": "L38",
+   "unit": 10,
+   "title": "Make an appointment",
+   "goal": "book or change an appointment",
+   "sound": {
+    "what": "eu in peux and veux",
+    "how": "Say \"ay\", then round your lips tightly. The x is silent.",
+    "pairs": [
+     "je peux",
+     "je veux",
+     "un peu"
+    ]
+   },
+   "items": [
+    [
+     "un rendez-vous",
+     "an appointment"
+    ],
+    [
+     "un médecin",
+     "a doctor"
+    ],
+    [
+     "je peux",
+     "I can"
+    ],
+    [
+     "je dois",
+     "I must, I have to"
+    ],
+    [
+     "je veux",
+     "I want"
+    ],
+    [
+     "venir",
+     "to come"
+    ],
+    [
+     "changer",
+     "to change"
+    ],
+    [
+     "annuler",
+     "to cancel"
+    ]
+   ],
+   "pattern": [
+    "After je peux, je dois, je veux and je voudrais, the next verb does not change. Ne and pas go around the first verb.",
+    [
+     [
+      "Je dois annuler mon rendez-vous.",
+      "I have to cancel my appointment."
+     ],
+     [
+      "Je ne peux pas venir.",
+      "I can't come."
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "Bonjour, je voudrais un rendez-vous avec un médecin.",
+     "Hello, I would like an appointment with a doctor."
+    ],
+    [
+     "B",
+     "Vous pouvez venir jeudi à dix heures ?",
+     "Can you come on Thursday at ten?"
+    ],
+    [
+     "A",
+     "Non, je dois travailler.",
+     "No, I have to work."
+    ],
+    [
+     "B",
+     "Vendredi à midi ?",
+     "Friday at noon?"
+    ],
+    [
+     "A",
+     "Oui, je peux venir vendredi. Merci !",
+     "Yes, I can come on Friday. Thank you!"
+    ]
+   ],
+   "do": "Write a message to a clinic. Say what hurts, ask for an appointment and say which day you can come."
+  },
+  {
+   "id": "L39",
+   "unit": 10,
+   "title": "Emergencies and rules",
+   "goal": "get help and understand rules",
+   "sound": {
+    "what": "au",
+    "how": "Say a clean \"oh\". Au, eau and aux all sound the same.",
+    "pairs": [
+     "au secours",
+     "de l'eau",
+     "aux"
+    ]
+   },
+   "items": [
+    [
+     "au secours !",
+     "help!"
+    ],
+    [
+     "j'ai besoin d'aide",
+     "I need help"
+    ],
+    [
+     "appelez",
+     "call (polite)"
+    ],
+    [
+     "un accident",
+     "an accident"
+    ],
+    [
+     "une allergie",
+     "an allergy"
+    ],
+    [
+     "un médicament",
+     "a medicine"
+    ],
+    [
+     "il faut",
+     "you have to (rule)"
+    ],
+    [
+     "il ne faut pas",
+     "you must not (rule)"
+    ]
+   ],
+   "pattern": [
+    "Il faut never changes. Put a verb after it. In Canada, the emergency number is 911: neuf, un, un.",
+    [
+     [
+      "Il faut appeler un médecin.",
+      "You have to call a doctor."
+     ],
+     [
+      "Il ne faut pas manger ici.",
+      "You must not eat here."
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "Au secours ! Il y a un accident !",
+     "Help! There's an accident!"
+    ],
+    [
+     "B",
+     "Appelez le neuf, un, un !",
+     "Call 911!"
+    ],
+    [
+     "A",
+     "Vous avez mal ?",
+     "Are you hurt?"
+    ],
+    [
+     "B",
+     "Oui, au pied. J'ai besoin d'aide.",
+     "Yes, my foot. I need help."
+    ]
+   ],
+   "do": "Call for help: say there is an accident, where you are (Je suis à, then the place) and what hurts. Then write two rules for your workplace.",
+   "read": {
+    "lines": [
+     [
+      "La clinique est ouverte du lundi au vendredi.",
+      "The clinic is open from Monday to Friday."
+     ],
+     [
+      "Il faut prendre rendez-vous par téléphone.",
+      "You have to make an appointment by phone."
+     ],
+     [
+      "Vous ne pouvez pas venir ? Il faut appeler la clinique.",
+      "You can't come? You have to call the clinic."
+     ],
+     [
+      "Il ne faut pas manger ici.",
+      "You must not eat here."
+     ]
+    ],
+    "ask": [
+     [
+      "Which days is the clinic open?",
+      "Monday to Friday"
+     ],
+     [
+      "How do you make an appointment?",
+      "By phone"
+     ],
+     [
+      "What is not allowed?",
+      "Eating"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "L40",
+   "unit": 11,
+   "title": "The weather",
+   "goal": "talk about the weather",
+   "sound": {
+    "what": "ch and j side by side",
+    "how": "Chaud starts with \"sh\". Jaune starts with the s of \"measure\".",
+    "pairs": [
+     "chaud",
+     "jaune",
+     "il fait chaud"
+    ]
+   },
+   "items": [
+    [
+     "il fait beau",
+     "the weather is nice"
+    ],
+    [
+     "il fait chaud",
+     "it's hot"
+    ],
+    [
+     "il fait froid",
+     "it's cold"
+    ],
+    [
+     "il pleut",
+     "it's raining"
+    ],
+    [
+     "il neige",
+     "it's snowing"
+    ],
+    [
+     "l'été",
+     "summer"
+    ],
+    [
+     "l'hiver",
+     "winter"
+    ],
+    [
+     "alors",
+     "so, then"
+    ]
+   ],
+   "pattern": [
+    "For weather, use il fait or il y a, not il est. For yourself, use have: j'ai froid.",
+    [
+     [
+      "En hiver, il fait froid et il neige.",
+      "In winter, it's cold and it snows."
+     ],
+     [
+      "J'ai chaud !",
+      "I'm hot!"
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "Il fait froid aujourd'hui !",
+     "It's cold today!"
+    ],
+    [
+     "B",
+     "Oui, et il neige.",
+     "Yes, and it's snowing."
+    ],
+    [
+     "A",
+     "Alors, prenez un manteau !",
+     "So take a coat!"
+    ],
+    [
+     "B",
+     "J'aime beaucoup l'hiver.",
+     "I like winter a lot."
+    ]
+   ],
+   "do": "Say what the weather is like today, in summer and in winter where you live."
+  },
+  {
+   "id": "L41",
+   "unit": 11,
+   "title": "Plans",
+   "goal": "say what you are going to do",
+   "sound": {
+    "what": "je vais + verb",
+    "how": "Keep it smooth, in one breath. Do not stop between vais and the verb.",
+    "pairs": [
+     "je vais partir",
+     "on va sortir",
+     "demain"
+    ]
+   },
+   "items": [
+    [
+     "demain",
+     "tomorrow"
+    ],
+    [
+     "ce soir",
+     "tonight"
+    ],
+    [
+     "la semaine prochaine",
+     "next week"
+    ],
+    [
+     "bientôt",
+     "soon"
+    ],
+    [
+     "regarder",
+     "to watch, to look at"
+    ],
+    [
+     "jouer",
+     "to play"
+    ],
+    [
+     "partir",
+     "to leave"
+    ],
+    [
+     "sortir",
+     "to go out"
+    ]
+   ],
+   "pattern": [
+    "Je vais + a verb that does not change = I am going to. Ne and pas go around vais.",
+    [
+     [
+      "Demain, je vais travailler.",
+      "Tomorrow, I'm going to work."
+     ],
+     [
+      "Je ne vais pas sortir ce soir.",
+      "I'm not going to go out tonight."
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "Qu'est-ce que tu vas faire ce soir ?",
+     "What are you going to do tonight?"
+    ],
+    [
+     "B",
+     "Je vais regarder un film. Et toi ?",
+     "I'm going to watch a movie. And you?"
+    ],
+    [
+     "A",
+     "Je vais jouer au soccer avec mon fils.",
+     "I'm going to play soccer with my son."
+    ],
+    [
+     "B",
+     "Il ne fait pas froid ?",
+     "Isn't it cold?"
+    ],
+    [
+     "A",
+     "Non, il fait beau !",
+     "No, the weather is nice!"
+    ]
+   ],
+   "do": "Write four things you are going to do next week, with the day."
+  },
+  {
+   "id": "L42",
+   "unit": 11,
+   "title": "Invitations",
+   "goal": "invite someone and answer",
+   "sound": {
+    "what": "the friendly question",
+    "how": "Let your voice rise at the end of a question. Let it fall in the answer.",
+    "pairs": [
+     "tu veux venir ?",
+     "avec plaisir",
+     "d'accord"
+    ]
+   },
+   "items": [
+    [
+     "tu veux",
+     "you want (friend)"
+    ],
+    [
+     "avec plaisir",
+     "with pleasure"
+    ],
+    [
+     "désolé",
+     "sorry"
+    ],
+    [
+     "d'accord",
+     "OK, agreed"
+    ],
+    [
+     "chez moi",
+     "at my place"
+    ],
+    [
+     "un repas",
+     "a meal"
+    ],
+    [
+     "l'anniversaire",
+     "the birthday"
+    ],
+    [
+     "bon week-end",
+     "have a good weekend"
+    ]
+   ],
+   "pattern": [
+    "To say no politely: désolé, then je ne peux pas, then a reason with parce que or mais. A woman writes désolée. In Québec, you will also hear bonne fin de semaine.",
+    [
+     [
+      "Tu veux venir chez moi samedi ?",
+      "Do you want to come to my place on Saturday?"
+     ],
+     [
+      "Désolé, je ne peux pas. Je dois travailler.",
+      "Sorry, I can't. I have to work."
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "Samedi, c'est mon anniversaire. Tu veux venir ?",
+     "Saturday is my birthday. Do you want to come?"
+    ],
+    [
+     "B",
+     "Avec plaisir ! À quelle heure ?",
+     "With pleasure! What time?"
+    ],
+    [
+     "A",
+     "À dix-huit heures, chez moi.",
+     "At 6 p.m., at my place."
+    ],
+    [
+     "B",
+     "D'accord. À samedi !",
+     "OK. See you Saturday!"
+    ]
+   ],
+   "do": "Invite a friend for the weekend. Give the day, time, place and plan. Then write a polite no.",
+   "read": {
+    "lines": [
+     [
+      "Salut Olga ! Vendredi, je vais faire un repas chez moi.",
+      "Hi Olga! On Friday, I'm going to have a meal at my place."
+     ],
+     [
+      "On va manger et écouter de la musique.",
+      "We're going to eat and listen to music."
+     ],
+     [
+      "Il va faire froid, alors prends un manteau !",
+      "It's going to be cold, so bring a coat!"
+     ],
+     [
+      "Tu peux venir à dix-neuf heures ?",
+      "Can you come at 7 p.m.?"
+     ]
+    ],
+    "ask": [
+     [
+      "Which day is the meal?",
+      "Friday"
+     ],
+     [
+      "What will they do?",
+      "Eat and listen to music"
+     ],
+     [
+      "What should Olga bring?",
+      "A coat"
+     ]
+    ]
+   },
+   "check": true
+  },
+  {
+   "id": "L43",
+   "unit": 12,
+   "title": "What I did",
+   "goal": "say what you did yesterday",
+   "sound": {
+    "what": "je mange, j'ai mangé",
+    "how": "Present: \"zhuh mahnzh\". Past: \"zhay mahn-zhay\". Listen for the \"ay\" at the end.",
+    "pairs": [
+     "je mange",
+     "j'ai mangé",
+     "j'ai travaillé"
+    ]
+   },
+   "items": [
+    [
+     "hier",
+     "yesterday"
+    ],
+    [
+     "hier soir",
+     "last night"
+    ],
+    [
+     "la semaine dernière",
+     "last week"
+    ],
+    [
+     "j'ai travaillé",
+     "I worked"
+    ],
+    [
+     "j'ai mangé",
+     "I ate"
+    ],
+    [
+     "j'ai regardé",
+     "I watched"
+    ],
+    [
+     "j'ai fini",
+     "I finished"
+    ],
+    [
+     "j'ai dormi",
+     "I slept"
+    ]
+   ],
+   "pattern": [
+    "Past = avoir + the past form. Verbs in -er end in é, most in -ir end in i and most in -re end in u.",
+    [
+     [
+      "Hier, nous avons travaillé.",
+      "Yesterday, we worked."
+     ],
+     [
+      "Il a vendu sa voiture.",
+      "He sold his car."
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "Tu as travaillé hier ?",
+     "Did you work yesterday?"
+    ],
+    [
+     "B",
+     "Oui, j'ai fini à dix-huit heures.",
+     "Yes, I finished at 6 p.m."
+    ],
+    [
+     "A",
+     "Et hier soir ?",
+     "And last night?"
+    ],
+    [
+     "B",
+     "J'ai mangé, j'ai regardé un film et j'ai dormi !",
+     "I ate, watched a movie and slept!"
+    ]
+   ],
+   "do": "Write five things you did yesterday. Start each one with J'ai."
+  },
+  {
+   "id": "L44",
+   "unit": 12,
+   "title": "Useful past forms",
+   "goal": "use the past forms you need most",
+   "sound": {
+    "what": "j'ai eu",
+    "how": "Eu is one sound: the French u. J'ai eu is \"zhay ü\".",
+    "pairs": [
+     "j'ai eu",
+     "j'ai vu",
+     "j'ai bu"
+    ]
+   },
+   "items": [
+    [
+     "j'ai fait",
+     "I did, I made"
+    ],
+    [
+     "j'ai vu",
+     "I saw"
+    ],
+    [
+     "j'ai pris",
+     "I took"
+    ],
+    [
+     "j'ai bu",
+     "I drank"
+    ],
+    [
+     "j'ai eu",
+     "I had"
+    ],
+    [
+     "j'ai été",
+     "I was"
+    ],
+    [
+     "je n'ai pas compris",
+     "I didn't understand"
+    ],
+    [
+     "les courses",
+     "the grocery shopping"
+    ]
+   ],
+   "pattern": [
+    "These do not follow a rule, so learn them whole. Ne and pas go around avoir: je n'ai pas vu.",
+    [
+     [
+      "J'ai été malade la semaine dernière.",
+      "I was sick last week."
+     ],
+     [
+      "Je n'ai pas pris le bus.",
+      "I didn't take the bus."
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "Qu'est-ce que tu as fait samedi ?",
+     "What did you do on Saturday?"
+    ],
+    [
+     "B",
+     "J'ai fait les courses et j'ai vu ma sœur.",
+     "I did the grocery shopping and saw my sister."
+    ],
+    [
+     "A",
+     "Tu as pris le métro ?",
+     "Did you take the subway?"
+    ],
+    [
+     "B",
+     "Non, j'ai eu un problème. J'ai pris un taxi.",
+     "No, I had a problem. I took a taxi."
+    ]
+   ],
+   "do": "Write four lines about last week: something you did, someone you saw, something you drank and something you didn't understand."
+  },
+  {
+   "id": "L45",
+   "unit": 12,
+   "title": "Where I went",
+   "goal": "tell a short story in order",
+   "sound": {
+    "what": "je suis allé",
+    "how": "Join the s of suis to the vowel: \"zhuh swee-zah-lay\".",
+    "pairs": [
+     "je suis allé",
+     "je suis arrivé",
+     "enfin"
+    ]
+   },
+   "items": [
+    [
+     "je suis allé",
+     "I went"
+    ],
+    [
+     "je suis arrivé",
+     "I arrived"
+    ],
+    [
+     "je suis parti",
+     "I left"
+    ],
+    [
+     "je suis resté",
+     "I stayed"
+    ],
+    [
+     "d'abord",
+     "first"
+    ],
+    [
+     "ensuite",
+     "then, next"
+    ],
+    [
+     "enfin",
+     "finally"
+    ],
+    [
+     "ensemble",
+     "together"
+    ]
+   ],
+   "pattern": [
+    "A few verbs, mostly of coming and going, use être. The past form then matches the person: a woman writes je suis allée, and a group ils sont allés.",
+    [
+     [
+      "Elle est partie à midi.",
+      "She left at noon."
+     ],
+     [
+      "Je ne suis pas resté.",
+      "I didn't stay."
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "Tu as passé un bon week-end ?",
+     "Did you have a good weekend?"
+    ],
+    [
+     "B",
+     "Oui ! D'abord, je suis allé chez mes parents.",
+     "Yes! First, I went to my parents' place."
+    ],
+    [
+     "A",
+     "Et ensuite ?",
+     "And then?"
+    ],
+    [
+     "B",
+     "On a mangé ensemble, et je suis parti à dix heures.",
+     "We ate together, and I left at ten."
+    ]
+   ],
+   "do": "Tell the story of your last weekend in five lines. Use d'abord, ensuite and enfin."
+  },
+  {
+   "id": "L46",
+   "unit": 12,
+   "title": "Write a message",
+   "goal": "write a short message to a friend or an office",
+   "sound": {
+    "what": "cordialement",
+    "how": "Say all four beats: \"kor-dya-luh-mahn\". The t is silent.",
+    "pairs": [
+     "cordialement",
+     "bonne journée",
+     "à bientôt"
+    ]
+   },
+   "items": [
+    [
+     "cher",
+     "dear (to a man)"
+    ],
+    [
+     "chère",
+     "dear (to a woman)"
+    ],
+    [
+     "je vous remercie",
+     "thank you (formal)"
+    ],
+    [
+     "cordialement",
+     "kind regards"
+    ],
+    [
+     "à bientôt",
+     "see you soon"
+    ],
+    [
+     "bonne journée",
+     "have a good day"
+    ],
+    [
+     "bonne chance",
+     "good luck"
+    ],
+    [
+     "félicitations",
+     "congratulations"
+    ]
+   ],
+   "pattern": [
+    "To a friend: Salut, Cher (a man) or Chère (a woman), then À bientôt. To an office: Bonjour madame or Bonjour monsieur, then Je vous remercie and Cordialement.",
+    [
+     [
+      "Bonjour madame, je voudrais changer mon rendez-vous.",
+      "Hello madam, I would like to change my appointment."
+     ],
+     [
+      "Je vous remercie. Cordialement, Ana Silva",
+      "Thank you. Kind regards, Ana Silva"
+     ]
+    ]
+   ],
+   "dialogue": [
+    [
+     "A",
+     "J'ai un nouvel emploi !",
+     "I have a new job!"
+    ],
+    [
+     "B",
+     "Félicitations ! Vous travaillez quand ?",
+     "Congratulations! When do you work?"
+    ],
+    [
+     "A",
+     "Demain, à huit heures.",
+     "Tomorrow, at eight."
+    ],
+    [
+     "B",
+     "Bonne chance, et à bientôt !",
+     "Good luck, and see you soon!"
+    ]
+   ],
+   "do": "Final A1 task. Write two messages of 40 words each: one to a friend about your weekend, and one to a clinic to change an appointment.",
+   "read": {
+    "lines": [
+     [
+      "Chère Anne, nous sommes à Québec.",
+      "Dear Anne, we are in Quebec City."
+     ],
+     [
+      "Hier, nous avons visité la vieille ville.",
+      "Yesterday, we visited the old town."
+     ],
+     [
+      "Ensuite, on a mangé dans un petit restaurant.",
+      "Then we ate in a small restaurant."
+     ],
+     [
+      "Il a neigé, mais je n'ai pas eu froid ! À bientôt, Claire",
+      "It snowed, but I wasn't cold! See you soon, Claire"
+     ]
+    ],
+    "ask": [
+     [
+      "What did they visit yesterday?",
+      "The old town"
+     ],
+     [
+      "Where did they eat?",
+      "In a small restaurant"
+     ],
+     [
+      "What was the weather like?",
+      "It snowed"
+     ]
+    ]
+   },
+   "check": true
+  }
+ ],
+ "units": [
+  {
+   "name": "First words",
+   "book": 1
+  },
+  {
+   "name": "Numbers and me",
+   "book": 2
+  },
+  {
+   "name": "Home and things",
+   "book": 3
+  },
+  {
+   "name": "Work and people",
+   "book": 4
+  },
+  {
+   "name": "Asking questions",
+   "book": 5
+  },
+  {
+   "name": "Family and looks",
+   "book": 6
+  },
+  {
+   "name": "Around town",
+   "book": 7
+  },
+  {
+   "name": "Food and shopping",
+   "book": 8
+  },
+  {
+   "name": "Time and routine",
+   "book": 9
+  },
+  {
+   "name": "Health",
+   "book": 10
+  },
+  {
+   "name": "Weather and plans",
+   "book": 11
+  },
+  {
+   "name": "Yesterday",
+   "book": 12
+  }
+ ],
+ "also": {
+  "grand": [
+   "grande"
+  ],
+  "petit": [
+   "petite"
+  ],
+  "vieux": [
+   "vieille"
+  ],
+  "gentil": [
+   "gentille"
+  ],
+  "beau": [
+   "belle"
+  ],
+  "nouveau": [
+   "nouvelle"
+  ],
+  "blanc": [
+   "blanche"
+  ],
+  "noir": [
+   "noire"
+  ],
+  "bleu": [
+   "bleue"
+  ],
+  "vert": [
+   "verte"
+  ],
+  "gris": [
+   "grise"
+  ],
+  "je suis parti": [
+   "je suis partie"
+  ],
+  "grande": [
+   "grand"
+  ],
+  "près de": [
+   "près du"
+  ],
+  "à côté de": [
+   "à côté du"
+  ],
+  "je viens de": [
+   "je viens du"
+  ],
+  "un collègue": [
+   "une collègue"
+  ],
+  "un professeur": [
+   "une professeure"
+  ]
+ }
+}

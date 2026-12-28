@@ -43,7 +43,7 @@ def plan(s: dict, today: date) -> dict:
     same_day = bool(last and last["day"] == today.isoformat() and last["lesson"])
     hold = low or same_day
     return {"day": today.isoformat(), "review": due(s, today), "lesson": left[0]["id"] if left and not hold else None,
-            "why": "recall was below 80%" if low else "one new lesson a day" if same_day else "" if left else "the starter lessons are finished: go to stage 2 in references/road-to-nclc7.md"}
+            "why": "recall was below 80%" if low else "one new lesson a day" if same_day else "" if left else "the A1 lessons are finished: go to stage 3 in references/road-to-nclc7.md"}
 
 
 def brief(s: dict, p: dict) -> str:
@@ -56,6 +56,7 @@ def brief(s: dict, p: dict) -> str:
     if les:
         lines += [f"2. New lesson {les['id']}, {les['title']}: {les['goal']}.", f"   Sound: {les['sound']['what']}. {les['sound']['how']}",
                   "   Words: " + "; ".join(f"{a} = {b}" for a, b in les["items"]), f"   Pattern: {les['pattern'][0]}", f"   Task: {les['do']}",
+                  *(["   Unit check. They listen to this first, then answer: " + " ".join(f for f, _ in les["read"]["lines"]) + " Questions: " + " ".join(f"{q} ({a})" for q, a in les["read"]["ask"])] if "read" in les else []),
                   "   Send them to the recordings in course/index.html."]
     else:
         lines += [f"2. No new lesson: {p['why']}. Use the words above in one short role-play."]
@@ -88,10 +89,10 @@ def result(s: dict, missed: list[str], writing: str, today: date) -> dict:
 
 def status(s: dict, today: date) -> str:
     weeks = [round(h / s["hours"]) for h in HOURS]
-    out = [f"{s['name']}: {len(s['done'])} of {len(COURSE)} starter lessons, {len(s['words'])} words, {len(due(s, today))} due today.",
+    out = [f"{s['name']}: {len(s['done'])} of {len(COURSE)} lessons, {len(s['words'])} words, {len(due(s, today))} due today.",
            f"At {s['hours']:g} hours a week, zero to about B2 takes roughly {weeks[0]} to {weeks[1]} weeks. This is a planning figure, not a promise."]
     out += [f"  {h['day']}  recall {h['right']}/{h['asked']}" + (f"  lesson {h['lesson']}" if h["lesson"] else "") for h in s["history"][-7:]]
-    if s["done"] and len(s["done"]) % 5 == 0:
+    if s["done"] and next(x for x in COURSE if x["id"] == s["done"][-1]).get("check"):
         out.append("Checkpoint: a French speaker should listen to them for 15 minutes.")
     return "\n".join(out)
 

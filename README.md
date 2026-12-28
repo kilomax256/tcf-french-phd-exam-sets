@@ -5,7 +5,7 @@ An AI teacher academy built with the ART framework (Act as, Request, Terms), pac
 | Folder | What it holds |
 |---|---|
 | `skill/` | The skill: instructions, scripts, question banks and tests |
-| `course/` | **Start here to learn.** Ten first lessons with recordings: open `index.html` |
+| `course/` | **Start here to learn.** The full A1 course: 46 short lessons with recordings: open `index.html` |
 | `results/` | Results for the PhD teachers, 60 master's teachers and 60 adult learners |
 | `exams/tef/` | Five original TEF Canada-style exams, answers, marks and the invigilator's report |
 | `exams/tcf-round-1/`, `exams/tcf-round-2/` | Candidates' answers to TCF Sets 1 to 3 |
@@ -15,7 +15,7 @@ An AI teacher academy built with the ART framework (Act as, Request, Terms), pac
 
 ## Learn French from zero
 
-Download the repository and open `course/index.html`. Each lesson has one sound, 7 or 8 words, one pattern, a short dialogue and a writing task. Words come back for review after 1, 3, 7, 16 and 35 days. The way on to TEF or TCF Canada is in `skill/references/road-to-nclc7.md`. How the teachers were improved is in `results/teaching-test.md`.
+Download the repository and open `course/index.html`. Each lesson has one sound, 7 or 8 words, one pattern, a short dialogue and a writing task. Units 2 to 12 end with a text to listen to and questions. Words come back for review after 1, 3, 7, 16 and 35 days. The way on to TEF or TCF Canada is in `skill/references/road-to-nclc7.md`. How the teachers were improved is in `results/teaching-test.md`.
 
 The recordings are a computer voice with a France accent (Piper, voice siwis, CC BY 4.0).
 

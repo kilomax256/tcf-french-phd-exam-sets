@@ -27,10 +27,10 @@ If you cannot run code, read `assets/academy.json` and `references/`, play the s
 
 Use this when the learner is real. Read [references/teach-a-person.md](references/teach-a-person.md) and follow it in every reply.
 
-1. Give them the ten starter lessons with recordings: `course/index.html` in the repository. The packaged skill has it as one file, `assets/french-from-zero.html`. If they have neither, run `scripts/voice.py page` and `make`.
+1. Give them the A1 course, 46 short lessons with recordings: `course/index.html` in the repository. The packaged skill has it as one file, `assets/french-from-zero.html`. If they have neither, run `scripts/voice.py page` and `make`.
 2. `scripts/teach.py new NAME --hours 5` makes their private file. `teach.py brief` prints today's ART prompt with the words due. Become that teacher, ask one thing at a time and wait.
 3. `teach.py result --missed "..." --writing "..."` saves what happened. Below 80% recall, it holds back the next lesson.
-4. After the starter, follow [references/road-to-nclc7.md](references/road-to-nclc7.md). For scores and books, use [references/exams-and-books.md](references/exams-and-books.md), never memory.
+4. After lesson 46, follow [references/road-to-nclc7.md](references/road-to-nclc7.md). For scores and books, use [references/exams-and-books.md](references/exams-and-books.md), never memory.
 
 The simulated success rates elsewhere in this skill say nothing about real people. Tell the learner that no French teacher has checked the lessons yet, and keep `learner.json` out of any public project.
 
@@ -137,6 +137,6 @@ AI models make confident mistakes about Québec pronunciation. During testing, t
 - `assets/academy.json`: teachers, students, competencies; edit to change the faculty
 - `references/quebec-french.md`, `rubric.md`, `certification.md`
 - `assets/exam.json`, `scripts/exam.py`: exam questions with key, and marking
-- `assets/start_course.json`, `scripts/teach.py`, `scripts/voice.py`: starter course, learner file, page and recordings
+- `assets/start_course.json`, `scripts/teach.py`, `scripts/voice.py`: A1 course (12 units, 46 lessons), learner file, page and recordings
 - `scripts/governance.py`: command, registry, order and audit rules
 - `scripts/academy.py live S1`: optional demo through any OpenAI-compatible service (set `ACADEMY_BASE_URL`, `ACADEMY_MODEL`, `ACADEMY_API_KEY`). For Ollama, use `http://localhost:11434/v1` and the name of an installed Qwen model.
